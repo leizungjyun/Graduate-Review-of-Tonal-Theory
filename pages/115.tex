@@ -1,8 +1,41 @@
 \leaf{115}{525.0}{698.4}
-\art{115}
 \rowtext{114.8}{28.4}{38.8}{8}{r}{Chapter 7}
 \rowtext{160.4}{28.6}{178.7}{8}{r}{Six-Four Chords, Nondominant Seventh Chords}
 \rowtext{454.2}{28.6}{10.5}{8}{r}{95}
-\rowtext{17.6}{58.0}{90.0}{10.5}{b}{EXAMPLE 7.1 1}
-\rowtext{133.6}{398.0}{47.6}{10.5}{r}{Passing bass:}
+\rowtext{17.6}{58.0}{78.0}{10.5}{b}{EXAMPLE 7.11}
+\rowtext{133.6}{398.0}{47.6}{8}{r}{Passing bass:}
+\ruleat{115}{35}{349}\ruleat{17}{66}{445}
+\scorebox{16}{121}{435}{27}{ch07-11a}
+\scorebox{16}{304}{435}{27}{ch07-11b}
+\scorebox{16}{511}{400}{27}{ch07-11c}
+\scorebox{195}{206}{62}{18}{ch07-11n}
+\scorebox{168}{390}{66}{18}{ch07-11p}
+\scorebox{286}{390}{66}{18}{ch07-11r}
+\scorebox{82}{599}{72}{18}{ch07-11x}
+\scorebox{296}{599}{66}{18}{ch07-11y}
+\ink{
+\foreach \x/\y/\l in {53/76/Neighbor,261/76/Passing,420/76/Stationary,53/260/Neighbor,208/260/Passing,363/260/Leaping,225/464/Other Bass Motions}{\node at(\x,\y){\l:};}
+\foreach \x/\d in {38/1,53/2,68/1,88/5,108/6,123/5,144/3,159/4,174/3,195/3,210/2,225/3,248/5,263/4,278/3,299/3,314/2,329/1,350/1,365/2,380/3,404/5,419/5,434/5}{\node at(\x,90){$\hat\d$};}
+\node[align=center]at(106,126){(only\\vii$^{\circ7}$)};
+\node at(421,125){(only V$^6_{(5)}$)};
+\foreach \x/\y in {68/121,123/120,174/121,210/122,263/120,314/122,365/122,402/120}{\draw(\x,\y)--(244,185);}
+\node at(177,213){Neighboring bass:};
+\node at(216,213){I};\node at(230,213){V$^6_{(5)}$};\node at(244,213){I};
+\node at(230,226){vii$^{\circ7}$};\draw(220,207)rectangle(240,233);
+\foreach \x/\d in {38/1,53/7,69/1,89/5,105/6,120/5,141/3,157/4,172/3}{\node at(\x,274){$\hat\d$};}
+\foreach \x in {38,141,247,354,404}{\node at(\x,311){$\ast$};}
+\foreach \x in {161,265,315}{\node at(\x,311){(no P$^6_4$)};}
+\node at(105,311){(only vii$^{\circ6}_5$)};\node at(212,311){(no V$^4_3$)};\node at(427,311){(only V$^6_{(5)}$)};
+\foreach \x in {69,110,162,212,265,315,368,417}{\draw(\x,319)--(207,365);}
+\node at(191,397){I};\node at(220,397){I$^6$};
+\node[align=center]at(205,413){vii$^{\circ6}_{(5)}$\\[4bp]V$^4_3$\\[4bp]P$^6_4$};
+\draw(194,391)rectangle(216,434);
+\node at(278,381){$\ast$};\node at(271,381){\Large(};\node at(359,381){\Large)};
+\node[align=center]at(321,408){indicates reversible\\bass progression\\[3bp]($\hat1$ $\hat2$ $\hat3$ $\leftrightarrow$ $\hat3$ $\hat2$ $\hat1$)};
+\foreach \x/\d in {38/1,54/7,70/1,91/1,107/2,123/1,144/5,160/5,176/5,198/5,219/6,235/5,260/7,276/7,292/1,313/5,329/7,345/1,366/7,383/2,399/1}{\node at(\x,482){$\hat\d$};}
+\node at(158,513){(only V$^4_2$)};\node[align=center]at(231,519){(only\\vii$^{\circ7}$)};
+\foreach \x/\y in {54/515,107/515,160/520,218/524}{\draw(\x,\y)--(123,578);}
+\foreach \x in {276,329,383}{\draw(\x,514)--(333,578);}
+\foreach \x/\l in {107/I$^6$,139/I$^6$,319/V,348/I$^6$}{\node at(\x,607){\l};}
+\foreach \x in {123,333}{\draw(\x-10,600)rectangle(\x+10,631);\node[align=center]at(\x,616){V$^4_2$\\[4bp]vii$^{\circ4}_3$};}}
 \endleaf

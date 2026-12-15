@@ -1,30 +1,54 @@
 \leaf{119}{525.0}{698.4}
-\art{119}
 \rowtext{116.4}{27.8}{39.0}{8}{r}{Chapter 7}
 \rowtext{162.2}{28.2}{178.9}{8}{r}{Six-Four Chords, Nondominant Seventh Chords}
 \rowtext{456.2}{28.0}{10.8}{8}{r}{99}
 \rowtext{131.4}{57.8}{335.1}{10.5}{r}{In Example 7.16A, we see a standard four-measure phrase model closing}
-\rowtext{116.2}{70.8}{349.3}{10.5}{r}{with a half cadence. Tonic and dominant alternate in mm. 1-2, until i® appears}
+\rowtext{116.2}{70.8}{349.3}{10.5}{r}{with a half cadence. Tonic and dominant alternate in mm. 1–2, until i$^6$ appears}
 \rowtext{116.4}{82.4}{348.9}{10.5}{r}{at the end of m. 2 and signals the upcoming pre-dominant, which enters in m.}
 \rowtext{116.4}{94.4}{349.5}{10.5}{r}{3 and moves to the embellished HC. This example is a recomposition of what}
-\rowtext{116.4}{106.8}{350.2}{10.5}{r}{Franz Josef Haydn could have done. However, Haydn extends his phrase to six}
+\rowtext{116.4}{106.8}{350.2}{10.5}{r}{Franz Josef Haydn \emph{could} have done. However, Haydn extends his phrase to six}
 \rowtext{116.6}{118.4}{348.6}{10.5}{r}{full measures by evading the HC in m. 4 (Example 7.16B). He does so by sus-}
-\rowtext{116.6}{130.6}{348.4}{10.5}{r}{taining the bass pitch (C), which becomes the dissonant seventh in a V3 chord.}
-\rowtext{116.4}{142.6}{348.6}{10.5}{r}{The chord resolves weakly to i®, thus extending the tonic for two more mea-}
+\rowtext{116.6}{130.6}{348.4}{10.5}{r}{taining the bass pitch (C), which becomes the dissonant seventh in a V$^4_2$ chord.}
+\rowtext{116.4}{142.6}{348.6}{10.5}{r}{The chord resolves weakly to i$^6$, thus extending the tonic for two more mea-}
 \rowtext{116.6}{153.8}{130.4}{10.5}{r}{sures before cadencing on V.}
 \rowtext{19.2}{181.0}{77.0}{10.5}{b}{EXAMPLE 7.16}
-\rowtext{40.0}{201.0}{266.5}{10.5}{r}{Haydn, Piano Sonata in G minor Hob. XVI /44, recomposed}
-\rowtext{272.8}{487.2}{192.7}{10.5}{r}{which we call embedded phrase models}
-\rowtext{116.4}{500.6}{55.1}{10.5}{r}{(EPMs), may}
+\rowtext{40.0}{201.0}{266.5}{10.5}{r}{Haydn, Piano Sonata in G minor, Hob. XVI/44, recomposed}
+\rowtext{272.8}{487.2}{192.7}{10.5}{r}{which we call \textbf{embedded phrase models}}
+\rowtext{116.4}{500.6}{55.1}{10.5}{r}{\textbf{(EPMs)}, may}
 \rowtext{181.2}{500.2}{153.0}{10.5}{r}{occur anywhere within the tonic}
 \rowtext{344.0}{498.8}{122.6}{10.5}{r}{prolongation portion of the}
 \rowtext{115.8}{513.4}{350.4}{10.5}{r}{phrase. Keep the following in mind when analyzing a phrase with multiple}
-\rowtext{115.8}{524.2}{349.9}{10.5}{r}{T-PD-D-T progressions: A second-level analysis has just one overall}
-\rowtext{115.8}{536.6}{350.0}{10.5}{r}{T-PD-D-T progression for a phrase. Other occurrences of T-PD-D-T earlier}
+\rowtext{115.8}{524.2}{349.9}{10.5}{r}{T–PD–D–T progressions: A second-level analysis has just one overall}
+\rowtext{115.8}{536.6}{350.0}{10.5}{r}{T–PD–D–T progression for a phrase. Other occurrences of T–PD–D–T earlier}
 \rowtext{115.8}{548.8}{350.3}{10.5}{r}{in the phrase are not cadential—they are EPMs and expand tonic. Example}
 \rowtext{115.8}{560.6}{263.2}{10.5}{r}{7.17 shows the following four important settings of EPMs:}
 \rowtext{145.0}{581.6}{322.3}{10.5}{r}{Example 7.17A places the dominant in a weak inversion and evades a}
 \rowtext{145.0}{593.8}{38.8}{10.5}{r}{cadence.}
 \rowtext{145.0}{606.4}{321.1}{10.5}{r}{Example 7.17B shows an EPM that affords great stability and balance}
 \rowtext{144.4}{619.6}{324.5}{10.5}{r}{between outer voices. The example has a neighboring motion in both of}
+\ruleat{116}{34}{350}\ruleat{19}{190}{427}\discmark{465}{188}
+\rowtext{19}{201}{9}{10.5}{r}{A.}
+\rowtext{19}{343}{9}{10.5}{r}{B.}
+\rowtext{39}{343}{246}{10.5}{r}{Haydn, Piano Sonata in G minor, Hob. XVI/44, original}
+\scorebox{17}{293}{304}{82}{ch07-16a}
+\scorebox{17}{427}{439}{78}{ch07-16b}
+\rowtext{116}{487}{153}{10.5}{r}{Such mini “T–PD–D–T” models,}
+\ink{
+\foreach \dy in {0,135}{
+\begin{scope}[shift={(0,\dy)}]
+\foreach \x/\l in {87/1,145/2,202/3,276/4}{\node at(\x,219){\l};}
+\foreach \x/\l in {47/g:,66/i,90/V,125/i,149/V,183/i$^6$,207/iv}{\node at(\x,306){\l};}
+\node at(214,298){5 – 6};\node at(90,315){(EC)};\node at(149,315){(EC)};
+\node at(66,322){T};\node at(207,322){PD};\draw(72,324)--(199,324);
+\end{scope}}
+\draw(185,277)to[bend left](205,277) (186,411)to[bend left](206,411);
+\node at(279,306){V};\node at(279,322){D};\draw(215,324)--(273,324);
+\node at(345,354){5};\node at(405,354){6};
+\draw(212,421)..controls(254,432)and(292,412)..(299,399);
+\foreach \x/\l in {222/ii,300/V$^4_2$,325/i$^6$,362/V$^6_5$,383/i,416/V}{\node at(\x,441){\l};}
+\node at(362,450){(IN)};
+\foreach \x/\l in {300/D,325/T,416/D}{\node at(\x,457){\l};}
+\draw(215,459)--(294,459) (306,459)--(319,459) (331,459)--(410,459);
+\node at(66,471){T};\node at(416,471){D};\draw(72,473)--(410,473);
+\foreach \y in {579,604}{\node at(134,\y){$\bullet$};}}
 \endleaf

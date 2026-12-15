@@ -1,23 +1,45 @@
 \leaf{112}{533.4}{698.4}
-\art{112}
 \rowtext{68.0}{34.6}{10.6}{8}{r}{92}
 \rowtext{163.6}{35.0}{168.1}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
-\rowtext{163.2}{65.2}{117.5}{10.5}{r}{Accented Six-Four Chords}
+\rowtext{163.2}{65.2}{117.5}{10.5}{i}{\textbf{Accented Six-Four Chords}}
 \rowtext{163.2}{78.4}{349.1}{10.5}{r}{We will explore only one type of accented six-four chord, which is usually}
-\rowtext{163.4}{90.6}{182.5}{10.5}{r}{found at cadences. For that reason, we call}
-\rowtext{371.4}{90.0}{140.7}{10.5}{r}{the cadenfial six-four chord. The}
+\rowtext{163.4}{90.6}{205}{10.5}{r}{found at cadences. For that reason, we call it}
+\rowtext{371.4}{90.0}{140.7}{10.5}{r}{the \textbf{cadential six-four chord}. The}
 \rowtext{163.2}{103.0}{348.3}{10.5}{r}{cadential six-four chord was an outgrowth of two metrically stressed disso-}
 \rowtext{163.0}{115.6}{329.9}{10.5}{r}{nant events: the suspension and the accented passing tone (Example 7.8).}
-\rowtext{191.8}{136.2}{319.6}{10.5}{r}{In Example 7.8A, the progression is I-I°-V-I, with each harmonic func-}
+\rowtext{191.8}{136.2}{319.6}{10.5}{r}{In Example 7.8A, the progression is I–I$^6$–V–I, with each harmonic func-}
 \rowtext{192.0}{148.4}{319.2}{10.5}{r}{tion occupying one measure. If we ornament the V chord with a so-}
-\rowtext{191.6}{160.4}{320.6}{10.5}{r}{prano 4-3 suspension (Example 7.8B), we can link the tenor to the}
-\rowtext{191.8}{172.4}{273.5}{10.5}{r}{soprano by creating a \$\textasciitilde{}; double suspension (Example 7.8C).}
-\rowtext{191.6}{185.4}{319.3}{10.5}{r}{In Example 7.8D, there are melodic gaps in the soprano (2-7) and tenor}
-\rowtext{192.0}{198.4}{319.6}{10.5}{r}{(4-2). If we fill these gaps with accented passing tones, we create a six-}
+\rowtext{191.6}{160.4}{320.6}{10.5}{r}{prano 4–3 suspension (Example 7.8B), we can link the tenor to the}
+\rowtext{191.8}{172.4}{273.5}{10.5}{r}{soprano by creating a $^{6-5}_{4-3}$ double suspension (Example 7.8C).}
+\rowtext{191.6}{185.4}{319.3}{10.5}{r}{In Example 7.8D, there are melodic gaps in the soprano ($\hat2$–$\hat7$) and tenor}
+\rowtext{192.0}{198.4}{319.6}{10.5}{r}{($\hat4$–$\hat2$). If we fill these gaps with accented passing tones, we create a six-}
 \rowtext{191.6}{209.0}{230.5}{10.5}{r}{four chord on the downbeat of the second measure.}
-\rowtext{191.6}{233.8}{316.5}{10.5}{r}{and Ij. Since the Cf chord acts as part of the dominant function, the la-}
+\rowtext{191.6}{233.8}{316.5}{10.5}{r}{and I$^6_4$. Since the C$^6_4$ chord acts as part of the dominant function, the la-}
 \rowtext{191.0}{246.0}{319.7}{10.5}{r}{bel that will be used for the remainder of the book is drawn from Exam-}
 \rowtext{191.4}{259.4}{319.7}{10.5}{r}{ple 7.8. In this manner, the cadential six-four chord is labeled as V, with}
 \rowtext{67.2}{290.8}{69.6}{10.5}{b}{EXAMPLE 7.8}
-\rowtext{253.8}{521.6}{40.9}{10.5}{r}{eer Tee)}
+\ruleat{67}{41}{445}
+\rowtext{192}{221.5}{319}{10.5}{r}{There are different ways to label the cadential six-four chord, such as C$^6_4$}
+\rowtext{192}{271}{291}{10.5}{r}{the figure $^{6-5}_{4-3}$, and dominant appears in the second-level analysis.}
+\ruleat{67}{299}{422}\discmark{508}{300}
+\scorebox{160}{378}{335}{59}{ch07-08abc}
+\scorebox{159}{505}{223}{65}{ch07-08d}
+\scorebox{159}{634}{223}{65}{ch07-08e}
+\ink{
+\foreach \y in {133,182,218}{\node at(180,\y){$\bullet$};}
+\foreach \x/\l in {171/A,286/B,390/C}{\node at(\x,310){\l.};}
+\foreach \x/\l in {168/C:,195/I,210/6,230/V,268/I,296/I,312/6,332/V$_{4-3}$,370/I,398/I,414/6,440/V$^{6-5}_{4-3}$,472/I}{\node at(\x,382){\l};}
+\foreach \x in {195,296,398}{\draw(\x+4,383)--(\x+10,383);}
+\foreach \x/\l in {195/T,230/D,268/T,296/T,332/D,370/T,398/T,434/D,472/T}{\node at(\x,395){\l};}
+\foreach \dy/\l in {0/D,129/E}{
+\begin{scope}[shift={(0,\dy)}]
+\node at(170,426){\l.};\node at(215,417){gap};\node at(308,410){filled};
+\draw(200,428)--(200,423)--(231,423)--(231,428) (284,420)--(284,415)--(334,415)--(334,420);
+\node at(311,424){$\buildrel>\over{\rm P}$};
+\node at(258,479){\Large$\Rightarrow$};
+\foreach \x/\t in {168/C:,185/I,202/ii$^6$,226/V,244/I,270/I,287/ii$^6$,319/V$^{6-5}_{4-3}$,355/I}{\node at(\x,511){\t};}
+\foreach \x/\t in {185/T,202/PD,226/D,244/T,270/T,287/PD,311/D,355/T}{\node at(\x,523){\t};}
+\end{scope}}
+\foreach \x/\d/\e in {185/3/5,202/2/4,226/7/2,244/1/1,270/3/5,287/2/4,311/1/3,328/7/2,355/1/1}{
+\node at(\x,437){$\hat\d$};\node at(\x,566){$\hat\e$};}}
 \endleaf
