@@ -1,16 +1,15 @@
 \leaf{076}{533.4}{698.4}
-\art{076}
 \rowtext{62.4}{33.0}{10.7}{8}{r}{56}
 \rowtext{158.0}{32.8}{168.1}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{157.8}{62.1}{348.2}{13.8}{r}{by which to measure the relative strength and weakness of certain chords.}
 \rowtext{158.2}{75.2}{348.2}{13.4}{r}{Even when they appear in root position, as we saw in previous examples, we}
 \rowtext{158.1}{85.8}{281.9}{10.5}{r}{can distinguish between structural and ornamental harmonies.}
 \rowtext{62.6}{116.2}{77.0}{10.5}{b}{EXAMPLE 4.12}
-\rowtext{149.6}{116.2}{141.6}{10.5}{r}{Two Levels of I-V Harmonies}
+\rowtext{149.6}{116.2}{141.6}{10.5}{r}{Two Levels of I–V Harmonies}
 \rowtext{173.2}{246.4}{333.6}{10.5}{r}{In Example 4.12, tonic controls m. 1, since the dominant appears on a weak}
 \rowtext{158.0}{258.6}{348.7}{10.5}{r}{beat and is outnumbered by the tonic harmonies that flank it on the stronger}
 \rowtext{158.2}{271.2}{347.8}{10.5}{r}{beats (1 and 3). The D, as a result, is a harmonized passing tone that connects}
-\rowtext{158.4}{282.6}{348.2}{10.5}{r}{Eand C. V acts as a “passing chord” that extends (or prolongs) the underlying}
+\rowtext{158.4}{282.6}{348.2}{10.5}{r}{E and C. V acts as a “passing chord” that extends (or prolongs) the underlying}
 \rowtext{158.6}{294.6}{347.9}{10.5}{r}{tonic chord for the first measure. The relationship between tonic and domi-}
 \rowtext{158.4}{306.2}{350.5}{10.5}{r}{nant is reversed in m. 2: Tonic harmony helps to extend the dominant, with C}
 \rowtext{158.6}{318.8}{348.0}{10.5}{r}{as a harmonized passing tone between B and D. Tonic controls m. 3, postpon-}
@@ -25,8 +24,24 @@
 \rowtext{158.0}{579.6}{94.9}{10.5}{r}{beneath the brackets.}
 \rowtext{173.2}{592.2}{335.1}{10.5}{r}{This multileveled analysis, a reduction that uses counterpoint and har-}
 \rowtext{158.2}{604.6}{349.2}{10.5}{r}{mony to distinguish structural harmonies and melodies from embellishments,}
-\rowtext{158.4}{617.6}{349.6}{10.5}{r}{is called a second-level analysis. Depending on the number of musical events,}
+\rowtext{158.4}{617.6}{349.6}{10.5}{r}{is called a \textbf{second-level analysis}. Depending on the number of musical events,}
 \rowtext{158.4}{629.4}{352.9}{10.5}{r}{there may be more than one level of reduction required; for example, in m. 3}
-\rowtext{158.4}{641.2}{350.3}{10.5}{r}{of Example 4.13, the I-V-I harmonies that occur on beats 1 and 2 require their}
+\rowtext{158.4}{641.2}{350.3}{10.5}{r}{of Example 4.13, the I–V–I harmonies that occur on beats 1 and 2 require their}
 \rowtext{158.4}{653.4}{311.2}{10.5}{r}{own interpretation before it is possible to analyze the entire measure.}
+\ruleat{62}{37}{445}\ruleat{62}{125}{427}\discmark{505}{125}
+\scorebox{163}{202}{340}{69}{ch04-12}
+\ruleat{62}{379}{445}
+\scorebox{163}{462}{340}{69}{ch04-12}
+\ink{
+\foreach \x/\l in {188/C:,198/I,220/V,241/I,278/V,299/I,325/V,361/I,383/V,396/I,409/V,430/I,460/V}{
+\node at(\x,208){\l};\node at(\x,469){\l};}
+\node at(165,208){level 1:};\node at(165,218){level 2:};
+\foreach \x/\z/\l in {198/272/I,278/355/V,361/454/I,460/499/V}{
+\node at(\x,218){\l};\draw(\x+5,220)--(\z,220);}
+\foreach \x/\y/\l in {220/405/P,299/406/P,383/408/N,409/408/N}{
+\draw(\x,\y)circle(5.2);\node at(\x,387){\l};}
+\foreach \x/\z/\l in {198/241/I,278/325/V,361/396/I}{
+\draw(\x,475)--(\x,478)--(\z,478)--(\z,475);\node at({(\x+\z)/2},485){\l};}
+\foreach \x/\l in {409/V,430/I,460/V}{\node at(\x,485){\l};}
+\draw(361,490)--(361,493)--(430,493)--(430,490);\node at(395,500){I};\node at(460,500){V};}
 \endleaf

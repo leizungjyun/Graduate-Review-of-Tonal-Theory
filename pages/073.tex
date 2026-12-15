@@ -1,5 +1,4 @@
 \leaf{073}{530.0}{698.4}
-\art{073}
 \rowtext{121.8}{30.8}{216.8}{8}{r}{Chapter 4 Composition and Analysis: Using I, V, and V$^7$}
 \rowtext{461.4}{30.0}{10.3}{8}{r}{53}
 \rowtext{121.8}{60.0}{351.2}{10.5}{r}{tone (D) are members of the dominant harmony, we simply place the root of}
@@ -13,10 +12,10 @@
 \rowtext{122.0}{156.8}{349.8}{10.5}{r}{harmonic events allow us to hear the underlying tonic harmony. Specifically, the}
 \rowtext{122.0}{168.8}{349.9}{10.5}{r}{neighbor B is there to extend the flanking C, and the passing Ds provide a}
 \rowtext{121.8}{180.4}{350.0}{10.5}{r}{bridge that connects the C and the E. One might even go so far as to say that the}
-\rowtext{122.2}{192.2}{348.4}{10.5}{r}{Dinm. 1 is less important than the D in m. 2 because the second D is a member}
+\rowtext{122.2}{192.2}{348.4}{10.5}{r}{D in m. 1 is less important than the D in m. 2 because the second D is a member}
 \rowtext{122.2}{204.0}{348.4}{10.5}{r}{of the perfect authentic cadence. It is possible to illustrate this hierarchy in our}
 \rowtext{122.0}{216.8}{348.6}{10.5}{r}{harmonic analysis. After labeling every chord and standing back to consider}
-\rowtext{122.2}{228.8}{348.2}{10.5}{r}{their function within the context, we add a second-level analysis, with roman}
+\rowtext{122.2}{228.8}{348.2}{10.5}{r}{their function within the context, we add a \textbf{second-level analysis}, with roman}
 \rowtext{122.0}{240.2}{348.6}{10.5}{r}{numerals, that reveals our interpretation of the underlying harmonic progres-}
 \rowtext{122.4}{252.8}{349.7}{10.5}{r}{sion: The first five chords embellish tonic, and the last two chords are part of a}
 \rowtext{122.2}{264.8}{350.8}{10.5}{r}{PAC (Example 4.9D). Notice the absence of the P over the final soprano D,}
@@ -24,4 +23,17 @@
 \rowtext{122.4}{288.4}{348.2}{10.5}{r}{as very important, since the V chord is part of the structural authentic cadence}
 \rowtext{122.4}{300.6}{301.6}{10.5}{r}{and the soprano D is not just another harmonized tone of figuration.}
 \rowtext{25.0}{326.6}{72.7}{10.5}{b}{EXAMPLE 4.9}
+\ruleat{25}{36}{445}\ruleat{25}{335}{424}\discmark{469}{334}
+\scorebox{121}{421}{162}{59}{ch04-09ab}
+\scorebox{121}{528}{338}{67}{ch04-09cd}
+\scorebox{121}{665}{275}{74}{ch04-09e}
+\ink{
+\foreach \x/\y/\l in {130/346/A,182/346/B,130/447/C,306/447/D,130/587/E}{\node at(\x,\y){\l.};}
+\foreach \x/\y/\l in {199/356/LN,223/356/P,252/356/P,176/455/LN,212/455/P,255/455/P,330/455/LN,367/455/P,191/586/LN,251/586/P}{\node at(\x,\y){\l};}
+\foreach \x/\l in {132/C:,156/I,187/I}{\node at(\x,428){\l};}\draw(192,430)--(281,430);
+\foreach \x/\l in {132/C:,157/I,176/V,194/I,212/V,237/I,255/V,274/I,311/I,330/V,349/I,367/V,391/I,410/V,428/I}{\node at(\x,538){\l};}
+\node at(311,550){I};\draw(316,552)--(404,552);
+\node at(410,550){V};\node at(428,550){I};\draw(408,556)--(408,560)--(431,560)--(431,556);
+\node at(419,567){(PAC)};
+\foreach \x/\l in {132/C:,157/I,191/V,222/I,251/V,279/I,313/V,345/I}{\node at(\x,675){\l};}\draw(350,677)--(378,677);}
 \endleaf

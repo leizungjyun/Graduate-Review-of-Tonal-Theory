@@ -4,3 +4,5 @@ The printed folio precedes the PDF page. The scan is unchanged.
 
 - **ix (13), Contents, Chapter 13.** Replaced “Chromatic Modulation” in the chapter title with “Chromatic Tonicization” to match the chapter opening on 163 and the running heads on 165 and 173. Section titles referring to modulation are retained.
 - **43 (63), Example 3.7A.** The printed caption gives E-flat major. Corrected the excerpt to E major as requested. The four-sharp signature, the opening E and the discussion of the E to G-sharp ascent support this reading. The caption associates the key with the Largo movement.
+- **47 (67), Introduction to Voice Leading.** Changed the two-voice counterpoint reference from Chapter 3 to Chapter 2. The species counterpoint discussion begins on printed page 25, and the summary on page 48 also points to Chapter 2.
+- **54 (74), Example 4.9F.** Corrected “Exercise” to “Example” and “fourth beat” to “third beat.” The meter is 3/4. In measures 1 and 3 the lower staff plays A-flat to G on beat three. In measure 2 the upper staff plays E-flat to D there.

@@ -63,19 +63,19 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 62	42	36	ch03-04,ch03-05	no	chapter proof, musical audit pending
 63	43	29	ch03-06,ch03-07a,ch03-07b	no	chapter proof, musical audit pending
 64	44	20	ch03-08	no	chapter proof, musical audit pending
-65	45	20		yes	pending
-66	46	29		yes	pending
-67	47	27		yes	pending
-68	48	34		yes	pending
-69	49	32		yes	pending
-70	50	38		yes	pending
-71	51	31		yes	pending
-72	52	41		yes	pending
-73	53	24		yes	pending
-74	54	20		yes	pending
-75	55	42		yes	pending
-76	56	29		yes	pending
-77	57	19		yes	pending
+65	45	22	ch04-01	no	chapter proof, musical audit pending
+66	46	30	ch04-02	no	chapter proof, musical audit pending
+67	47	27	ch04-03a,ch04-03b	no	chapter proof, musical audit pending
+68	48	36	ch04-04	no	chapter proof, musical audit pending
+69	49	34	ch04-overlap	no	chapter proof, musical audit pending
+70	50	39	ch04-05	no	chapter proof, musical audit pending
+71	51	31	ch04-06,ch04-07	no	chapter proof, musical audit pending
+72	52	43	ch04-08	no	chapter proof, musical audit pending
+73	53	24	ch04-09ab,ch04-09cd,ch04-09e	no	chapter proof, musical audit pending
+74	54	23	ch04-09f,ch04-10	no	chapter proof, musical audit pending
+75	55	42	ch04-11	no	chapter proof, musical audit pending
+76	56	29	ch04-12,ch04-12	no	chapter proof, musical audit pending
+77	57	19	ch04-14	no	chapter proof, musical audit pending
 78	58	20		yes	pending
 79	59	26		yes	pending
 80	60	20		yes	pending
