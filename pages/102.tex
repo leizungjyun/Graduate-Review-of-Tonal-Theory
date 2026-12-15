@@ -1,21 +1,20 @@
 \leaf{102}{533.4}{698.4}
-\art{102}
 \rowtext{60.0}{32.8}{10.6}{8}{r}{82}
 \rowtext{155.6}{32.8}{168.7}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
-\rowtext{155.6}{68.8}{131.8}{10.5}{r}{Accented Neighbor Tone (N)}
-\rowtext{155.6}{82.2}{349.8}{10.5}{r}{While not nearly as common as accented passing tones, the accented neigh-}
-\rowtext{155.6}{95.0}{348.6}{10.5}{r}{bor tone occurs with some frequency, especially in nineteenth-century music.}
+\rowtext{155.6}{68.8}{131.8}{10.5}{i}{\textbf{Accented Neighbor Tone} ($\buildrel>\over{\rm N}$)}
+\rowtext{155.6}{82.2}{349.8}{10.5}{r}{While not nearly as common as accented passing tones, the \textbf{accented neigh-}}
+\rowtext{155.6}{95.0}{348.6}{10.5}{r}{\textbf{bor tone} occurs with some frequency, especially in nineteenth-century music.}
 \rowtext{155.8}{107.0}{348.7}{10.5}{r}{Example 6.16A presents a neighboring expansion of the tonic without melodic}
 \rowtext{155.8}{117.8}{349.3}{10.5}{r}{embellishment. Example 6.16B contains unaccented neighbor and passing}
 \rowtext{155.9}{130.8}{348.8}{10.5}{r}{tones. In Example 6.16C, the neighbor and passing tones are accented, since}
 \rowtext{155.9}{142.0}{105.2}{10.5}{r}{they sound on the beat.}
 \rowtext{60.4}{166.4}{77.0}{10.5}{b}{EXAMPLE 6.16}
-\rowtext{71.6}{270.8}{46.3}{10.5}{r}{figured bass:}
-\rowtext{157.2}{326.2}{116.1}{10.5}{r}{Chromatic Neighbor Tone}
+\rowtext{71.6}{270.8}{46.3}{8}{r}{figured bass:}
+\rowtext{157.2}{326.2}{116.1}{10.5}{i}{\textbf{Chromatic Neighbor Tone}}
 \rowtext{156.2}{340.0}{349.4}{10.5}{r}{The chromatic neighbor is highly dissonant yet very beautiful. Example 6.17}
 \rowtext{156.2}{352.6}{338.7}{10.5}{r}{recasts the diatonic neighbors from Example 6.16 into chromatic neighbors.}
 \rowtext{60.6}{379.4}{76.9}{10.5}{b}{EXAMPLE 6.17}
-\rowtext{156.2}{539.0}{96.8}{10.5}{r}{Appoggiatura (APP)}
+\rowtext{156.2}{539.0}{96.8}{10.5}{i}{\textbf{Appoggiatura (APP)}}
 \rowtext{156.4}{553.0}{350.3}{10.5}{r}{The appoggiatura is a striking type of figuration. Different than passing and}
 \rowtext{156.4}{565.8}{349.8}{10.5}{r}{complete neighboring tones (which are flanked by chord tones), appoggiat-}
 \rowtext{156.4}{578.0}{350.3}{10.5}{r}{uras enter by leap, are dissonant, and are accented. They are related to other}
@@ -24,4 +23,22 @@
 \rowtext{156.4}{614.0}{350.3}{10.5}{r}{tour). Thus, the appoggiatura behaves very much like accented incomplete}
 \rowtext{156.2}{626.6}{351.5}{10.5}{r}{neighbor tones. We will tend to refer to accented incomplete neighbors as ap-}
 \rowtext{156.2}{639.0}{320.8}{10.5}{r}{poggiaturas. Example 6.18 illustrates appoggiaturas and their labeling.}
+\ruleat{60}{38}{445}\ruleat{60}{174}{423}\discmark{503}{171}
+\ruleat{60}{388}{423}\discmark{503}{386}
+\scorebox{119}{264}{324}{61}{ch06-16}
+\scorebox{119}{478}{324}{61}{ch06-17}
+\rowtext{70}{485}{47}{8}{r}{figured bass:}
+\ink{
+\foreach \dy/\n/\f in {0/N/{},214/CN/$\flat$}{
+\begin{scope}[shift={(0,\dy)}]
+\foreach \x/\l in {130/A,226/B,335/C}{\node at(\x,187){\l.};}
+\foreach \x/\l in {258/\n,291/P,374/$\buildrel>\over{\rm N}$,407/$\buildrel>\over{\rm P}$}{\node at(\x,200){\l};}
+\draw(258,218)ellipse(5.5bp and 4bp) (374,218)ellipse(5.5bp and 4bp) (407,221)circle[radius=4.5bp];
+\foreach \x/\l in {174/6,241/5,258/\f6,274/6,291/5,374/\f7,391/6,407/4,424/3}{\node at(\x,269){\l};}
+\foreach \x in {241,274,374,407}{\draw(\x+4,270)--(\x+12,270);}
+\node at(274,276){6};\draw(278,277)--(295,277);
+\node[anchor=west]at(60,290){harmonic analysis};
+\foreach \x/\l in {132/C:,145/I,174/V$^6$,203/I,241/I,274/V$^6_5$,307/I,345/I,374/V$^6$,407/I}{\node at(\x,290){\l};}
+\end{scope}}
+\node at(374,490){6};\draw(378,491)--(394,491);}
 \endleaf
