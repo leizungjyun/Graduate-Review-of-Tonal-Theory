@@ -1,6 +1,7 @@
 \version "2.24.4"
 \include "common.ily"
 \paper { system-system-spacing.basic-distance = #17 }
+\include "k545.ily"
 global = { \time 4/4 }
 upper = \absolute {
  \tempo "Allegro"
@@ -13,8 +14,7 @@ upper = \absolute {
 }
 lower = \absolute {
  \clef treble
- c'8 g' e' g' c' g' e' g' | d' g' f' g' c' g' e' g' |
- c' a' f' a' c' g' e' g' | b g' d' g' c' g' e' g' |
+ \mozartBass
  f'4 r r \clef bass <f c'> | <e c'> r r <e c'> |
  <d b> r r <d b> | <c c'> r r <c e> |
 }

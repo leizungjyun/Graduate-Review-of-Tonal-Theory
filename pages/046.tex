@@ -1,15 +1,13 @@
 \leaf{046}{533.4}{698.4}
-\art{046}
 \rowtext{57.4}{29.0}{10.9}{8}{r}{26}
 \rowtext{153.2}{29.0}{168.1}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{153.2}{58.0}{348.9}{10.5}{r}{in two voices and will provide the springboard for our upcoming harmony}
 \rowtext{153.4}{71.4}{300.6}{13.4}{r}{studies, which draw heavily on principles of melody and intervals.}
 \rowtext{153.2}{103.1}{196.9}{13.6}{b}{First-Species (1:1) Counterpoint}
-\rowtext{153.4}{120.6}{306.2}{10.5}{r}{A melodic tone most often moves to another in the smoothest r}
 \rowtext{153.6}{132.8}{349.7}{10.5}{r}{step or by third. When we combine two voices, we must consider not only}
-\rowtext{153.6}{144.4}{347.7}{10.5}{r}{the intervallic movement within an individual voice, but we must also con-}
-\rowtext{153.6}{156.4}{347.9}{10.5}{r}{sider the intervals formed between the two voices. Look at the note-against-}
-\rowtext{153.3}{168.8}{348.2}{10.5}{r}{note counterpoint in Exampie 2.1. The horizontal (melodic) intervals formed}
+\rowtext{153.6}{144.4}{347.7}{10.5}{r}{the intervallic movement \emph{within} an individual voice, but we must also con-}
+\rowtext{153.6}{156.4}{347.9}{10.5}{r}{sider the intervals formed \emph{between} the two voices. Look at the note-against-}
+\rowtext{153.3}{168.8}{348.2}{10.5}{r}{note counterpoint in Example 2.1. The horizontal (melodic) intervals formed}
 \rowtext{153.3}{180.2}{348.6}{10.5}{r}{within each line are marked above the upper voice and below the lower}
 \rowtext{153.3}{192.6}{349.0}{10.5}{r}{voice. The vertical (harmonic) intervals formed between the voices are also}
 \rowtext{153.3}{204.4}{35.7}{10.5}{r}{labeled.}
@@ -31,7 +29,23 @@
 \rowtext{153.4}{552.2}{348.9}{10.5}{r}{one another, yet they must work together to create only consonant intervals.}
 \rowtext{153.2}{564.2}{349.8}{10.5}{r}{The source of successful counterpoint is the contrapuntal motion that results}
 \rowtext{153.4}{575.0}{163.3}{10.5}{r}{from the interaction of the melodies.}
-\rowtext{154.2}{605.0}{101.3}{10.5}{r}{Contrapuntal Motions}
-\rowtext{153.2}{620.4}{350.0}{10.5}{r}{Contrapuntal motion refers to the contours produced between two voices.}
+\rowtext{154.2}{605.0}{101.3}{10.5}{i}{Contrapuntal Motions}
+\rowtext{153.2}{620.4}{350.0}{10.5}{r}{\textbf{Contrapuntal motion} refers to the contours produced between two voices.}
 \rowtext{153.0}{633.8}{274.4}{10.5}{r}{Note-against-note counterpoint has three allowable motions.}
+\ruleat{57}{34}{446}
+\ruleat{153}{110}{349}
+\rowtext{153}{121}{348}{10.5}{r}{A melodic tone most often moves to another in the smoothest manner, by}
+\ruleat{58}{250}{445}
+\scorebox{58}{316}{389}{53}{ch02-01}
+\ink{
+\foreach \i/\a/\b in {0/2/2,1/3/3,2/2/2,3/2/4,4/2/2,5/2/2,6/2/3,7/2/2}{
+ \pgfmathsetmacro\x{85+\i*40.1}
+ \draw(\x,275)--(\x+20,265)--(\x+40,275);
+ \node at(\x+20,260){\a};
+ \draw(\x,311)--(\x+20,317)--(\x+40,311);
+ \node at(\x+20,323){\b};
+}
+\foreach \i in {0,...,8}\draw(80+\i*40.1,283) to[bend right=12] (80+\i*40.1,302);}
+\rowtext{170}{410}{7}{10}{r}{2.}
+\rowtext{170}{435}{7}{10}{r}{3.}
 \endleaf

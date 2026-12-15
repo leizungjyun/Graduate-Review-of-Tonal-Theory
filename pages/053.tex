@@ -1,5 +1,4 @@
 \leaf{053}{533.4}{698.4}
-\art{053}
 \rowtext{125.2}{32.4}{38.8}{8}{r}{Chapter 2}
 \rowtext{171.0}{33.4}{133.5}{8}{r}{Harnessing Musical Time and Space}
 \rowtext{465.0}{32.8}{10.5}{8}{r}{33}
@@ -7,7 +6,7 @@
 \rowtext{140.0}{246.2}{334.8}{10.5}{r}{Figured bass follows the given key signature—that is, the notes above the}
 \rowtext{124.8}{258.8}{349.8}{10.5}{r}{bass follow the given key signature unless the figure is altered. There are a few}
 \rowtext{125.0}{270.8}{322.5}{10.5}{r}{common ways to indicate chromatic alterations to notes above the bass:}
-\rowtext{154.2}{288.6}{320.3}{10.5}{r}{Ifthere is an accidental on a pitch above the bass, the same accidental is at-}
+\rowtext{154.2}{288.6}{320.3}{10.5}{r}{If there is an accidental on a pitch above the bass, the same accidental is at-}
 \rowtext{154.2}{301.2}{318.8}{10.5}{r}{tached to the corresponding interval in the figured bass (Example 2.13A).}
 \rowtext{154.2}{312.6}{320.4}{10.5}{r}{If an accidental occurs on the pitch that is a third above the bass, the}
 \rowtext{154.0}{325.0}{319.7}{10.5}{r}{number 3 is omitted and only the accidental is written (Example 2.13B).}
@@ -19,4 +18,17 @@
 \rowtext{139.0}{598.4}{335.3}{10.5}{r}{Figured bass can also show the melodic motion of individual voices, espe-}
 \rowtext{123.8}{610.6}{350.1}{10.5}{r}{cially voices that move by step (Example 2.14). A dash between numbers}
 \rowtext{123.8}{622.6}{261.9}{10.5}{r}{shows motion in the same voice, as viewed from the bass.}
+\ruleat{27}{37}{448}\ruleat{27}{71}{448}\ruleat{27}{406}{448}
+\scorebox{68}{224}{361}{146}{ch02-12}
+\scorebox{60}{555}{195}{124}{ch02-13}
+\ink{
+\node at(48,120){chords};
+\node[align=center] at(47,193){abbreviated\\figured\\bass};
+\foreach \y in {286,310,334,358}{\fill[gray](143,\y)circle(1.5);}
+\foreach \x/\l in {96/A,138/B,183/C,224/D}{\node at(\x,418){\l.};}
+\node at(39,471){chords};\node[align=center] at(40,547){figured\\bass};}
+\ink{\node at(96,565){$\flat$6};
+\node at(138,565){6};\node at(138,574){$\flat$};
+\node at(183,565){6};\draw(180,568)--(186,562);
+\node at(183,574){4+};\node at(224,565){6};}
 \endleaf

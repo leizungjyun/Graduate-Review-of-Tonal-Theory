@@ -1,10 +1,9 @@
 \leaf{054}{533.4}{698.4}
-\art{054}
 \rowtext{62.6}{34.6}{10.6}{8}{r}{34}
 \rowtext{158.2}{34.4}{168.1}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{62.6}{64.2}{76.9}{10.5}{b}{EXAMPLE 2.14}
 \rowtext{105.2}{147.4}{41.1}{10.5}{r}{WORKBOOK}
-\rowtext{159.6}{201.4}{182.6}{10.5}{r}{Triads and the Scale: Harmonic Analysis}
+\rowtext{159.6}{201.4}{182.6}{10.5}{i}{Triads and the Scale: Harmonic Analysis}
 \rowtext{173.0}{215.6}{332.8}{10.5}{r}{Each scale degree of a major or minor scale can support a triad con-}
 \rowtext{158.2}{228.0}{348.8}{10.5}{r}{structed of pitches from that scale. We use roman numerals to represent tri-}
 \rowtext{158.2}{240.4}{348.5}{10.5}{r}{ads: The numeral indicates the scale degree on which a triad is built, and}
@@ -15,9 +14,35 @@
 \rowtext{158.2}{300.0}{347.9}{10.5}{r}{occurs on each scale degree in the major mode and shows the correspond-}
 \rowtext{158.0}{310.8}{96.0}{10.5}{r}{ing roman numerals.}
 \rowtext{62.6}{347.8}{76.4}{10.5}{b}{EXAMPLE 2.15}
-\rowtext{172.6}{473.2}{334.4}{10.5}{r}{Since 6 and 7 can exist in “natural” or “raised” forms in minor scales,}
+\rowtext{172.6}{473.2}{334.4}{10.5}{r}{Since $\hat6$ and $\hat7$ can exist in “natural” or “raised” forms in minor scales,}
 \rowtext{157.6}{484.6}{349.5}{10.5}{r}{chords that contain these scale degrees can have different qualities. Example}
 \rowtext{157.4}{497.8}{350.5}{10.5}{r}{2.16 summarizes the most common triads that occur in minor scales, along}
 \rowtext{157.4}{508.0}{123.5}{10.5}{r}{with their roman numerals.}
 \rowtext{61.6}{545.4}{77.1}{10.5}{b}{EXAMPLE 2.16}
+\ruleat{62}{40}{445}\ruleat{62}{71}{445}\ruleat{62}{355}{445}\ruleat{62}{554}{445}
+\ruleat{105}{150}{41}\rowtext{134}{161}{12}{8}{r}{2.4}
+\scorebox{158}{149}{160}{61}{ch02-14}
+\scorebox{111}{399}{357}{25}{ch02-15}
+\scorebox{103}{599}{386}{25}{ch02-16}
+\ink{
+\node at(168,158){D:};
+\foreach \x in {193,223,258}{\node at(\x+8,158){5—6};}
+\node at(295,158){4—3};
+\foreach \x in {193,258}{\draw(\x,87)--(\x,83)--(\x+15,79)--(\x+15,83);}
+\draw(221,119)--(221,116)--(238,112)--(238,115);
+\draw(287,108)--(287,112)--(302,116)--(302,112);
+\foreach \y/\k in {368/D,568/c}{
+\node[anchor=west,align=left] at(62,\y+5){scale degree\\of root:};
+\node[anchor=west] at(62,\y+44){triad type:};
+\node[anchor=west] at(62,\y+61){roman numeral:};
+\node at(125,\y+61){\k:};}
+\foreach \x/\d/\q/\r in {144/1/M/I,184/2/m/ii,225/3/m/iii,265/4/M/IV,305/5/M/V,346/6/m/vi,386/7/d/vii°,426/1/M/I}{
+\node at(\x,368){$\hat{\d}$};\node at(\x,412){\q};\node at(\x,429){\r};}
+\foreach \x/\d/\q/\r in {138/1/m/i,170/2/d/ii°,201/3/M/III,233/4/m/iv,265/4/M/IV,297/5/m/v,329/5/M/V,361/6/M/VI,392/7/M/VII,424/7/d/vii°,456/1/m/i}{
+\node at(\x,568){$\hat{\d}$};\node at(\x,612){\q};\node at(\x,629){\r};}
+\node at(387,568){$\flat$};\node at(419,568){$\natural$};
+\foreach \x/\w in {281/23,392/9}{
+\draw(\x-\w,561) .. controls (\x-\w-8,580) and (\x-\w-8,630) .. (\x-\w,651);
+\draw(\x+\w,561) .. controls (\x+\w+8,580) and (\x+\w+8,630) .. (\x+\w,651);
+\node at(\x,658){occasional};}}
 \endleaf

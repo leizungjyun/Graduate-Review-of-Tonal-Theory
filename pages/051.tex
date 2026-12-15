@@ -1,29 +1,26 @@
 \leaf{051}{533.4}{698.4}
-\art{051}
 \rowtext{123.2}{32.6}{38.8}{8}{r}{Chapter 2}
 \rowtext{169.0}{33.6}{133.5}{8}{r}{Harnessing Musical Time and Space}
 \rowtext{463.2}{33.0}{10.1}{8}{r}{31}
 \rowtext{25.8}{61.4}{72.5}{10.5}{b}{EXAMPLE 2.8}
-\rowtext{147.6}{123.8}{41.3}{10.5}{r}{diminished}
-\rowtext{323.6}{124.2}{41.4}{10.5}{r}{augmented}
-\rowtext{137.8}{164.6}{336.6}{10.5}{r}{A triad is in root position if the root is the lowest-sounding pitch—that is,}
+\rowtext{137.8}{164.6}{336.6}{10.5}{r}{A triad is in \textbf{root position} if the root is the lowest-sounding pitch—that is,}
 \rowtext{123.0}{177.2}{349.9}{10.5}{r}{the root is in the bass. If the third or the fifth of a triad appears in the bass, the}
-\rowtext{123.0}{189.6}{351.4}{10.5}{r}{triad is in first inversion or second inversion, respectively (Example 2.9). It}
+\rowtext{123.0}{189.6}{351.4}{10.5}{r}{triad is in \textbf{first inversion} or \textbf{second inversion}, respectively (Example 2.9). It}
 \rowtext{123.0}{201.4}{350.0}{10.5}{r}{doesn’t matter how the pitches above the bass are distributed. It is only the}
 \rowtext{123.0}{213.2}{348.8}{10.5}{r}{pitch in the bass that determines root position or an inversion. Root-position}
 \rowtext{122.8}{225.6}{349.0}{10.5}{r}{major and minor triads are stable by virtue of the perfect fifths, while inverted}
 \rowtext{123.0}{237.2}{244.6}{10.5}{r}{triads are less stable because they are bound by sixths.}
 \rowtext{25.4}{260.6}{72.7}{10.5}{b}{EXAMPLE 2.9}
-\rowtext{68.6}{353.8}{41.6}{10.5}{r}{WORKBOOK}
-\rowtext{122.2}{397.2}{58.6}{10.5}{r}{Figured Bass}
+\rowtext{68.6}{353.8}{41.6}{7}{i}{WORKBOOK}
+\rowtext{122.2}{397.2}{58.6}{10.5}{i}{Figured Bass}
 \rowtext{122.4}{411.4}{348.8}{10.5}{r}{Many composers who were active between 1600 and 1800 used a shorthand}
 \rowtext{122.2}{424.0}{349.3}{10.5}{r}{notation to describe the intervals created by notes sounding above the bass.}
-\rowtext{122.2}{436.4}{349.5}{10.5}{r}{This type of shorthand, figured bass, is a handy way of understanding chord}
+\rowtext{122.2}{436.4}{349.5}{10.5}{r}{This type of shorthand, \textbf{figured bass}, is a handy way of understanding chord}
 \rowtext{122.2}{448.2}{349.7}{10.5}{r}{construction as well as melodic movement between chords. (Today’s lead}
 \rowtext{122.2}{460.6}{349.7}{10.5}{r}{sheet symbols of jazz and popular music serve a similar purpose.) Figured}
 \rowtext{121.6}{472.2}{350.3}{10.5}{r}{bass is predicated on the fact that the bass is harmonically the most important}
 \rowtext{121.8}{484.4}{257.5}{10.5}{r}{voice of any texture. A figured bass has two components:}
-\rowtext{139.4}{501.8}{71.4}{10.5}{r}{1. Abass note.}
+\rowtext{139.4}{501.8}{71.4}{10.5}{r}{1. A bass note.}
 \rowtext{138.2}{514.2}{333.5}{10.5}{r}{2. Numbers, or “figures”—listed under the bass—that indicate the gener-}
 \rowtext{156.2}{526.6}{314.9}{10.5}{r}{ic intervals formed by the bass and each of the other voices. The num-}
 \rowtext{155.6}{539.0}{304.3}{10.5}{r}{bers are typically listed one below another, from largest to smallest.}
@@ -32,6 +29,19 @@
 \rowtext{121.4}{582.2}{350.7}{10.5}{r}{doubling. Example 2.10 shows how to represent chords using figured bass. Note}
 \rowtext{121.4}{594.0}{349.9}{10.5}{r}{that the figures tend to have simple intervals, and the figure “8” is not necessary,}
 \rowtext{121.4}{606.0}{350.6}{10.5}{r}{since a note one octave above the bass simply doubles the given bass note. Root-}
-\rowtext{121.0}{617.4}{146.1}{10.5}{r}{position triads yield the figure}
-\rowtext{257.0}{619.0}{217.1}{10.5}{r}{“3,” first inversion “ 5,” and second inversion “4.”}
+\ruleat{26}{39}{446}
+\ruleat{26}{70}{446}
+\scorebox{123}{111}{266}{22}{ch02-08}
+\ink{
+\node at(140,80){smaller};\node at(376,80){larger};\draw[dashed,<->](160,80)--(357,80);
+\foreach \x/\a/\b/\c/\d/\e in {148/m/m/d/diminished/d,209/M/m/P/minor/m,270/m/M/P/major/M,331/M/M/A/augmented/A}{
+\node[fill=white] at(\x+14,98){\a3};\node at(\x+14,109){\b3};\node[fill=white] at(\x+29,104){\c5};
+\node at(\x,123){\d};\node at(\x,133){(\e)};}}
+\ruleat{25}{269}{446}
+\scorebox{122}{369}{195}{55}{ch02-09}
+\ink{\foreach \x/\a/\b/\c in {145/Root/position/Root,202/First/inversion/3rd,259/Second/inversion/5th}{
+\node at(\x,280){\a};\node at(\x,289){\b};\node at(\x,298){(\c\ in};\node at(\x,307){bass)};}}
+\ruleat{68}{358}{41}
+\rowtext{97}{368}{11}{8}{r}{2.3}
+\rowtext{121}{619}{345}{10.5}{r}{position triads yield the figure “$^{5}_{3}$,” first inversion “$^{6}_{3}$,” and second inversion “$^{6}_{4}$.”}
 \endleaf

@@ -1,9 +1,8 @@
 \leaf{048}{533.4}{698.4}
-\art{048}
 \rowtext{54.0}{30.8}{10.6}{8}{r}{28}
 \rowtext{150.0}{30.6}{168.3}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{54.4}{62.2}{70.9}{10.5}{b}{EXAMPLE 2.3}
-\rowtext{150.2}{212.4}{232.5}{10.5}{r}{Rules and Guidelines for First-Species Counterpoint}
+\rowtext{150.2}{212.4}{232.5}{10.5}{i}{Rules and Guidelines for First-Species Counterpoint}
 \rowtext{150.2}{226.8}{348.5}{10.5}{r}{The following rules for 1:1 counterpoint create a structural foundation, while}
 \rowtext{150.4}{239.0}{348.0}{10.5}{r}{the guidelines are suggestions for creating a more aesthetically pleasing musi-}
 \rowtext{150.4}{251.0}{49.6}{10.5}{r}{cal surface.}
@@ -11,10 +10,10 @@
 \rowtext{165.4}{287.2}{212.4}{10.5}{r}{RULE 2 Parallel perfect intervals are forbidden.}
 \rowtext{165.4}{303.4}{333.2}{10.5}{r}{RULE 3 Direct fifths and octaves are forbidden, except when the soprano}
 \rowtext{165.2}{315.2}{67.9}{10.5}{r}{moves by step.}
-\rowtext{165.4}{331.6}{338.3}{10.5}{r}{RULE 4 The lower voice must begin on 1; the upper voice can begin on 1,}
-\rowtext{165.4}{344.4}{133.0}{10.5}{r}{3, or 5. Both voices end on ih}
+\rowtext{165.4}{331.6}{338.3}{10.5}{r}{RULE 4 The lower voice must begin on $\hat1$; the upper voice can begin on $\hat1$,}
+\rowtext{165.4}{344.4}{133.0}{10.5}{r}{$\hat3$, or $\hat5$. Both voices end on $\hat1$.}
 \rowtext{165.4}{359.0}{333.0}{10.5}{r}{RULE 5 Unisons are allowed only at the beginning and end of a counter-}
-\rowtext{165.6}{387.2}{334.4}{10.5}{r}{RULE 6 In minor keys, raise 6 and 7 only if they immediately precede the}
+\rowtext{165.6}{387.2}{334.4}{10.5}{r}{RULE 6 In minor keys, raise $\hat6$ and $\hat7$ only if they immediately precede the}
 \rowtext{165.6}{399.0}{38.7}{10.5}{r}{cadence.}
 \rowtext{165.4}{420.2}{333.3}{10.5}{r}{GUIDELINE 1 Label every harmonic interval, and mark perfect conso-}
 \rowtext{165.4}{433.2}{160.2}{10.5}{r}{nances (P1, P5, P8) with an asterisk.}
@@ -26,13 +25,26 @@
 \rowtext{165.6}{516.4}{334.5}{10.5}{r}{GUIDELINE 4 Use imperfect consonances for harmonic intervals when}
 \rowtext{165.4}{528.8}{207.0}{10.5}{r}{possible. Restrict the use of octaves and fifths.}
 \rowtext{165.6}{544.8}{334.4}{10.5}{r}{GUIDELINE 5 Avoid two perfect consonances in a row for harmonic inter-}
-\rowtext{97.4}{545.0}{41.5}{10.5}{r}{WORKBOOK}
+\rowtext{97.4}{545.0}{41.5}{7}{i}{WORKBOOK}
 \rowtext{165.6}{557.6}{248.0}{10.5}{r}{vals (e.g., 5-8 or 8-5), since they create a hollow sound.}
 \rowtext{150.4}{593.6}{217.3}{14.0}{b}{Second-Species (2:1) Counterpoint}
 \rowtext{150.4}{611.2}{273.2}{10.5}{r}{In 2:1 counterpoint, one melody uses rhythmic values that}
 \rowtext{415.8}{611.4}{94.7}{10.5}{r}{are twice as fast as}
 \rowtext{150.6}{624.6}{349.6}{10.5}{r}{the other. In addition to parallel, similar, and contrary motions, 2:1 counter-}
 \rowtext{150.4}{636.4}{350.3}{10.5}{r}{point allows for one more motion that will complete our list: When one voice}
-\rowtext{150.4}{649.0}{350.4}{10.5}{r}{moves while another remains stationary, the voices create oblique motion}
+\rowtext{150.4}{649.0}{350.4}{10.5}{r}{moves while another remains stationary, the voices create \textbf{oblique motion}}
 \rowtext{151.0}{659.4}{65.4}{10.5}{r}{(Example 2.4).}
+\ruleat{54}{36}{445}
+\ruleat{54}{70}{445}
+\scorebox{54}{157}{433}{79}{ch02-03}
+\ink{\foreach \x/\z/\label/\desc in {73/255/“bad” direct fifths/upper voice leaps,265/360/“good” direct octaves/upper voice steps,375/466/“good” direct fifths/upper voice steps}{
+\draw(\x,163)--(\x,166)--(\z,166)--(\z,163);
+\node at({(\x+\z)/2},174){\label};\node at({(\x+\z)/2},184){(\desc)};}
+\foreach \x in {80,134,188,270,323,378,431}{
+ \draw(\x,96)--(\x+13,89)--(\x+26,96);
+ \draw(\x,148)--(\x+13,155)--(\x+26,148);}}
+\rowtext{165}{371}{26}{10.5}{r}{point.}
+\ruleat{97}{549}{41}
+\rowtext{125}{559}{12}{8}{r}{2.1}
+\ruleat{150}{602}{349}
 \endleaf
