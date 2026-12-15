@@ -1,7 +1,7 @@
 # Graduate Review of Tonal Theory
 
 Steven G. Laitz and Christopher Bartlette, Oxford University Press, 2010.
-The scan identified by `scan.sha256` is the sole source for this reconstruction.
+The scan identified by `scan.sha256` supplies the text and notation. Bibliographic checks are cited in ERRATA.md.
 The PDF retains all 296 leaves in scan order. Printed page 1 is PDF page 21.
 
 ## Working edition

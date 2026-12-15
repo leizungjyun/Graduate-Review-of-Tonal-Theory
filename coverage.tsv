@@ -106,10 +106,10 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 105	85	28	ch06-21a,ch06-21b	no	chapter proof, musical audit pending
 106	86	23	ch06-22,ch06-23	no	chapter proof, musical audit pending
 107	87	22	ch06-24,ch06-25	no	chapter proof, musical audit pending
-108	88	22		yes	pending
-109	89	25		yes	pending
-110	90	20		yes	pending
-111	91	24		yes	pending
+108	88	22	ch07-01	no	chapter proof, musical audit pending
+109	89	25	ch07-02,ch07-03	no	chapter proof, musical audit pending
+110	90	22	ch07-04a,ch07-04b,ch07-05a	no	chapter proof, musical audit pending
+111	91	24	ch07-05b,ch07-06,ch07-07	no	chapter proof, musical audit pending
 112	92	20		yes	pending
 113	93	38		yes	pending
 114	94	17		yes	pending
