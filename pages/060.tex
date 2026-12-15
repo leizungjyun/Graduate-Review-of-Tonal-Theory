@@ -1,11 +1,10 @@
 \leaf{060}{533.4}{698.4}
-\art{060}
 \rowtext{56.4}{30.6}{10.6}{8}{r}{40}
 \rowtext{152.0}{30.8}{168.3}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{152.0}{59.2}{348.2}{10.5}{r}{instability). Of course, the distinction between consonance and dissonance}
 \rowtext{152.0}{71.6}{348.7}{10.5}{r}{is not ironclad but depends on the immediate musical context. For example,}
-\rowtext{152.2}{83.6}{348.1}{10.5}{r}{the minor sixth C-A? in Example 3.1A is consonant if either F or A’ appears}
-\rowtext{151.8}{96.4}{349.4}{10.5}{r}{below it (creating an F-minor triad or an A’-major triad, as in Example 3.1B)}
+\rowtext{152.2}{83.6}{348.1}{10.5}{r}{the minor sixth C–A$\flat$ in Example 3.1A is consonant if either F or A$\flat$ appears}
+\rowtext{151.8}{96.4}{349.4}{10.5}{r}{below it (creating an F-minor triad or an A$\flat$-major triad, as in Example 3.1B)}
 \rowtext{56.6}{136.6}{70.5}{10.5}{b}{EXAMPLE 3.1}
 \rowtext{167.2}{255.8}{333.5}{10.5}{r}{Dissonant intervals—with their harmonic and melodic instability—}
 \rowtext{152.0}{268.2}{348.6}{10.5}{r}{provide musical tension and energy. Only through resolution can this energy}
@@ -16,16 +15,28 @@
 \rowtext{152.4}{328.2}{74.0}{10.5}{r}{important notes.}
 \rowtext{56.6}{353.0}{71.3}{10.5}{b}{EXAMPLE 3.2}
 \rowtext{167.0}{487.2}{335.0}{10.5}{r}{The octave is stable, but the dissonant major seventh (B over C) requires}
-\rowtext{152.0}{500.0}{350.0}{10.5}{r}{resolution. Depending on the direction of the line, 7 will either ascend to 1 or}
-\rowtext{152.2}{511.8}{349.1}{10.5}{r}{descend to 6, where, in the latter case, it forms a consonant sixth with the bass.}
+\rowtext{152.0}{500.0}{350.0}{10.5}{r}{resolution. Depending on the direction of the line, $\hat7$ will either ascend to $\hat1$ or}
+\rowtext{152.2}{511.8}{349.1}{10.5}{r}{descend to $\hat6$, where, in the latter case, it forms a consonant sixth with the bass.}
 \rowtext{152.0}{524.0}{350.6}{10.5}{r}{And while the sixth is more stable than the seventh, it is less stable than the}
 \rowtext{152.0}{535.0}{350.5}{10.5}{r}{following perfect fifth, to which the sixth resolves. We can see that the depen-}
 \rowtext{152.2}{548.0}{350.5}{10.5}{r}{dence between various intervals establishes a hierarchical relationship be-}
 \rowtext{152.0}{559.6}{349.7}{10.5}{r}{tween consonance and dissonance. If we view this scale as a crude melody, we}
-\rowtext{151.8}{571.4}{350.0}{10.5}{r}{now see that the passing tones B, A, FE, and D (7, 6, 4, and 2) appear between}
+\rowtext{151.8}{571.4}{350.0}{10.5}{r}{now see that the passing tones B, A, F, and D ($\hat7$, $\hat6$, $\hat4$, and $\hat2$) appear between}
 \rowtext{152.2}{584.8}{350.2}{10.5}{r}{and therefore connect the stable pitches C, E, G, whose combination results in}
 \rowtext{152.2}{596.2}{350.4}{10.5}{r}{a triad. Since these passing tones are not members of the underlying C-major}
-\rowtext{152.0}{609.4}{349.8}{10.5}{r}{triad, which is implied by the sustained C in the bass, we call them nonchord}
-\rowtext{152.0}{620.8}{350.4}{10.5}{r}{tones (also called nonharmonic tones). Thus passing tones (P) tend to create ten-}
+\rowtext{152.0}{609.4}{349.8}{10.5}{r}{triad, which is implied by the sustained C in the bass, we call them \textbf{nonchord}}
+\rowtext{152.0}{620.8}{350.4}{10.5}{r}{\textbf{tones} (also called \emph{nonharmonic tones}). Thus passing tones (P) tend to create ten-}
 \rowtext{152.2}{632.6}{198.1}{10.5}{r}{sion that requires resolution by chord tones.}
+\ruleat{56}{36}{445}\ruleat{56}{144}{445}\ruleat{56}{362}{445}
+\rowtext{152}{109}{294}{10.5}{r}{but is unstable if C or E$\flat$ appears in the bass (Example 3.1C–D).}
+\scorebox{152}{218}{176}{52}{ch03-01}
+\scorebox{152}{458}{221}{51}{ch03-02}
+\ink{
+\foreach \x/\l in {160/A,198/B,241/C,286/D}{\node at(\x,155){\l.};}
+\foreach \x/\l in {176/m6,212/F or A$\flat$,265/C,309/E$\flat$}{\node at(\x,226){\l};}
+\draw[->](250,181)--(261,182);\draw[->](295,181)--(305,182);\draw[->](295,189)--(301,190);
+\foreach \x/\l in {177/PC,201/D,226/IC,250/PC,274/D,298/IC,322/D,346/PC}{\node at(\x,434){\l};}
+\foreach \x in {201,226,274,322}{\node at(\x,400){P};}
+\foreach \x/\z in {177/250,250/298,298/346}{\draw[<->](\x,398) to[bend left=35] (\z,398);}
+\draw[<->](173,398) .. controls (223,358) and (301,358) .. (350,398);}
 \endleaf
