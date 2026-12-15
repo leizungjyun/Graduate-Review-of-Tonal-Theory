@@ -1,7 +1,7 @@
 from pathlib import Path
 import pymupdf as f
 import numpy as np
-for s in Path('music').glob('*.ly'):
+for s in list(Path('music').glob('*.ly'))+list(Path('build').glob('note-*.ly')):
  doc=f.open(f'build/{s.stem}.pdf')
  assert len(doc)==1
  p=doc[0]

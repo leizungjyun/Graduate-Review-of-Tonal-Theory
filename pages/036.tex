@@ -1,18 +1,44 @@
 \leaf{036}{533.4}{698.4}
-\art{036}
 \rowtext{53.6}{28.2}{9.8}{8}{r}{16}
 \rowtext{148.4}{28.2}{168.1}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{52.8}{57.8}{71.6}{10.5}{b}{EXAMPLE 1.6}
-\rowtext{134.0}{57.8}{144.5}{10.5}{r}{Pitch and Octave Designations}
-\rowtext{163.6}{262.2}{332.7}{10.5}{r}{Pitch class refers to all pitches with the same letter name. Thus, the notes}
+\rowtext{134.0}{57.8}{144.5}{10.5}{b}{Pitch and Octave Designations}
+\rowtext{163.6}{262.2}{332.7}{10.5}{r}{\textbf{Pitch class} refers to all pitches with the same letter name. Thus, the notes}
 \rowtext{148.6}{275.0}{348.4}{10.5}{r}{in Example 1.7 are in the pitch class “E,” but they are the pitches E4, E5, and}
 \rowtext{148.6}{287.0}{347.7}{10.5}{r}{E6. In this text, we will generally refer to a pitch by its pitch-class designation,}
 \rowtext{148.6}{298.6}{277.4}{10.5}{r}{unless it is necessary to distinguish pitches by octave number.}
 \rowtext{53.2}{338.4}{71.2}{10.5}{b}{EXAMPLE 1.7}
-\rowtext{134.2}{338.4}{111.2}{10.5}{r}{Pitch versus Pitch Class}
-\rowtext{163.4}{421.6}{333.3}{10.5}{r}{Pitches that sound the same but have different names are enharmonically}
-\rowtext{148.6}{434.4}{347.8}{10.5}{r}{equivalent. For example, in Example 1.8, we see that F\# and G! are enharmon-}
+\rowtext{134.2}{338.4}{111.2}{10.5}{b}{Pitch versus Pitch Class}
+\rowtext{163.4}{421.6}{333.3}{10.5}{r}{Pitches that sound the same but have different names are \textbf{enharmonically}}
+\rowtext{148.6}{434.4}{347.8}{10.5}{r}{\textbf{equivalent.} For example, in Example 1.8, we see that F$\sharp$ and G$\flat$ are enharmon-}
 \rowtext{148.6}{457.6}{205.7}{10.5}{r}{different functions—but they sound the same.}
 \rowtext{53.0}{498.4}{71.3}{10.5}{b}{EXAMPLE 1.8}
-\rowtext{134.0}{498.4}{166.3}{10.5}{r}{Enharmonically Equivalent Pitches}
+\rowtext{134.0}{498.4}{166.3}{10.5}{b}{Enharmonically Equivalent Pitches}
+\ruleat{53}{33}{444}\ruleat{53}{66}{444}
+\scorebox{53}{172}{432}{92}{ch01-06}
+\ink{
+  \foreach \k in {0,...,51} {
+    \draw[thin] (58+8.16*\k,198) rectangle ++(8.16,32);
+    \pgfmathtruncatemacro{\pc}{mod(\k,7)}
+    \ifnum\k<51\ifnum\pc=1\else\ifnum\pc=4\else
+      \fill (64+8.16*\k,198) rectangle ++(4.5,22);
+    \fi\fi\fi
+  }
+  \node at (79,180) {C$^1$};
+  \draw[densely dashed] (79,186)--(79,198);
+  \foreach \x/\y/\a/\b in {132/171/1/2,189/162/2/3,246/157/3/4,302/97/4/5,359/89/5/6,416/80/6/7,473/74/7/8}{
+   \node at (\x,\y) {B$^\a$ C$^\b$};
+   \foreach \i in {-4,4} {\draw[gray,densely dotted] (\x+\i,\y+6)--(\x+\i,198);}
+  }
+  \node at (249,98) {C$^4$};
+  \foreach \x/\y/\z in {79/153/148,136/145/140,193/137/130,250/130/125,307/123/120,364/111/108,421/107/107}
+    \draw[semithick] (\x,\y+2)--(\x,\y)--(\x+48,\z)--(\x+48,\z+2);
+}
+\ruleat{53}{346}{444}
+\scorebox{148}{385}{134}{29}{ch01-07}
+\rowtext{149}{446}{347}{10.5}{r}{ically equivalent. F$\sharp$ and G$\flat$ are different notes—and, as we will see, they have}
+\ruleat{53}{506}{444}
+\scorebox{52}{603}{429}{30}{ch01-08}
+\ink{\foreach \x/\z/\y in {107/441/518,142/405/525,176/371/532,193/350/539,223/308/546,251/285/553}
+  \draw[<->] (\x,571)--(\x,\y)--(\z,\y)--(\z,571);}
 \endleaf

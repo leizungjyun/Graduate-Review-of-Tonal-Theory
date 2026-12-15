@@ -1,11 +1,11 @@
 pdf_page	label	text_lines	engraved_music	scan_layer	proof
 1	Scan 1	0		yes	pending
-2	Scan 2	0		no	pending
-3	Scan 3	0		no	pending
+2	Scan 2	0		no	blank checked
+3	Scan 3	0		no	blank checked
 4	Scan 4	0		yes	pending
-5	i	2		no	pending
-6	ii	4		no	pending
-7	iii	11		no	pending
+5	i	2		no	title or credit page recreated
+6	ii	4		no	title or credit page recreated
+7	iii	11		no	title or credit page recreated
 8	iv	63		yes	pending
 9	v	28		yes	pending
 10	vi	43		yes	pending
@@ -17,32 +17,32 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 16	xii	49		yes	pending
 17	xiii	45		yes	pending
 18	xiv	44		yes	pending
-19	xv	0		yes	pending
-20	xvi	0		yes	pending
-21	1	37		no	pending
-22	2	51		no	pending
-23	3	35	01	no	pending
-24	4	24	02,03	no	pending
-25	5	31	04,05a	no	pending
-26	6	15	05b,06a	no	pending
-27	7	23	06b,07,08	no	pending
-28	8	34	09,10	no	pending
-29	9	25	11,12	no	pending
-30	10	27		yes	pending
-31	11	38		yes	pending
-32	12	28		yes	pending
-33	13	15		yes	pending
-34	14	23		yes	pending
-35	15	29		yes	pending
-36	16	15		yes	pending
-37	17	38		yes	pending
-38	18	24		yes	pending
-39	19	39		yes	pending
-40	20	20		yes	pending
-41	21	25		yes	pending
-42	22	29		yes	pending
-43	23	48		yes	pending
-44	24	5		yes	pending
+19	xv	2		no	half title or blank checked
+20	xvi	0		no	half title or blank checked
+21	1	37		no	introductory proof, musical audit pending
+22	2	51		no	introductory proof, musical audit pending
+23	3	35	01	no	introductory proof, musical audit pending
+24	4	24	02,03	no	introductory proof, musical audit pending
+25	5	31	04,05a	no	introductory proof, musical audit pending
+26	6	15	05b,06a	no	introductory proof, musical audit pending
+27	7	23	06b,07,08	no	introductory proof, musical audit pending
+28	8	34	09,10	no	introductory proof, musical audit pending
+29	9	25	11,12	no	introductory proof, musical audit pending
+30	10	29		no	chapter proof, musical audit pending
+31	11	47		no	chapter proof, musical audit pending
+32	12	30	ch01-01,ch01-02a	no	chapter proof, musical audit pending
+33	13	16	ch01-02b,ch01-03	no	chapter proof, musical audit pending
+34	14	27	ch01-04a,ch01-04b	no	chapter proof, musical audit pending
+35	15	32	ch01-05a,ch01-05b	no	chapter proof, musical audit pending
+36	16	16	ch01-06,ch01-07,ch01-08	no	chapter proof, musical audit pending
+37	17	39	ch01-09	no	chapter proof, musical audit pending
+38	18	25	ch01-10,ch01-11,ch01-12	no	chapter proof, musical audit pending
+39	19	30		no	chapter proof, musical audit pending
+40	20	21	ch01-14-c,ch01-14-g,ch01-14-d,ch01-14-a,ch01-14-e,ch01-14-b,ch01-14-ces,ch01-14-fis,ch01-14-ges,ch01-14-des,ch01-14-cis,ch01-14-as,ch01-14-es,ch01-14-bes,ch01-14-f,ch01-15	no	chapter proof, musical audit pending
+41	21	27	ch01-16,ch01-17a,ch01-17b	no	chapter proof, musical audit pending
+42	22	34	ch01-18	no	chapter proof, musical audit pending
+43	23	48		no	chapter proof, musical audit pending
+44	24	6	ch01-19	no	chapter proof, musical audit pending
 45	25	34		yes	pending
 46	26	34		yes	pending
 47	27	28		yes	pending
@@ -274,7 +274,7 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 273	253	29		yes	pending
 274	254	31		yes	pending
 275	255	17		yes	pending
-276	256	3		no	pending
+276	256	3		no	tables transcribed
 277	257	38		yes	pending
 278	258	60		yes	pending
 279	259	101		yes	pending
@@ -289,9 +289,9 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 288	268	134		yes	pending
 289	269	136		yes	pending
 290	270	120		yes	pending
-291	End 1	0		yes	pending
-292	End 2	0		no	pending
+291	End 1	0		no	blank checked
+292	End 2	0		no	blank checked
 293	End 3	0		yes	pending
-294	End 4	0		no	pending
+294	End 4	0		no	blank checked
 295	End 5	0		yes	pending
 296	End 6	0		yes	pending

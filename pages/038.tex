@@ -1,27 +1,55 @@
 \leaf{038}{533.4}{698.4}
-\art{038}
 \rowtext{55.4}{27.2}{10.0}{8}{r}{18}
 \rowtext{150.4}{27.0}{168.3}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{54.8}{57.2}{76.9}{10.5}{b}{EXAMPLE 1.10}
-\rowtext{141.8}{57.2}{78.7}{10.5}{r}{The Major Scale}
-\rowtext{165.0}{158.8}{334.2}{10.5}{r}{We will focus on two specific types of scales, the major scale and the mi-}
-\rowtext{150.4}{171.2}{348.8}{10.5}{r}{nor scale, each of which is distinguished by the way its seven different pitches}
-\rowtext{150.4}{183.0}{348.9}{10.5}{r}{are distributed within the octave. Major scales contain the same pattern of half}
-\rowtext{150.4}{195.4}{348.6}{10.5}{r}{steps (or “semitones,” which are adjacent keys on a piano keyboard) and}
-\rowtext{150.2}{207.6}{348.8}{10.5}{r}{whole steps (or “tones,” which consist of two half steps or semitones). The}
+\rowtext{141.8}{57.2}{78.7}{10.5}{b}{The Major Scale}
+\rowtext{165.0}{158.8}{334.2}{10.5}{r}{We will focus on two specific types of scales, the \textbf{major scale} and the \textbf{mi-}}
+\rowtext{150.4}{171.2}{348.8}{10.5}{r}{\textbf{nor scale}, each of which is distinguished by the way its seven different pitches}
+\rowtext{150.4}{183.0}{348.9}{10.5}{r}{are distributed within the octave. Major scales contain the same pattern of \textbf{half}}
+\rowtext{150.4}{195.4}{348.6}{10.5}{r}{\textbf{steps} (or “semitones,” which are adjacent keys on a piano keyboard) and}
+\rowtext{150.2}{207.6}{348.8}{10.5}{r}{\textbf{whole steps} (or “tones,” which consist of two half steps or semitones). The}
 \rowtext{150.2}{218.8}{348.5}{10.5}{r}{pattern for major scales is W-W-H-W-W-W-H. Example 1.10 is an example}
 \rowtext{150.4}{231.0}{81.6}{10.5}{r}{of a C major scale.}
-\rowtext{165.2}{242.2}{334.0}{10.5}{r}{Minor scales are differentiated from major scales primarily by scale degree}
+\rowtext{165.2}{242.2}{334.0}{10.5}{r}{\textbf{Minor scales} are differentiated from major scales primarily by scale degree}
 \rowtext{150.2}{255.4}{242.6}{10.5}{r}{3, which is one half step lower than in the major scale.}
 \rowtext{54.8}{281.8}{76.0}{10.5}{b}{EXAMPLE 1.11}
-\rowtext{141.8}{282.8}{271.9}{10.5}{r}{Mozart, Piano Sonata in A minor, K. 310, Allegro maestoso}
+\rowtext{141.8}{282.8}{271.9}{10.5}{b}{Mozart, Piano Sonata in A minor, K. 310, \emph{Allegro maestoso}}
 \rowtext{164.8}{380.0}{335.1}{10.5}{r}{The diatonic collection in Example 1.11 contains the following pitch}
-\rowtext{150.0}{393.0}{349.7}{10.5}{r}{classes: A, B, C, D, E, F, and Gt. Clearly, A is the tonic, accomplished by the}
-\rowtext{150.0}{405.0}{348.6}{10.5}{r}{leading tone (G\#), the prominence of A in the texture, and—as in major—the}
+\rowtext{150.0}{393.0}{349.7}{10.5}{r}{classes: A, B, C, D, E, F, and G$\sharp$. Clearly, A is the tonic, accomplished by the}
+\rowtext{150.0}{405.0}{348.6}{10.5}{r}{leading tone (G$\sharp$), the prominence of A in the texture, and—as in major—the}
 \rowtext{150.0}{417.0}{348.3}{10.5}{r}{dominant (E) and the mediant (C) as important assistants to A. The difference}
 \rowtext{149.8}{428.6}{350.1}{10.5}{r}{in sound color in this scale versus the major scale can be attributed in large}
 \rowtext{149.8}{440.8}{349.5}{10.5}{r}{measure to the ordering of half and whole steps from tonic to dominant: The}
 \rowtext{149.8}{452.8}{349.3}{10.5}{r}{major scale has the pattern W-W-H-W, while the minor scale has the pattern}
 \rowtext{54.2}{489.8}{76.7}{10.5}{b}{EXAMPLE 1.12}
-\rowtext{141.2}{489.8}{80.3}{10.5}{r}{The Minor Scale}
+\rowtext{141.2}{489.8}{80.3}{10.5}{b}{The Minor Scale}
+\ruleat{55}{32}{443}
+\ruleat{55}{65}{443}
+\scorebox{55}{118}{405}{23}{ch01-10}
+\ink{
+ \foreach \i/\t in {0/tonic,1/supertonic,2/mediant,3/subdominant,4/dominant,5/submediant,6/leading,7/tonic}{
+    \pgfmathtruncatemacro{\a}{mod(\i,7)+1}
+    \node at (75+48.15*\i,77) {$\widehat{\a}$};
+    \node at (75+48.15*\i,87) {\t};
+ }
+ \node at (364,95){tone};
+ \foreach \i/\t in {0/W,1/W,2/H,3/W,4/W,5/W,6/H} \node at (99+48.15*\i,131){\t};
+}
+\ruleat{55}{291}{423}
+\scorebox{54}{356}{432}{56}{ch01-11}
+\rowtext{150}{465}{130}{10.5}{r}{W–H–W–W (Example 1.12).}
+\ruleat{54}{499}{444}
+\scorebox{54}{642}{428}{123}{ch01-12}
+\ink{
+ \foreach \y/\label in {517/natural,565/harmonic,619/melodic}{
+    \node[anchor=west] at (195,\y-10){\label};
+    \foreach \i/\n in {0/6,1/7,2/1,3/7,4/6} \node at (214+27*\i,\y){$\widehat{\n}$};
+ }
+ \foreach \x/\n in {70/1,97/2,124/3,151/4,178/5,350/5,377/4,404/3,431/2,458/1} \node at (\x,565){$\widehat{\n}$};
+ \draw (196,523)--(196,638) (344,523)--(344,638);
+ \foreach \x in {241,295} \node at (\x,544){(subtonic)};
+ \node at (295,653){(subtonic)};
+ \draw[->] (240,594)--(266,592); \draw[->] (311,593)--(338,595);
+ \draw[->] (211,646)--(265,643); \draw[->] (296,643)--(346,646);
+}
 \endleaf

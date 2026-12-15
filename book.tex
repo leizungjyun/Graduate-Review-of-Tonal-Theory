@@ -22,6 +22,9 @@
 \newcommand\ruleat[3]{\put(#1,-#2){\color{black!55}\rule{#3bp}{.45bp}}}
 \newcommand\staffband[1]{\multiput(0,-#1)(0,-9.5){5}{\color{black!40}\rule{\W bp}{1.35bp}}}
 \newcommand\scorebox[5]{\put(#1,-#2){\includegraphics[width=#3bp,height=#4bp]{build/#5-tight.pdf}}}
+\newcommand\dur[1]{\raisebox{-.6bp}{\includegraphics[height=10bp]{build/note-#1-tight.pdf}}}
+\usepackage{tikz}
+\newcommand\ink[1]{\put(0,0){\begin{tikzpicture}[overlay,x=1bp,y=-1bp,line width=.4bp,>=stealth,every node/.style={inner sep=0pt,font=\fontsize{8bp}{9bp}\selectfont}]#1\end{tikzpicture}}}
 \begin{document}
 \input{build/order}
 \end{document}

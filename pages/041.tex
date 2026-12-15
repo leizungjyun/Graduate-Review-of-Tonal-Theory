@@ -1,21 +1,20 @@
 \leaf{041}{533.4}{698.4}
-\art{041}
 \rowtext{127.2}{35.8}{135.7}{8}{r}{Chapter 1 Musical Time and Space}
 \rowtext{466.4}{35.2}{10.4}{8}{r}{21}
-\rowtext{142.2}{64.0}{336.9}{10.5}{r}{Intervals thus far are generic, since they only label the distance spanned by}
-\rowtext{127.0}{77.6}{349.3}{10.5}{r}{pitch letters. C to E is a third, but so are C—E), CHE, C—E\#, CH Et, C+-E\#, and so}
-\rowtext{127.2}{89.0}{349.7}{10.5}{r}{on. In order to distinguish the quality of an interval, we use a specific size. We}
+\rowtext{142.2}{64.0}{336.9}{10.5}{r}{Intervals thus far are \textbf{generic}, since they only label the distance spanned by}
+\rowtext{127.0}{77.6}{349.3}{10.5}{r}{pitch letters. C to E is a third, but so are C–E$\flat$, C$\sharp$–E, C$\flat$–E$\sharp$, C$\sharp$–E$\sharp$, C$\flat$$\flat$–E$\sharp$, and so}
+\rowtext{127.2}{89.0}{349.7}{10.5}{r}{on. In order to distinguish the \textbf{quality} of an interval, we use a \textbf{specific size}. We}
 \rowtext{127.2}{101.6}{348.5}{10.5}{r}{group intervals into two basic categories: the unison, fourth, fifth, and octave}
-\rowtext{127.2}{113.6}{349.1}{10.5}{r}{are perfect (P) intervals, and the rest are major (M)/minor (m) intervals. Each}
+\rowtext{127.2}{113.6}{349.1}{10.5}{r}{are \textbf{perfect (P)} intervals, and the rest are \textbf{major (M)/minor (m)} intervals. Each}
 \rowtext{127.0}{125.6}{348.5}{10.5}{r}{note in a major scale, when measured above the tonic, creates a perfect or ma-}
 \rowtext{126.6}{136.6}{123.4}{10.5}{r}{jor interval (Example 1.16).}
 \rowtext{30.0}{172.8}{78.2}{10.5}{b}{EXAMPLE 1.16}
-\rowtext{118.8}{173.0}{254.3}{10.5}{r}{Specific Intervals Above the Tonic in the Major Scale}
+\rowtext{118.8}{173.0}{254.3}{10.5}{b}{Specific Intervals Above the Tonic in the Major Scale}
 \rowtext{142.0}{257.6}{333.5}{10.5}{r}{Major intervals can be transformed into other interval qualities by increas-}
 \rowtext{127.2}{270.0}{349.5}{10.5}{r}{ing or decreasing the interval size. If we increase a major interval by one half}
-\rowtext{127.2}{282.4}{348.2}{10.5}{r}{step, an augmented (A) interval results. If we decrease a major interval by one}
+\rowtext{127.2}{282.4}{348.2}{10.5}{r}{step, an \textbf{augmented} (A) interval results. If we decrease a major interval by one}
 \rowtext{127.0}{294.4}{348.5}{10.5}{r}{half step, we get a minor interval; if we further decrease the interval by an-}
-\rowtext{127.0}{306.8}{349.7}{10.5}{r}{other half step, a diminished (d) interval results (Example 1.17A). Perfect in-}
+\rowtext{127.0}{306.8}{349.7}{10.5}{r}{other half step, a \textbf{diminished} (d) interval results (Example 1.17A). Perfect in-}
 \rowtext{127.0}{318.0}{351.8}{10.5}{r}{tervals can also be transformed into augmented and diminished intervals by}
 \rowtext{127.0}{330.2}{349.0}{10.5}{r}{increasing or decreasing the interval size by one half step, respectively (Exam-}
 \rowtext{126.8}{342.8}{349.3}{10.5}{r}{ple 1.17B). Thus, major, minor, and perfect intervals can all become aug-}
@@ -25,4 +24,30 @@
 \rowtext{29.6}{413.8}{78.1}{10.5}{b}{EXAMPLE 1.17}
 \rowtext{50.0}{442.4}{229.2}{10.5}{r}{Transforming Major and Minor Intervals (2, 3, 6, 7)}
 \rowtext{47.4}{589.8}{184.4}{10.5}{r}{Transforming Perfect Intervals (1, 4, 5, 8)}
+\ruleat{29}{41}{446}\ruleat{29}{181}{446}
+\scorebox{126}{212}{347}{25}{ch01-16}
+\ink{\foreach \x/\n in {151/P1,192/M2,232/M3,272/P4,312/P5,352/M6,392/M7,432/P8}\node at (\x,222){\n};}
+\ruleat{29}{422}{446}
+\rowtext{29}{442}{9}{10}{r}{A.}
+\scorebox{126}{498}{245}{25}{ch01-17a}
+\rowtext{29}{590}{9}{10}{r}{B.}
+\scorebox{126}{648}{245}{25}{ch01-17b}
+\ink{
+\foreach \y in {459,609} {
+ \node at (149,\y){smaller};\node at (357,\y){larger};
+ \draw[<->,dashed](165,\y)--(344,\y);
+ \node at (164,\y+10){diminished};\node at (325,\y+10){augmented};
+}
+\node at(227,469){minor};\node at(275,469){major};
+\node at(245,619){perfect};
+\draw (204,463) rectangle (300,521);\draw[dashed] (253,463)--(253,521);
+\draw (225,613) rectangle (265,671);
+\foreach \x in {164,253,325} \draw[->](\x,531)--(\x,560);
+\foreach \x/\n in {164/d3,228/m3,325/A3} {
+ \draw[<->](\x-16,500)--(\x-16,506)--(\x+16,506)--(\x+16,500);\node at(\x,513){\n};
+}
+\node at(275,513){M3};\node at(245,663){P5};
+\foreach \x/\n in {164/d5,325/A5} {
+ \draw[<->](\x-16,650)--(\x-16,656)--(\x+16,656)--(\x+16,650);\node at(\x,663){\n};
+}}
 \endleaf

@@ -16,6 +16,10 @@ pdf.set_page_labels([dict(startpage=0,prefix='Scan ',style='D'),dict(startpage=4
 pdf.save('graduate-review-of-tonal-theory.pdf',garbage=3,deflate=True)
 doc=fitz.open('graduate-review-of-tonal-theory.pdf')
 assert doc.get_toc()==toc
+proof={}
+for line in Path('review.tsv').read_text().splitlines():
+    a,b,note=line.split('\t')
+    for i in range(int(a),int(b)+1):proof[i]=note
 report=['pdf_page\tlabel\ttext_lines\tengraved_music\tscan_layer\tproof']
 for n,p in enumerate(doc,1):
     if (n-1)%20==0:
@@ -33,6 +37,6 @@ for n,p in enumerate(doc,1):
     grid.paste(im,(x,y));draw.text((x,y+281),str(n),fill='black')
     if n%20==0 or n==296:grid.save(f'build/contact-{n:03}.jpg',quality=90)
     scores=re.findall(r'\\scorebox(?:\{[^}]+\}){4}\{([^}]+)\}',src)
-    report.append('\t'.join([str(n),p.get_label(),str(src.count('\\rowtext')),','.join(scores),'yes' if '\\art{' in src else 'no','pending']))
+    report.append('\t'.join([str(n),p.get_label(),str(src.count('\\rowtext')),','.join(scores),'yes' if '\\art{' in src else 'no',proof.get(n,'pending')]))
 Path('coverage.tsv').write_text('\n'.join(report)+'\n')
 print('Rendered',len(doc),'pages and verified',len(toc),'bookmarks.')

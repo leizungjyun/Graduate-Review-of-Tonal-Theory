@@ -40,3 +40,11 @@ unreviewed page stays pending even when it passes the rendering checks.
 The outputs go to /tmp/page23.png. A clip can be appended as four
 comma-separated coordinates. `extract.py` documents the initial OCR
 import. Do not regenerate manually edited pages from it.
+
+Chapter 1 uses LilyPond sources prefixed with ch01, including 15 key
+signatures for the circle of fifths. Example 1.13 is a LaTeX table. The
+keyboard and arrows use TikZ. Original workbook and recording pictograms
+have not yet been recreated. Use the individual page text and score
+variables to make corrections. The preview command
+`sh preview.sh 36 37 38` builds selected pages from prepared scores.
+The proof notes in review.tsv are inclusive ranges of PDF page numbers.
