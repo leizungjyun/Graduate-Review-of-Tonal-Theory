@@ -1,17 +1,39 @@
 \leaf{094}{533.4}{698.4}
-\art{094}
 \rowtext{60.4}{31.0}{10.3}{8}{r}{74}
 \rowtext{156.2}{31.0}{168.5}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{78.8}{60.2}{122.6}{10.5}{r}{Foster, “Beautiful Dreamer”}
 \rowtext{60.4}{235.0}{71.3}{10.5}{b}{EXAMPLE 6.2}
-\rowtext{157.4}{382.6}{206.7}{10.5}{r}{The Subdominant (IV in Major, iv in Minor)}
+\rowtext{157.4}{382.6}{206.7}{10.5}{i}{\textbf{The Subdominant (IV in Major, iv in Minor)}}
 \rowtext{156.0}{396.2}{350.0}{10.5}{r}{Composers frequently choose the subdominant as the pre-dominant chord be-}
-\rowtext{156.0}{408.6}{349.3}{10.5}{r}{cause the I-IV motion proceeds by descending fifth (the most convincing root}
-\rowtext{155.8}{421.0}{349.1}{10.5}{r}{motion in tonal music) and the bass’s-ascent from 4 to 5 creates a smooth mo-}
+\rowtext{156.0}{408.6}{349.3}{10.5}{r}{cause the I–IV motion proceeds by descending fifth (the most convincing root}
+\rowtext{155.8}{421.0}{349.1}{10.5}{r}{motion in tonal music) and the bass’s ascent from $\hat4$ to $\hat5$ creates a smooth mo-}
 \rowtext{156.0}{432.6}{349.5}{10.5}{r}{tion to the dominant (Example 6.2). As the bass ascends by step, the upper}
-\rowtext{155.8}{445.0}{349.4}{10.5}{r}{voices usually descend, to avoid voice- keane, problems. Example 6.3 shows}
-\rowtext{155.6}{456.8}{350.5}{10.5}{r}{how IV can move to V’. Note that the soprano’s 4 prepares the seventh of the}
+\rowtext{155.8}{445.0}{349.4}{10.5}{r}{voices usually descend, to avoid voice-leading problems. Example 6.3 shows}
+\rowtext{155.6}{456.8}{350.5}{10.5}{r}{how IV can move to V$^7$. Note that the soprano’s $\hat4$ prepares the seventh of the}
 \rowtext{155.8}{467.8}{94.8}{10.5}{r}{upcoming dominant.}
 \rowtext{59.8}{506.2}{71.6}{10.5}{b}{EXAMPLE 6.3}
-\rowtext{205.2}{529.8}{138.3}{10.5}{r}{note how 4 prepares the seventh of V7}
+\rowtext{205.2}{529.8}{138.3}{10.5}{r}{note how $\hat4$ prepares the seventh of V$^7$}
+\ruleat{60}{37}{447}\discmark{500}{58}\rowtext{60}{60}{9}{10.5}{r}{B.}
+\scorebox{44}{181}{476}{108}{ch06-01b}
+\ruleat{60}{243}{446}\ruleat{60}{514}{446}\discmark{503}{241}
+\scorebox{155}{332}{266}{73}{ch06-02}
+\scorebox{155}{627}{241}{63}{ch06-03}
+\ink{
+\node at(65,190){E$\flat$:};
+\foreach \x/\l/\h in {88/I/T,194/ii$^6$/PD,300/V$^7$/D,425/I/T}{\node at(\x,190){\l};\node at(\x,200){\h};}
+\foreach \x/\l in {166/A,266/B,365/C}{\node at(\x,254){\l.};}
+\node at(179,340){C:};
+\foreach \x in {193,271,348}{
+\draw[->](\x+21,262)--(\x+32,265);
+\draw[->](\x+3,318)--(\x+15,324);\draw[->](\x+20,324)--(\x+32,322);
+\node at(\x+9,340){D5};\node at(\x+27,340){A2};}
+\foreach \y in {272,316}{\node at(173,\y){\large(};\node at(187,\y){\large)};}
+\node at(165,554){A.};\node at(277,554){B.};
+\node at(230,540){Major};\node at(343,540){Minor};
+\draw[->](211,534)--(208,548);\draw[->](316,534)--(322,548);
+\foreach \x/\l in {187/3,208/4,256/3,301/3,322/4,373/3}{\node at(\x,557){$\hat\l$};}
+\draw(213,557)--(234,557) (328,557)--(351,557);
+\node at(165,636){G:};\node at(279,636){g:};
+\foreach \x/\l/\h in {187/I/T,208/IV/PD,234/V$^7$/D,256/I/T,301/i/T,322/iv/PD,351/V$^7$/D,373/i/T}{\node at(\x,636){\l};\node at(\x,646){\h};}
+\foreach \x in {234,351}{\draw(\x-4,650)--(\x-4,653)--(\x+26,653)--(\x+26,650);\node at(\x+11,659){IAC};}}
 \endleaf

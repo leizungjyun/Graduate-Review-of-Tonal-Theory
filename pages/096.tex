@@ -1,20 +1,51 @@
 \leaf{096}{533.4}{698.4}
-\art{096}
 \rowtext{58.8}{32.4}{10.6}{8}{r}{76}
 \rowtext{154.6}{32.6}{168.1}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{154.4}{61.4}{349.5}{10.5}{r}{has an unsettling effect given its exposed tritone between the bass and an up-}
-\rowtext{154.4}{74.2}{347.9}{10.5}{r}{per voice. The tritone is softened when first-inversion ii°° is used and 4 occurs}
+\rowtext{154.4}{74.2}{347.9}{10.5}{r}{per voice. The tritone is softened when first-inversion ii$^{\circ6}$ is used and $\hat4$ occurs}
 \rowtext{154.4}{86.2}{115.2}{10.5}{r}{in the bass (Example 6.6).}
 \rowtext{58.8}{110.0}{71.6}{10.5}{b}{EXAMPLE 6.6}
 \rowtext{169.4}{258.4}{333.5}{10.5}{r}{The use of ii in first inversion raises an important issue. Recall that root-po-}
 \rowtext{154.6}{270.8}{348.1}{10.5}{r}{sition ii lacks the smooth melodic step progression to V in the bass that is en-}
-\rowtext{154.0}{283.0}{349.7}{10.5}{r}{joyed by IV (Example 6.3). The first-inversion supertonic (ii®) embodies the}
+\rowtext{154.0}{283.0}{349.7}{10.5}{r}{joyed by IV (Example 6.3). The first-inversion supertonic (ii$^6$) embodies the}
 \rowtext{154.2}{295.6}{348.6}{10.5}{r}{best attributes of ii and IV: the modal contrast from ii, the descending-fifth}
-\rowtext{154.6}{306.6}{315.4}{10.5}{r}{root relation of ii-V, and the smooth bass voice leading of 4—5 from IV.}
+\rowtext{154.6}{306.6}{315.4}{10.5}{r}{root relation of ii–V, and the smooth bass voice leading of $\hat4$–$\hat5$ from IV.}
 \rowtext{169.4}{319.2}{335.1}{10.5}{r}{With the addition of pre-dominants, we can now write a stepwise line in}
-\rowtext{154.6}{331.0}{132.6}{10.5}{r}{the bass that ascends from /}
-\rowtext{280.4}{330.2}{223.0}{10.5}{r}{to 5, as shown in Example 6.7. The ascending bass}
+\rowtext{154.6}{331.0}{123}{10.5}{r}{the bass that ascends from $\hat1$}
+\rowtext{280.4}{330.2}{223.0}{10.5}{r}{to $\hat5$, as shown in Example 6.7. The ascending bass}
 \rowtext{154.6}{343.2}{349.4}{10.5}{r}{line has an especially powerful effect in major-mode pieces, given that the}
-\rowtext{154.4}{355.6}{275.0}{10.5}{r}{bass of I® (3) lies only a half step from the pre-dominant on 4.}
+\rowtext{154.4}{355.6}{275.0}{10.5}{r}{bass of I$^6$ ($\hat3$) lies only a half step from the pre-dominant on $\hat4$.}
 \rowtext{59.0}{386.0}{71.4}{10.5}{b}{EXAMPLE 6.7}
+\ruleat{59}{38}{445}\ruleat{59}{117}{445}
+\scorebox{153}{219}{308}{72}{ch06-06}
+\rowtext{140}{386}{209}{10.5}{b}{Chopin, Nocturne in F$\sharp$ minor, op. 48, no. 2}
+\ruleat{59}{393}{424}\discmark{501}{391}
+\scorebox{84}{478}{409}{72}{ch06-07a}
+\scorebox{56}{619}{437}{81}{ch06-07b}
+\ink{
+\node at(164,130){A.};\node at(255,130){B.};\node at(358,130){C.};
+\node[align=left]at(212,134){ii ok in major\\because of P5};
+\node[align=left]at(308,134){ii$^\circ$ not ok in minor\\because of $^\circ$5 with bass};
+\node[align=left]at(411,134){use ii$^{\circ6}$ in minor to\\avoid $^\circ$5 with bass};
+\foreach \x/\l in {166/G:,186/I,203/ii,225/V,243/I,268/g:,284/i,301/ii$^\circ$,327/V,344/i,368/g:,382/i,399/ii$^{\circ6}$,424/V,442/i}{\node at(\x,226){\l};}
+\node at(301,237){no!};
+\foreach \x/\l in {203/P$_5$,301/$^\circ_5$}{\draw(\x-4,166)--(\x-12,182)--(\x-4,197);\node at(\x-5,182){\l};}
+\draw(395,162)--(391,164)--(395,167);\node at(392,173){+4};
+\foreach \x/\y/\d in {137/472/1,160/470/2,305/469/3,329/467/4,102/610/5}{\draw(\x,\y)circle[radius=4.7bp];\node at(\x+9,\y+6){$\hat\d$};}
+\foreach \x/\d in {137/3,160/4,305/5,329/6}{\node at(\x,401){$\hat\d$};}
+\foreach \x in {137,160,305,329}{\draw(\x-5,430) .. controls(\x-7,440)and(\x-7,457)..(\x-5,467);\node at(\x-12,446){10};}
+\draw(141,442)--(156,440) (141,442)--(156,444) (309,442)--(325,440) (309,442)--(325,444)
+(371,445)--(395,443) (371,445)--(395,447) (437,441)--(479,443)--(437,445);
+\draw(183,440)..controls(209,410)and(244,405)..(271,411)
+(351,441)..controls(371,403)and(431,396)..(481,412)
+(158,578)..controls(191,540)and(241,527)..(262,550)
+(359,578)..controls(379,550)and(448,548)..(466,571);
+\foreach \x in {158,359}{\draw(\x+49,613)--(\x,615)--(\x+49,617);}
+\draw(251,612)--(226,614)--(251,616);
+\draw(215,592) \foreach \k in {1,...,5}{..controls +(2,1) and +(-2,-1).. ++(0,3)};
+\foreach \x/\l in {124/D$\flat$:,137/I,160/V$^4_3$,305/I$^6$,329/IV}{\node at(\x,486){\l};}
+\node at(137,499){I};\node at(160,499){(P)};\node at(137,512){T};\node at(329,512){PD};\draw(144,514)--(318,514) (339,514)--(493,514);
+\foreach \x/\l/\h in {102/V$^7$/D,223/I/T,303/V$^7$/D,427/I/T}{\node at(\x,628){\l};\node at(\x,643){\h};}
+\draw(94,649)--(94,652)--(277,652)--(277,649) (296,649)--(296,652)--(490,652)--(490,649);
+\node at(186,660){IAC};\node at(393,660){PAC (as echo)};}
 \endleaf
