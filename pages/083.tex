@@ -1,10 +1,9 @@
 \leaf{083}{530.0}{698.4}
-\art{083}
 \rowtext{120.8}{34.4}{228.3}{8}{r}{Chapter 5 Contrapuntal Expansions of Tonic and Dominant}
 \rowtext{460.2}{33.8}{10.2}{8}{r}{63}
 \rowtext{120.6}{63.4}{349.2}{10.5}{r}{Notice, in addition, that Handel has harmonized the bass and soprano passing}
-\rowtext{120.8}{76.6}{349.3}{10.5}{r}{tones C\# (2) with first-inversion chords built on the vii® triad. Given that vii}
-\rowtext{120.6}{87.8}{348.6}{10.5}{r}{harmonizes the passing tone Ct, it is called a passing chord, as shown below}
+\rowtext{120.8}{76.6}{349.3}{10.5}{r}{tones C$\sharp$ ($\hat2$) with first-inversion chords built on the vii$^\circ$ triad. Given that vii$^{\circ6}$}
+\rowtext{120.6}{87.8}{348.6}{10.5}{r}{harmonizes the passing tone C$\sharp$, it is called a \textbf{passing chord}, as shown below}
 \rowtext{120.8}{100.0}{348.6}{10.5}{r}{the example in the second-level analysis. Just as we learned for neighboring}
 \rowtext{120.6}{112.4}{348.9}{10.5}{r}{embellishing chords, passing chords usually fall on metrically weak beats or}
 \rowtext{120.6}{124.8}{349.5}{10.5}{r}{parts of beats. Before we leave the Handel example, notice in m. 3 that the}
@@ -13,21 +12,35 @@
 \rowtext{120.8}{160.6}{348.3}{10.5}{r}{flute (we interpret the tonic chord as an incomplete neighbor that helps to ex-}
 \rowtext{120.8}{172.2}{348.2}{10.5}{r}{tend the dominant that began its control on the second beat of m. 2 and that re-}
 \rowtext{120.8}{184.0}{348.2}{10.5}{r}{mains in force until the strong-beat arrival of tonic at the end of the excerpt).}
-\rowtext{120.6}{196.6}{349.2}{10.5}{r}{Standing back even further, we might assign the extended V° chord a neigh-}
+\rowtext{120.6}{196.6}{349.2}{10.5}{r}{Standing back even further, we might assign the extended V$^6$ chord a neigh-}
 \rowtext{120.4}{208.2}{348.7}{10.5}{r}{boring function given that it is flanked by the opening and closing tonic}
 \rowtext{120.6}{219.8}{105.5}{10.5}{r}{chords in root position.}
-\rowtext{135.8}{232.6}{333.0}{10.5}{r}{Example 5.8 shows common settings of vii°°, with both first- and second-}
+\rowtext{135.8}{232.6}{333.0}{10.5}{r}{Example 5.8 shows common settings of vii$^{\circ6}$, with both first- and second-}
 \rowtext{120.8}{244.4}{348.3}{10.5}{r}{level analysis. Again, each of the contrapuntal chords occurs on a metrically}
 \rowtext{120.6}{256.6}{348.1}{10.5}{r}{unaccented beat, while the underlying harmony that is expanded usually oc-}
 \rowtext{120.6}{268.4}{170.4}{10.5}{r}{curs in a metrically accented position.}
 \rowtext{23.4}{308.4}{72.3}{10.5}{b}{EXAMPLE 5.8}
-\rowtext{133.0}{512.8}{93.8}{10.5}{r}{Voice Leading for vii}
-\rowtext{134.4}{525.2}{164.6}{10.5}{r}{» Never double the leading tone, 7.}
-\rowtext{133.6}{537.6}{320.6}{10.5}{r}{e is to double the third of the chord (2), which may move to either 1}
-\rowtext{143.6}{548.8}{266.8}{10.5}{r}{or 3 (you may double 4, but only to make the voice leading}
+\rowtext{133.0}{512.8}{93.8}{10.5}{i}{Voice Leading for vii$^{\circ6}$}
+\rowtext{134.4}{525.2}{164.6}{10.5}{r}{• Never double the leading tone, $\hat7$.}
+\rowtext{143.6}{548.8}{266.8}{10.5}{r}{or $\hat3$ (you may double $\hat4$, but only to make the voice leading}
 \rowtext{143.6}{561.6}{49.0}{10.5}{r}{smoother).}
-\rowtext{134.0}{573.8}{203.5}{10.5}{r}{° If possible, resolve the tritone (as with V’).}
-\rowtext{134.0}{628.2}{336.3}{10.5}{r}{Just as tonic may be expanded with a passing vii°® chord, so too may the}
-\rowtext{119.2}{641.4}{351.2}{10.5}{r}{dominant be expanded by a first-inversion IV® chord. Observe in Example 5.9}
-\rowtext{118.9}{653.4}{218.2}{10.5}{r}{how V-IV°-V° is used in major and minor keys.}
+\rowtext{134.0}{573.8}{203.5}{10.5}{r}{• If possible, resolve the tritone (as with V$^7$).}
+\rowtext{134.0}{628.2}{336.3}{10.5}{r}{Just as tonic may be expanded with a passing vii$^{\circ6}$ chord, so too may the}
+\rowtext{119.2}{641.4}{351.2}{10.5}{r}{dominant be expanded by a first-inversion IV$^6$ chord. Observe in Example 5.9}
+\rowtext{118.9}{653.4}{218.2}{10.5}{r}{how V-IV$^6$-V$^6$ is used in major and minor keys.}
+\ruleat{23}{36}{445}\ruleat{23}{317}{445}
+\scorebox{118}{436}{226}{76}{ch05-08}
+\ink{
+\node[align=left] at(298,339){the soprano and bass motion in\\tenths makes the direct fifths\\acceptable in this progression};
+\draw[->](288,351)--(302,356);
+\draw(297,361)--(297,358)--(320,358)--(320,361) (297,389)--(297,392)--(320,392)--(320,389);
+\draw[dashed](147,376)--(175,418) (175,380)--(147,421);
+\node at(128,446){C:};
+\foreach \x/\l in {144/A,213/B,282/C}{
+\node at(\x-7,357){\l.};
+\draw(\x,432)to[bend right=15](\x+34,432);
+\node at(\x,446){I};\node at(\x+17,446){vii$^{\circ6}$};\node at(\x+34,446){I$^6$};
+\node at(\x+17,456){(P)};\node at(\x,465){I};\draw(\x+5,467)--(\x+45,467);}
+\draw[gray](120,494)rectangle(469,592);}
+\rowtext{134}{537.6}{321}{10.5}{r}{• Try to double the third of the chord ($\hat2$), which may move to either $\hat1$}
 \endleaf

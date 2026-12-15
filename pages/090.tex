@@ -1,5 +1,4 @@
 \leaf{090}{533.4}{698.4}
-\art{090}
 \rowtext{58.6}{31.6}{10.7}{8}{r}{70}
 \rowtext{154.4}{31.8}{168.3}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{169.2}{61.0}{333.3}{10.5}{r}{When intervals are inverted at the octave, they maintain their consonant}
@@ -19,7 +18,7 @@
 \rowtext{154.4}{229.2}{347.4}{10.5}{r}{two-to-one counterpoint, but the faster-moving notes are distributed across}
 \rowtext{154.0}{240.6}{55.0}{10.5}{r}{both voices.}
 \rowtext{59.8}{278.4}{76.9}{10.5}{b}{EXAMPLE 5.20}
-\rowtext{153.4}{545.4}{228.7}{10.5}{r}{Invertible Counterpoint Below the Music’s Surface}
+\rowtext{153.4}{545.4}{228.7}{10.5}{i}{\textbf{Invertible Counterpoint Below the Music’s Surface}}
 \rowtext{153.6}{560.0}{349.6}{10.5}{r}{Occurrences of invertible counterpoint are often far subtler than the literal}
 \rowtext{153.6}{572.4}{349.4}{10.5}{r}{contrapuntal switch seen in the previous examples. Through various em-}
 \rowtext{153.2}{585.4}{349.6}{10.5}{r}{bellishing processes, composers camouflage their use of invertible counter-}
@@ -27,4 +26,15 @@
 \rowtext{153.4}{609.4}{350.0}{10.5}{r}{progression itself. In Example 5.21, Schubert uses a full, homophonic}
 \rowtext{153.4}{621.4}{350.6}{10.5}{r}{texture that disguises the invertible relationship between the soprano and}
 \rowtext{153.4}{631.4}{40.2}{10.5}{r}{the bass.}
+\ruleat{59}{37}{444}\ruleat{59}{286}{444}
+\scorebox{58}{381}{433}{62}{ch05-20a}
+\scorebox{58}{487}{309}{60}{ch05-20b}
+\ink{
+\node at(68,299){A.};\node at(68,412){B.};
+\foreach \x/\y/\l in {87/317/X,289/317/Y,87/386/Y,289/386/X,86/425/X,226/425/Y,86/494/Y,226/494/X}{\node at(\x,\y){\l:};}
+\foreach \x/\l in {91/8,108/3,130/3,141/4,153/6,174/3,191/8,213/6,226/$^{\circ}$5,238/3,263/8,294/8,311/6,332/6,344/5,355/3,377/6,394/8,416/3,429/+4,441/6,465/8}{\node at(\x,352){\l};}
+\foreach \x/\r in {141/5,226/6,344/5,429/6}{\draw(\x,352)circle[radius=\r bp];}
+\foreach \x/\l in {91/3,102/2,113/6,125/3,136/3,147/4,161/6,172/$^{\circ}$5,192/3,233/6,244/7,255/3,267/6,278/6,289/5,303/3,314/+4,332/6}{\node at(\x,457){\l};}
+\foreach \x/\r in {102/5,147/5,172/6,244/5,289/5,314/6}{\draw(\x,457)circle[radius=\r bp];}
+\foreach \x/\y in {102/429,172/425,147/493,244/493,289/429,314/493}{\node at(\x,\y){P};}}
 \endleaf

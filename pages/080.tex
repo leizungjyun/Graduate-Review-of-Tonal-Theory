@@ -1,23 +1,45 @@
 \leaf{080}{533.4}{698.4}
-\art{080}
 \rowtext{62.8}{32.2}{10.6}{8}{r}{60}
 \rowtext{158.4}{32.0}{168.3}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{62.8}{62.2}{71.2}{10.5}{b}{EXAMPLE 5.3}
-\rowtext{158.4}{213.4}{156.6}{10.5}{r}{Neighboring Tones in the Bass: V®}
+\rowtext{158.4}{213.4}{156.6}{10.5}{i}{Neighboring Tones in the Bass: V$^6$}
 \rowtext{158.4}{227.6}{350.1}{10.5}{r}{We have seen that a harmony can be ornamented with a neighboring tone; in}
 \rowtext{158.6}{240.0}{348.2}{10.5}{r}{Example 5.4A, the B in the bass is a neighboring tone that ties together the sur-}
 \rowtext{158.6}{252.6}{350.5}{10.5}{r}{rounding root-position tonic chords. However, the B is dissonant because it is}
 \rowtext{158.4}{264.6}{349.4}{10.5}{r}{not a part of the tonic harmony. We can change the upper voices to pitches that}
 \rowtext{158.6}{276.2}{348.8}{10.5}{r}{are consonant with the bass note B, thus harmonizing the bass note. The result}
-\rowtext{158.6}{288.2}{350.6}{10.5}{r}{is a V° chord (see Example 5.4B). Although we have created a new chord, it is}
-\rowtext{158.6}{300.0}{350.4}{10.5}{r}{still ornamental and subordinate to the surrounding chords. We refer to the V°}
-\rowtext{158.6}{311.6}{152.4}{10.5}{r}{harmony as a neighboring chord.}
+\rowtext{158.6}{288.2}{350.6}{10.5}{r}{is a V$^6$ chord (see Example 5.4B). Although we have created a new chord, it is}
+\rowtext{158.6}{300.0}{350.4}{10.5}{r}{still ornamental and subordinate to the surrounding chords. We refer to the V$^6$}
+\rowtext{158.6}{311.6}{152.4}{10.5}{r}{harmony as a \textbf{neighboring chord}.}
 \rowtext{63.2}{335.4}{71.3}{10.5}{b}{EXAMPLE 5.4}
-\rowtext{173.4}{479.8}{334.3}{10.5}{r}{The V° can also be used as an incomplete neighboring chord. The most}
-\rowtext{158.4}{492.2}{353.1}{10.5}{r}{common type of incomplete neighbor occurs when I° is followed by V®,}
-\rowtext{158.4}{505.2}{355.6}{10.5}{r}{which then returns to I (Example 5.5A). In minor, the bass leap from 3 to 7}
+\rowtext{173.4}{479.8}{334.3}{10.5}{r}{The V$^6$ can also be used as an \textbf{incomplete neighboring chord}. The most}
+\rowtext{158.4}{492.2}{353.1}{10.5}{r}{common type of incomplete neighbor occurs when I$^6$ is followed by V$^6$,}
+\rowtext{158.4}{505.2}{355.6}{10.5}{r}{which then returns to I (Example 5.5A). In minor, the bass leap from $\hat3$ to $\hat7$}
 \rowtext{158.4}{516.6}{350.4}{10.5}{r}{forms a diminished fourth, which, given its extreme pathos and that the}
 \rowtext{158.4}{528.6}{349.6}{10.5}{r}{leading tone is immediately resolved, is permitted. In Example 5.5B, Corelli}
-\rowtext{158.2}{552.2}{78.5}{10.5}{r}{ural (bass of V°).}
+\rowtext{158.2}{552.2}{78.5}{10.5}{r}{ural (bass of V$^6$).}
 \rowtext{62.2}{574.2}{71.3}{10.5}{b}{EXAMPLE 5.5}
+\ruleat{62}{37}{445}\ruleat{62}{70}{445}
+\scorebox{61}{178}{435}{73}{ch05-03}
+\ink{
+\foreach \x/\l/\a in {81/A/voice exchange,189/B/similar,242/C/parallel,294/D/voice exchange,387/E/similar,440/F/parallel}{
+\node at(\x+4,82){\l.};\node[anchor=west]at(\x,94){\a};}
+\foreach \x in {189,242,387,440}{\node[anchor=west]at(\x,103){motion};}
+\foreach \x/\l in {71/C:,87/I,110/I$^6$,139/V,162/I,192/I,216/I$^6$,246/I,270/I$^6$,300/V,323/V$^6$,354/I,394/V,418/V$^6$,448/V,471/V$^6$}{\node at(\x,186){\l};}
+\draw(91,122)--(107,165) (91,167)--(107,126) (304,124)--(320,168) (304,169)--(320,127);
+\foreach \x in {192,246,394,448}{\draw(\x+5,124)--(\x+19,120) (\x+5,167)--(\x+19,164);}}
+\ruleat{62}{343}{445}
+\scorebox{157}{420}{95}{60}{ch05-04a}
+\scorebox{267}{426}{95}{66}{ch05-04b}
+\ink{
+\node at(166,353){A.};\node at(276,353){B.};
+\node at(202,424){(N)};\node at(312,448){(N)};
+\foreach \x/\l in {167/C:,184/I,277/C:,294/I,312/V$^6$,331/I}{\node at(\x,435){\l};}
+\draw(189,438)--(227,438) (299,459)--(339,459);\node at(294,457){I};}
+\rowtext{158}{541}{350}{10.5}{r}{presents a dramatic diminished-fourth leap from E$\flat$ (the bass of i$^6$) to B nat-}
+\ruleat{62}{582}{425}\discmark{505}{582}
+\scorebox{176}{646}{98}{57}{ch05-05a}
+\ink{\node at(163,597){A.};\draw(208,603)--(248,633) (208,633)--(247,603);
+\foreach \x/\l in {186/C:,204/I$^6$,228/V$^6$,252/I}{\node at(\x,655){\l};}
+\node at(228,665){(IN)};\node at(204,669){I};\draw(209,671)--(254,671);}
 \endleaf

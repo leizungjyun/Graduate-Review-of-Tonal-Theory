@@ -1,17 +1,43 @@
 \leaf{086}{533.4}{698.4}
-\art{086}
 \rowtext{58.8}{28.2}{10.7}{8}{r}{66}
 \rowtext{154.6}{28.2}{168.7}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{58.8}{58.2}{76.8}{10.5}{b}{EXAMPLE 5.13}
-\rowtext{169.2}{221.6}{334.7}{10.5}{r}{V3 (third inversion) places the chordal seventh (4) in the bass. Given the}
-\rowtext{154.2}{234.8}{349.0}{10.5}{r}{prominent placement of the seventh, V3 is the least stable of the inverted dom-}
-\rowtext{154.4}{246.6}{349.7}{10.5}{r}{inants. Example 5.14A presents a setting of V; in which it participates in a}
-\rowtext{154.4}{258.4}{349.0}{10.5}{r}{tonic expansion from I to I®° that includes a voice exchange. Composers often}
-\rowtext{154.4}{270.8}{350.3}{10.5}{r}{soften the effect of V; by preparing the seventh as a passing tone, as shown in}
+\rowtext{169.2}{221.6}{334.7}{10.5}{r}{V$^4_2$ (third inversion) places the chordal seventh ($\hat4$) in the bass. Given the}
+\rowtext{154.2}{234.8}{349.0}{10.5}{r}{prominent placement of the seventh, V$^4_2$ is the least stable of the inverted dom-}
+\rowtext{154.4}{246.6}{349.7}{10.5}{r}{inants. Example 5.14A presents a setting of V$^4_2$ in which it participates in a}
+\rowtext{154.4}{258.4}{349.0}{10.5}{r}{tonic expansion from I to I$^6$ that includes a voice exchange. Composers often}
+\rowtext{154.4}{270.8}{350.3}{10.5}{r}{soften the effect of V$^4_2$ by preparing the seventh as a passing tone, as shown in}
 \rowtext{154.2}{282.8}{348.6}{10.5}{r}{Example 5.14B. Finally, placing the passing seventh in the bass at a cadence}
 \rowtext{154.4}{294.4}{348.1}{10.5}{r}{destabilizes the dominant and transforms it into part of a tonic prolongation.}
 \rowtext{154.2}{306.4}{348.5}{10.5}{r}{Example 5.14C shows a tonic expansion and typical PAC (with passing sev-}
 \rowtext{154.2}{319.0}{349.5}{10.5}{r}{enth in the alto). Example 5.14D presents the passing seventh in the bass,}
-\rowtext{154.2}{330.6}{127.3}{10.5}{r}{creating an evaded cadence.}
+\rowtext{154.2}{330.6}{127.3}{10.5}{r}{creating an \textbf{evaded cadence}.}
 \rowtext{58.6}{362.6}{76.9}{10.5}{b}{EXAMPLE 5.14}
+\ruleat{58}{34}{445}\ruleat{58}{67}{445}
+\scorebox{153}{157}{81}{61}{ch05-13a}
+\scorebox{246}{161}{91}{69}{ch05-13b}
+\ink{
+\node at(161,79){A.};\node at(252,79){B.};
+\node at(320,86){7th ascends};\draw[->](313,90)--(298,105);\draw(294,109)circle(5);
+\foreach \x in {179,197,214,273,294,314}{\draw(\x-5,112)--(\x-7,112)--(\x-7,146)--(\x-5,146);\node[fill=white] at(\x-9,130){10};}
+\foreach \x/\l in {162/C:,179/I$^6$,197/V$^4_3$,214/I,273/I,294/V$^4_3$,314/I$^6$}{\node at(\x,169){\l};}
+\foreach \x in {179,273}{\node at(\x+19,184){(P)};\node at(\x,196){I};\draw(\x+5,198)--(\x+39,198);}}
+\ruleat{58}{371}{445}
+\scorebox{245}{466}{145}{72}{ch05-14ab}
+\scorebox{152}{590}{342}{71}{ch05-14cd}
+\ink{
+\foreach \x/\y/\l in {254/385/A,327/385/B,162/511/C,334/511/D}{\node at(\x,\y){\l.};}
+\foreach \x/\z in {271/303,331/367}{
+\node at(\x+16,390){P};\draw(\x+3,407)--(\z-4,449) (\x+4,452)--(\z-4,413);
+\node at(\x,486){I};\draw(\x+5,488)--(\z+10,488);}
+\foreach \x/\l in {255/C:,271/I,287/V$^4_2$,303/I$^6$,331/I,352/V–$^4_2$,367/I$^6$}{\node at(\x,472){\l};}
+\node at(288,482){(IN)};\node at(352,482){(P)};
+\foreach \x/\l in {178/I$^6$,198/vii$^{\circ6}$,217/I,236/I$^6$,262/V$^8$,281/$^7$,301/I,340/I$^6$,359/vii$^{\circ6}$,378/I,397/I$^6$,423/V,443/$^4_2$,462/I$^6$}{\node at(\x,602){\l};}
+\draw(222,604)--(229,604) (270,600)--(277,600);
+\draw(262,543)--(262,546)--(301,549)--(301,546) (423,584)--(423,587)--(462,589)--(462,586);
+\foreach \x in {178,340}{\node at(\x+20,612){(P)};\node at(\x,619){I$^6$};\draw(\x+5,621)--(\x+77,621);}
+\node at(262,619){V$^7$};\node at(301,619){I};\draw(269,621)--(296,621);
+\node at(423,619){V};\node at(462,619){I$^6$};\draw(428,621)--(457,621);
+\foreach \x in {262,423}{\draw(\x-3,625)--(\x-3,628)--(\x+43,628)--(\x+43,625);}
+\node at(282,635){PAC};\node[align=center]at(443,640){NO PAC\\(evaded cadence)};}
 \endleaf
