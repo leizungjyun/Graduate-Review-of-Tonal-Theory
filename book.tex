@@ -1,0 +1,27 @@
+\documentclass{article}
+\usepackage{fontspec,graphicx,xcolor}
+\setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\setlength{\unitlength}{1bp}
+\pagestyle{empty}
+\hoffset=-1in \voffset=-1in
+\newcommand\leaf[3]{\def\W{#2}\def\H{#3}%
+  \shipout\vbox\bgroup\offinterlineskip\special{papersize=#2bp,#3bp}%
+  \hbox\bgroup\begin{picture}(#2,#3)(0,-#3)}
+\def\endleaf{\end{picture}\egroup\egroup}
+\newcommand\art[1]{\put(0,-\H){\includegraphics[width=\W bp,height=\H bp]{pages/#1}}}
+\newcommand\styler{\normalfont}
+\newcommand\styleb{\bfseries}
+\newcommand\stylei{\itshape}
+\ExplSyntaxOn
+\newcommand\fitline[2]{
+ \hbox_set:Nn \l_tmpa_box {#2}
+ \scalebox{\fp_eval:n{#1bp/\box_wd:N\l_tmpa_box}}[1]{\box_use:N\l_tmpa_box}
+}
+\ExplSyntaxOff
+\newcommand\rowtext[6]{\put(#1,-#2){\fitline{#3}{\csname style#5\endcsname\fontsize{#4bp}{12bp}\selectfont #6}}}
+\newcommand\ruleat[3]{\put(#1,-#2){\color{black!55}\rule{#3bp}{.45bp}}}
+\newcommand\staffband[1]{\multiput(0,-#1)(0,-9.5){5}{\color{black!40}\rule{\W bp}{1.35bp}}}
+\newcommand\scorebox[5]{\put(#1,-#2){\includegraphics[width=#3bp,height=#4bp]{build/#5-tight.pdf}}}
+\begin{document}
+\input{build/order}
+\end{document}
