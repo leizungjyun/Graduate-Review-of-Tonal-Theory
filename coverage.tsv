@@ -6,17 +6,17 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 5	i	2		no	title or credit page recreated
 6	ii	4		no	title or credit page recreated
 7	iii	11		no	title or credit page recreated
-8	iv	63		yes	pending
-9	v	28		yes	pending
-10	vi	43		yes	pending
-11	vii	41		yes	pending
-12	viii	40		yes	pending
-13	ix	44		yes	pending
-14	x	22		yes	pending
-15	xi	35		yes	pending
-16	xii	49		yes	pending
-17	xiii	45		yes	pending
-18	xiv	44		yes	pending
+8	iv	68		no	copyright proof
+9	v	30		no	contents proof
+10	vi	44		no	contents proof
+11	vii	43		no	contents proof
+12	viii	41		no	contents proof
+13	ix	45		no	contents proof
+14	x	22		no	contents proof
+15	xi	37		no	preface proof
+16	xii	50		no	preface proof
+17	xiii	45		no	preface proof
+18	xiv	45		no	preface proof
 19	xv	2		no	half title or blank checked
 20	xvi	0		no	half title or blank checked
 21	1	37		no	introductory proof, musical audit pending

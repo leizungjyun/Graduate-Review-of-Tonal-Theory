@@ -22,9 +22,7 @@ Example 5B starts with a pickup before the first complete bar numbered 42.
 The edition and the scan differ in spacing, typeface and note layout.
 
 The notation in Chapters 1–3 is in the files prefixed with ch01, ch02
-and ch03. In Example 3.7A the printed caption names E-flat major, while
-the staff has four sharps and the adjacent discussion names G-sharp.
-Both readings have been retained. The grace notes and chromatic pitches
+and ch03. Source corrections are recorded in ERRATA.md. The grace notes and chromatic pitches
 in measures 4–8 of that example warrant another check at high magnification.
 
 ## Build

@@ -1,0 +1,17 @@
+% Page destination is also read by finish.py.
+\newsavebox{\entrybox}
+\newcommand\entry[7]{%
+ \sbox{\entrybox}{\csname style#5\endcsname\fontsize{#4bp}{12bp}\selectfont
+ #7\ifx-#6\else\quad#6\fi}%
+ \put(#1,-#2){\ifdim\wd\entrybox>#3bp\resizebox{#3bp}{!}{\usebox{\entrybox}}\else\usebox{\entrybox}\fi}}
+\newcommand\workmark[2]{\ink{\begin{scope}[shift={(#1,#2)},rotate=-12]
+\fill[black!75](-11,-16) rectangle(11,16);
+\draw[white!45!black](-9,-16)--(-9,16);
+\fill[white](-4,-5)rectangle(4,5);
+\node at(0,0){\includegraphics[height=8bp]{build/clef-tight.pdf}};
+\end{scope}}}
+\newcommand\discmark[2]{\ink{\begin{scope}[shift={(#1,#2)}]
+\filldraw[draw=gray!60,fill=gray!20](0,0)circle(12);
+\foreach \a in {25,205}{\fill[white,opacity=.7](0,0)--(\a:12)arc(\a:\a+28:12)--cycle;}
+\draw[gray](0,0)circle(4);\filldraw[draw=gray,fill=white](0,0)circle(1.6);
+\end{scope}}}
