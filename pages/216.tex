@@ -1,11 +1,21 @@
 \leaf{216}{533.4}{698.4}
-\art{216}
 \rowtext{66.8}{28.4}{14.0}{8}{r}{196}
 \rowtext{162.2}{28.4}{168.9}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
-\rowtext{162.0}{58.4}{350.9}{10.5}{r}{chord as Ger’. The individual voices of this chord behave identically to}
-\rowtext{162.2}{70.6}{351.5}{10.5}{r}{those in any augmented sixth chord—6 descends to 5 and \#4 ascends to 5—}
-\rowtext{161.6}{83.4}{351.9}{10.5}{r}{but given that the pitches are switched from the traditional Ger\$}
+\rowtext{162.0}{58.4}{350.9}{10.5}{r}{chord as \textbf{Ger$^7$}. The individual voices of this chord behave identically to}
+\rowtext{162.2}{70.6}{351.5}{10.5}{r}{those in any augmented sixth chord—$\flat\hat6$ descends to $\hat5$ and $\sharp\hat4$ ascends to $\hat5$—}
+\rowtext{161.6}{83.4}{351.9}{10.5}{r}{but given that the pitches are switched from the traditional Ger$^6_5$}
 \rowtext{162.0}{95.6}{350.9}{10.5}{r}{arrangement, the voices contract on resolution instead of expand (see}
-\rowtext{162.0}{107.0}{79.7}{10.5}{b}{EXAMPLE 14.20B).}
+\rowtext{162.0}{107.0}{79.7}{10.5}{r}{Example 14.20B).}
 \rowtext{66.0}{139.8}{83.0}{10.5}{b}{EXAMPLE 14.20}
+\ruleat{66}{34}{446}\ruleat{66}{148}{424}\discmark{508}{145}
+\scorebox{161}{241}{352}{69}{ch14-20}
+\ink{
+\node at(171,159){A.};\node at(337,159){B.};
+\draw(236,192)--(263,228) (236,228)--(263,192);
+\foreach \x/\a/\b in {344/$\sharp\hat4$/$\flat\hat6$,370/$\hat5$/$\hat5$,433/$\flat\hat6$/$\sharp\hat4$,459/$\hat5$/$\hat5$}{\node at(\x,171){\a};\node at(\x,254){\b};}
+\draw[->](349,187)--(364,186);\draw[->](349,229)--(364,231);\draw[->](438,184)--(453,186);\draw[->](438,233)--(453,231);
+\foreach \x/\t in {190/c:,205/i,229/Ger$^6_5$,249/i$^6_4$,270/Ger$^7$,304/V,344/Ger$^6_5$,381/V$^{6\,–\,5}_{4\,–\,3}$,433/Ger$^7$,470/V$^{6\,–\,5}_{4\,–\,3}$}{\node at(\x,270){\t};}
+\node at(249,283){(P)};
+\foreach \x/\t in {205/T,229/PD,304/D,344/PD,370/D,433/PD,459/D}{\node at(\x,292){\t};}
+\draw(238,293)--(298,293) (352,293)--(364,293) (376,293)--(397,293) (441,293)--(453,293) (465,293)--(485,293);}
 \endleaf
