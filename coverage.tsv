@@ -189,18 +189,18 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 188	168	25	ch13-07a,ch13-07b	no	chapter proof, musical audit pending
 189	169	20	ch13-08a,ch13-08c,ch13-08d,ch13-09	no	chapter proof, musical audit pending
 190	170	27	ch13-10a,ch13-10b,ch13-10c,ch13-11	no	chapter proof, musical audit pending
-191	171	33		yes	pending
-192	172	20		yes	pending
-193	173	10		yes	pending
-194	174	20		yes	pending
-195	175	12		yes	pending
-196	176	20		yes	pending
-197	177	3		yes	pending
-198	178	40		yes	pending
-199	179	3		yes	pending
-200	180	2		yes	pending
-201	181	13		yes	pending
-202	182	39		yes	pending
+191	171	35	ch13-12,ch13-13	no	chapter proof, musical audit pending
+192	172	20	ch13-14a,ch13-14b,ch13-14a,ch13-14c,ch13-14b	no	chapter proof, musical audit pending
+193	173	11	ch13-15a,ch13-15b,ch13-15c,ch13-15d,ch13-15e	no	chapter proof, musical audit pending
+194	174	29	ch13-16,ch13-17a	no	chapter proof, musical audit pending
+195	175	13	ch13-17b,ch13-17c,ch13-18a	no	chapter proof, musical audit pending
+196	176	24	ch13-18b,ch13-19a	no	chapter proof, musical audit pending
+197	177	3	ch13-19b,ch13-19c,ch13-19d,ch13-19e	no	chapter proof, musical audit pending
+198	178	41	ch13-20a	no	chapter proof, musical audit pending
+199	179	3	ch13-20b,ch13-20c,ch13-20d,ch13-20e	no	chapter proof, musical audit pending
+200	180	3	ch13-20f,ch13-20g,ch13-20h,ch13-20i	no	chapter proof, musical audit pending
+201	181	14	ch13-20j,ch13-20k,ch13-20l	no	chapter proof, musical audit pending
+202	182	40		no	chapter proof, musical audit pending
 203	183	8		yes	pending
 204	184	20		yes	pending
 205	185	23		yes	pending

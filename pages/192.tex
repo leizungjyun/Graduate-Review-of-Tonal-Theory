@@ -1,23 +1,38 @@
 \leaf{192}{533.4}{698.4}
-\art{192}
 \rowtext{63.6}{30.4}{13.9}{8}{r}{172}
 \rowtext{158.8}{30.8}{168.7}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{158.8}{62.1}{250.8}{13.8}{b}{Expansion of Modal Mixture Harmonies:}
 \rowtext{159.0}{79.1}{139.8}{14.4}{b}{Chromatic Modulation}
-\rowtext{158.4}{95.8}{350.5}{10.5}{r}{VI and ‘III are the most commonly tonicized chromatic harmonies in eigh-}
+\rowtext{158.4}{95.8}{350.5}{10.5}{r}{$\flat$VI and $\flat$III are the most commonly tonicized chromatic harmonies in eigh-}
 \rowtext{158.8}{108.6}{348.8}{10.5}{r}{teenth- and nineteenth-century music. We now explore the means by which}
 \rowtext{158.8}{120.8}{348.8}{10.5}{r}{composers move smoothly from diatonic harmonies to keys based on chro-}
-\rowtext{158.8}{133.0}{350.4}{10.5}{r}{matic harmonies. We will then see how chromatic modulations function log-}
+\rowtext{158.8}{133.0}{350.4}{10.5}{r}{matic harmonies. We will then see how \textbf{chromatic modulations} function log-}
 \rowtext{158.8}{144.2}{247.0}{10.5}{r}{ically within the harmonic progression of entire works.}
-\rowtext{159.6}{171.6}{165.4}{10.5}{r}{Chromatic Pivot-Chord Modulations}
+\rowtext{159.6}{171.6}{165.4}{10.5}{b}{\emph{Chromatic Pivot-Chord Modulations}}
 \rowtext{158.8}{185.4}{349.1}{10.5}{r}{In order to move smoothly from one key area to another, composers usually}
 \rowtext{158.6}{198.0}{349.7}{10.5}{r}{employ a pivot harmony that is common to both keys. When we search for a}
 \rowtext{158.6}{211.0}{348.7}{10.5}{r}{suitable pivot for chromatic modulation, however, we encounter a problem:}
 \rowtext{158.6}{222.4}{348.9}{10.5}{r}{Often, there are no triads common in both keys. For example, there are no}
 \rowtext{159.0}{246.4}{348.8}{10.5}{r}{13.14A). However, the knowledge that a major key often borrows from its par-}
 \rowtext{158.6}{258.0}{348.3}{10.5}{r}{allel minor allows us to reenvision our move from C major as one from C ma-}
-\rowtext{158.0}{270.8}{349.3}{10.5}{r}{jor/minor to Ab major (Example 13.14B). Permitting modal mixture to enter}
+\rowtext{158.0}{270.8}{349.3}{10.5}{r}{jor/minor to A$\flat$ major (Example 13.14B). Permitting modal mixture to enter}
 \rowtext{158.4}{282.2}{281.7}{10.5}{r}{into the equation causes four potential pivot chords to emerge.}
 \rowtext{62.6}{306.0}{82.9}{10.5}{b}{EXAMPLE 13.14}
-\rowtext{158.0}{611.0}{66.9}{10.5}{r}{triads in Ab major:}
+\ruleat{64}{37}{445}\ruleat{159}{86}{348}
+\rowtext{159}{234.5}{349.5}{10.5}{r}{chords in common between C major and A$\flat$ major, the key of $\flat$VI (Example}
+\ruleat{63}{313}{445}
+\scorebox{158}{386}{266}{23}{ch13-14a}
+\scorebox{158}{446}{266}{23}{ch13-14b}
+\scorebox{234}{504}{258}{23}{ch13-14a}
+\scorebox{234}{566}{258}{23}{ch13-14c}
+\scorebox{234}{624}{258}{23}{ch13-14b}
+\ink{
+\node at(165,326){A.};\node at(168,458){B.};
+\foreach \y/\t in {345/C,405/A$\flat$,611/A$\flat$}{\node[anchor=west] at(158,\y){\sffamily triads in \t\ major:};}
+\node at(177,522){\sffamily triads in C:};\node at(218,493){\sffamily major:};\node at(218,554){\sffamily minor:};
+\draw(204,487)..controls(198,498)and(208,514)..(200,522)..controls(208,526)and(198,550)..(204,560);
+\foreach \i/\a/\b/\c in {0/I/iii/i,1/ii/IV/ii$^\circ$,2/iii/V/III,3/IV/vi/iv,4/V/vii$^\circ$/v,5/vi/I/VI,6/vii$^\circ$/ii/VII}{
+\node at(180+35*\i,358){\a};\node at(180+35*\i,418){\b};
+\node at(256+34*\i,513){\a};\node at(256+34*\i,575){\c};\node at(256+34*\i,633){\b};}
+\foreach \x in {255,323,357,425}{\draw(\x-10,541)rectangle(\x+9,639);}}
 \endleaf
