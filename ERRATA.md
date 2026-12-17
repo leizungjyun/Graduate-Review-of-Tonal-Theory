@@ -19,3 +19,5 @@ The printed folio precedes the PDF page. The scan is unchanged.
 - **142 (162), Example 11.10B.** Changed “extended modulation” to “extended tonicization.” The explanation on page 141 explicitly keeps C major as the key of the phrase. Only the bracketed passage is analyzed in D minor.
 - **144 (164), Example 11.12, m. 8.** Changed “mücht’ ich” to “möcht’ ich,” the contracted form of “möchte ich.”
 - **142 (162), Example 11.10A, m. 5.** Changed IV/ii to iv/ii. G–B-flat–D is minor. The prose on page 141 and the parallel analysis in part B agree on iv.
+- **157 (177), Example 12.9.** Corrected “Six Ecossaise” to “Six Écossaises.” The [Weber edition’s catalogue](https://weber-gesamtausgabe.de/downloads/Editionsrichtlinien_Musik_1994.pdf#page=55) lists the six dances as JV 29–34. The first dance retains the number J. 29.
+- **162 (182), Example 12.14.** Qualified “literally transposed” in the description of Handel’s return in III. The opening sixteenth-note figure is transposed from G minor to B-flat major. Measure 28 has two sixteenths and a quarter in the right hand where measure 4 has six sixteenths, and the pitches follow a different contour.

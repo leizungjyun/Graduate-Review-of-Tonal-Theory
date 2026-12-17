@@ -1,5 +1,4 @@
 \leaf{180}{533.4}{698.4}
-\art{180}
 \rowtext{61.6}{28.4}{13.7}{8}{r}{160}
 \rowtext{156.6}{28.6}{168.5}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{171.6}{57.2}{334.6}{10.5}{r}{Like many specimens of tonal music, binary forms do not always fall}
@@ -10,10 +9,10 @@
 \rowtext{156.8}{118.4}{349.1}{10.5}{r}{multiple interpretations, we must be flexible and open-minded in our at-}
 \rowtext{156.8}{130.2}{348.6}{10.5}{r}{tempts to come to grips with it. In your analysis of form, always be sensi-}
 \rowtext{156.8}{141.8}{81.1}{10.5}{r}{tive to the music.}
-\rowtext{74.8}{372.4}{40.5}{10.5}{r}{WORKBOOK}
-\rowtext{156.8}{376.5}{351.6}{13.6}{r}{Analytical Extension: Binary Form in Baroque Dance Suites}
+\rowtext{74.8}{372.4}{40.5}{7}{i}{WORKBOOK}
+\rowtext{156.8}{376.5}{351.6}{13.6}{b}{Analytical Extension: Binary Form in Baroque Dance Suites}
 \rowtext{157.0}{394.6}{350.6}{10.5}{r}{One of the most important types of instrumental solo and ensemble pieces in}
-\rowtext{157.2}{407.2}{349.6}{10.5}{r}{the Baroque era is the dance suite, which is a collection of usually four to six}
+\rowtext{157.2}{407.2}{349.6}{10.5}{r}{the Baroque era is the \textbf{dance suite}, which is a collection of usually four to six}
 \rowtext{157.0}{419.8}{348.7}{10.5}{r}{separate contrasting movements cast in binary form and based on the meters,}
 \rowtext{157.0}{431.4}{349.2}{10.5}{r}{rhythms, tempos, and moods of various dances of the time. The typical suite}
 \rowtext{156.6}{444.0}{351.2}{10.5}{r}{begins with an Allemande (of German descent, usually rather stately, in}
@@ -25,8 +24,22 @@
 \rowtext{156.8}{516.2}{350.6}{10.5}{r}{ments can be included between the outer movements just listed, including the}
 \rowtext{157.0}{528.6}{350.7}{10.5}{r}{Corrente, the Bourrée, the Gavotte, the Louré, the Siciliano, and the Air,}
 \rowtext{157.0}{539.0}{64.4}{10.5}{r}{among others.}
-\rowtext{171.8}{552.0}{336.2}{10.5}{r}{These pieces are usually constructed in simple continuous binary form (ab)}
+\rowtext{171.8}{552.0}{336.2}{10.5}{r}{These pieces are usually constructed in simple continuous binary form (\emph{ab})}
 \rowtext{157.0}{564.2}{351.0}{10.5}{r}{and include a repetition of the cadential material at the end of the A section at}
 \rowtext{157.2}{576.2}{349.2}{10.5}{r}{the end of the piece, but transposed to the tonic. However, it is just as common}
 \rowtext{157.2}{588.8}{213.7}{10.5}{r}{to have no material return, as in Example 12.11.}
+\ink{
+\draw(89,160) rectangle (505,316);
+\foreach \y/\t in {179/simple,236/rounded,296/balanced}{
+\node[anchor=west] at(95,\y){\t:};\node at(171,\y){|:};\node at(330,\y){:|:};\node at(489,\y){:|};}
+\foreach \y in {179,236}{\node at(187,\y){a};\draw[dashed](194,\y)--(322,\y);}
+\node at(349,179){b};\draw[dashed](355,179)--(482,179);
+\node at(353,236){dig.};\draw[dashed](363,236)--(403,236) (433,236)--(482,236);
+\node at(409,236){//};\node at(402,224){HC};\node at(425,236){a$'$};
+\draw[dashed](192,296)--(321,296) (338,296)--(482,296);
+\draw(286,289) rectangle (321,303) (447,289) rectangle (482,303);
+\draw[fill=black!10](293,281)..controls(303,251)and(431,251)..(462,271)--(480,271)--(459,281)--(423,271)--(441,271)..controls(422,253)and(320,253)..(313,281)--cycle;}
+\workmark{95}{345}
+\rowtext{74}{385}{42}{8}{r}{12.4–12.5}
+\ruleat{157}{384}{348}
 \endleaf
