@@ -21,7 +21,7 @@ corresponding opening in Example 12. The two labels are retained.
 Example 5B starts with a pickup before the first complete bar numbered 42.
 The edition and the scan differ in spacing, typeface and note layout.
 
-The notation in Chapters 1–10 is in the files prefixed with ch01 through ch10. Source corrections are recorded in ERRATA.md. The grace notes and chromatic pitches
+The notation in Chapters 1–11 is in the files prefixed with ch01 through ch11. Source corrections are recorded in ERRATA.md. The grace notes and chromatic pitches
 in measures 4–8 of Example 3.7A warrant another check at high magnification.
 
 ## Build

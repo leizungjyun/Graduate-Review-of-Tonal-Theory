@@ -155,17 +155,17 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 154	134	28	ch10-13c1,ch10-13c2	no	chapter proof, musical audit pending
 155	135	23	ch10-14,ch10-15,ch10-16a,ch10-16b	no	chapter proof, musical audit pending
 156	136	15	ch10-17a,ch10-17b,ch10-18	no	chapter proof, musical audit pending
-157	137	21		yes	pending
-158	138	34		yes	pending
-159	139	32		yes	pending
-160	140	29		yes	pending
-161	141	29		yes	pending
-162	142	9		yes	pending
-163	143	22		yes	pending
-164	144	10		yes	pending
-165	145	19		yes	pending
-166	146	16		yes	pending
-167	147	19		yes	pending
+157	137	22	ch11-01	no	chapter proof, musical audit pending
+158	138	31	ch11-02,ch11-03a,ch11-03b	no	chapter proof, musical audit pending
+159	139	31	ch11-04,ch11-05	no	chapter proof, musical audit pending
+160	140	29	ch11-06,ch11-07	no	chapter proof, musical audit pending
+161	141	30	ch11-08,ch11-09	no	chapter proof, musical audit pending
+162	142	7	ch11-10a,ch11-10b,ch11-10b	no	chapter proof, musical audit pending
+163	143	23	ch11-11,ch11-12a	no	chapter proof, musical audit pending
+164	144	14	ch11-12b,ch11-12c	no	chapter proof, musical audit pending
+165	145	20	ch11-13,ch11-14	no	chapter proof, musical audit pending
+166	146	14	ch11-15a,ch11-15b,ch11-16	no	chapter proof, musical audit pending
+167	147	19	ch11-17,ch11-18	no	chapter proof, musical audit pending
 168	148	14		yes	pending
 169	149	30		yes	pending
 170	150	17		yes	pending

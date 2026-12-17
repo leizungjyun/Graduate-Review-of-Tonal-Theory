@@ -15,3 +15,7 @@ The printed folio precedes the PDF page. The scan is unchanged.
 - **126–127 (146–147), Example 10.1 and following discussion.** Changed the key label C to c and the final I in the prose to i. Both systems end on C with E-flat in the soprano and label this tonic i. The printed caption also identifies C minor.
 - **127 (147), Components and Types of Sequences.** Changed “chord’s roots” to “chords’ roots.” The distances are between roots of successive chords.
 - **135 (155), Example 10.14.** Changed “leads to D in m. 4” to “leads to D in m. 5.” After the pickup, measures 1–3 prolong B minor. Measure 4 contains the applied dominant and the D-major arpeggio occupies measure 5, matching the five chords in Example 10.15.
+- **138 (158), Example 11.2 and preceding paragraph.** Removed ii and its applied dominant V⁷/ii from the prose describing the example. A gives I–vi–IV–V–I in D major. B inserts F♯⁷, D⁷ and E⁷ before B minor, G major and A major respectively. Neither progression has an E-minor chord.
+- **142 (162), Example 11.10B.** Changed “extended modulation” to “extended tonicization.” The explanation on page 141 explicitly keeps C major as the key of the phrase. Only the bracketed passage is analyzed in D minor.
+- **144 (164), Example 11.12, m. 8.** Changed “mücht’ ich” to “möcht’ ich,” the contracted form of “möchte ich.”
+- **142 (162), Example 11.10A, m. 5.** Changed IV/ii to iv/ii. G–B-flat–D is minor. The prose on page 141 and the parallel analysis in part B agree on iv.

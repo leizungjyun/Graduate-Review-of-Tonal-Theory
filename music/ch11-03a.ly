@@ -1,0 +1,4 @@
+\version "2.24.4"
+\include "common.ily"
+\paper { indent = 0 paper-width = 449\pt }
+\score { \new Staff { \omit Staff.TimeSignature \time 3/1 <c' e' g'>1 <c' e' g'>1 \once \override Parentheses.font-size = #4 \parenthesize <f' a' c''>1 \bar "||" \time 3/1  <d' f' a'>1 <d' fis' a'>1 \once \override Parentheses.font-size = #4 \parenthesize <g' b' d''>1 \bar "||" \time 3/1  <e' g' b'>1 <e' gis' b'>1 \once \override Parentheses.font-size = #4 \parenthesize <a' c'' e''>1 \bar "||" \time 2/1  <f' a' c''>1 <f' a' c''>1 \bar "||" \time 1/1  <g' b' d''>1 \bar "||" \time 3/1  <a' c'' e''>1 <a' cis'' e''>1 \once \override Parentheses.font-size = #4 \parenthesize <d'' f'' a''>1 \bar "||" \time 3/1  <b' d'' f''>1 <b' dis'' fis''>1 \once \override Parentheses.font-size = #4 \parenthesize <e'' g'' b''>1  \bar "||" } }

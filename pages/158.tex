@@ -1,10 +1,9 @@
 \leaf{158}{533.4}{698.4}
-\art{158}
 \rowtext{66.2}{32.0}{13.7}{8}{r}{138}
 \rowtext{161.4}{32.4}{168.1}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{161.0}{63.8}{164.4}{14.0}{b}{Applied Dominant Chords}
-\rowtext{161.4}{81.6}{349.5}{10.5}{r}{For a chord to function as an applied dominant chord, it must behave like a}
-\rowtext{161.4}{94.6}{348.8}{10.5}{r}{dominant: It must be a major triad (V) or a dominant seventh chord (V’), and}
+\rowtext{161.4}{81.6}{349.5}{10.5}{r}{For a chord to function as an \textbf{applied dominant chord}, it must behave like a}
+\rowtext{161.4}{94.6}{348.8}{10.5}{r}{dominant: It must be a major triad (V) or a dominant seventh chord (V$^7$), and}
 \rowtext{161.2}{105.8}{348.3}{10.5}{r}{it will usually move to its tonic. Since dominant chords resolve to tonic chords}
 \rowtext{161.4}{117.6}{349.7}{10.5}{r}{that are either major or minor, any major or minor chord—in any key—can be}
 \rowtext{161.2}{130.4}{348.4}{10.5}{r}{preceded by an applied dominant chord. For example, in the key of C minor,}
@@ -18,20 +17,34 @@
 \rowtext{161.0}{225.8}{348.8}{10.5}{r}{chord to V in the key of C minor—we label the D major as the dominant of V, or}
 \rowtext{161.4}{238.6}{349.6}{10.5}{r}{“V/V.” In Example 11.1B, the A-major triad is the applied dominant chord to ii in}
 \rowtext{161.2}{250.4}{348.5}{10.5}{r}{the key of C major. In this case, we label the A-major triad as the dominant of ii, or}
-\rowtext{161.4}{262.2}{345.6}{10.5}{r}{“V /ii.”” We have already seen this notation, with the “V/II” chord in Chapter 8.}
+\rowtext{161.4}{262.2}{345.6}{10.5}{r}{“V/ii.” We have already seen this notation, with the “V/III” chord in Chapter 8.}
 \rowtext{175.8}{274.4}{333.4}{10.5}{r}{To summarize, there are two different methods for creating applied domi-}
 \rowtext{161.0}{286.0}{348.8}{10.5}{r}{nant chords. One way is to take any major or minor triad in a key and precede}
 \rowtext{161.0}{298.4}{348.3}{10.5}{r}{it with its applied dominant. In Example 11.2, the diatonic progression}
-\rowtext{161.0}{310.4}{349.0}{10.5}{r}{I-vi-IV-ii-V-I is expanded with chromatic chords: V’/vi precedes vi, V’7/IV}
-\rowtext{161.0}{322.2}{234.3}{10.5}{r}{precedes IV, V’/ii precedes ii, and V”/V precedes V.}
 \rowtext{176.0}{333.8}{334.5}{10.5}{r}{Another way to explore the role of applied dominant chords is to alter di-}
 \rowtext{161.0}{346.2}{348.2}{10.5}{r}{atonic chords chromatically, changing them into applied dominants and see-}
 \rowtext{161.0}{358.8}{350.6}{10.5}{r}{ing where they lead to as dominant chords (Example 11.3). Note that IV (in}
 \rowtext{160.8}{370.8}{348.5}{10.5}{r}{major) cannot be altered to create V/vii°, because vii° is a dissonant, dimin-}
 \rowtext{161.0}{382.4}{327.8}{10.5}{r}{ished triad. Similarly, VI cannot be altered to create V/ii° in a minor key.}
 \rowtext{65.2}{405.0}{76.9}{10.5}{b}{EXAMPLE 11.2}
-\rowtext{288.4}{515.0}{119.9}{10.5}{r}{IVv¥vi viV/YVIVVYV V}
 \rowtext{64.4}{553.2}{77.0}{10.5}{b}{EXAMPLE 11.3}
-\rowtext{289.4}{671.2}{35.6}{10.5}{r}{iv V/VII}
-\rowtext{384.0}{671.8}{79.4}{10.5}{r}{VI Ve VI. V/I}
+\ruleat{161}{71}{348}
+\rowtext{161}{310.4}{348.9}{10.5}{r}{I–vi–IV–V–I is expanded with chromatic chords. V$^7$/vi precedes vi, V$^7$/IV}
+\rowtext{161}{322.2}{154}{10.5}{r}{precedes IV, and V$^7$/V precedes V.}
+\ruleat{65}{412}{445}
+\scorebox{160}{505}{280}{68}{ch11-02}
+\ruleat{65}{561}{445}
+\scorebox{63}{600}{430}{29}{ch11-03a}
+\scorebox{63}{665}{430}{29}{ch11-03b}
+\ink{
+\node at(171,427){A.};\node at(286,427){B.};
+\foreach \x/\l in {178/D:,196/I,214/vi,231/IV,249/V,267/I,293/I,311/{V$^7$/vi},329/vi,346/{V$^7$/IV},365/IV,384/{V$^7$/V},403/V,421/I}{\node at(\x,514){\scriptsize \l};}
+\foreach \x/\l in {196/T,231/PD,249/D,267/T,293/T,365/PD,392/D,421/T}{\node at(\x,529){\l};}
+\draw[->](201,530)--(224,530);\draw[->](298,530)--(358,530);\draw(372,530)--(386,530);
+\foreach \x/\l in {68/C:,85/I,105/{V/IV},152/ii,172/{V/V},219/iii,240/{V/vi},286/IV,307/{V/vii°},336/V,363/vi,383/{V/ii},430/vii°,451/{V/iii}}{\node at(\x,611){\l};}
+\foreach \x/\l in {67/c:,97/i,117/{V/iv},162/ii°,182/{V/V},228/III,247/{V/VI},293/iv,312/{V/VII},361/V,387/VI,406/{V/ii°},432/VII,452/{V/III}}{\node at(\x,676){\l};}
+\foreach \x/\y in {307/588,307/611,406/651,406/676}{\draw(\x-8,\y-8)--++(16,16) (\x-8,\y+8)--++(16,-16);}
+\foreach \x/\y in {85/581,228/644,432/640}{
+\draw[<->](\x,\y)--++(0,-6)--++(20,0)--++(0,6);\node at(\x,\y-10){*};}
+\foreach \x/\y in {105/598,172/597,240/596,383/592,451/591,117/663,182/662,247/661,312/660,452/658}{\draw[->](\x+3,\y) to[bend right=35] ++(15,-2);}}
 \endleaf

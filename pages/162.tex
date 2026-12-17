@@ -1,12 +1,23 @@
 \leaf{162}{533.4}{698.4}
-\art{162}
 \rowtext{64.0}{27.6}{14.0}{8}{r}{142}
 \rowtext{159.4}{27.6}{168.9}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{63.4}{57.6}{83.2}{10.5}{b}{EXAMPLE 11.10}
-\rowtext{83.8}{77.2}{203.5}{10.5}{r}{Schumann, “Talismane,” Myrten, op. 25, no. 8}
-\rowtext{230.6}{299.8}{30.0}{10.5}{r}{la - nds}
-\rowtext{317.6}{299.8}{39.6}{10.5}{r}{Repose in}
-\rowtext{363.8}{299.8}{38.4}{10.5}{r}{the peace}
-\rowtext{410.6}{300.0}{55.2}{10.5}{r}{of His Hand.}
-\rowtext{81.6}{443.8}{245.1}{10.5}{r}{Measures 5-8 of the excerpt, with extended modulation}
+\rowtext{83.8}{77.2}{203.5}{10.5}{r}{Schumann, “Talismane,” \emph{Myrten}, op. 25, no. 8}
+\rowtext{81.6}{443.8}{245.1}{10.5}{r}{Measures 5–8 of the excerpt, with extended tonicization}
+\ruleat{63}{65}{423}\discmark{505}{62}
+\rowtext{63}{77}{9}{10}{r}{A.}
+\scorebox{47}{222}{477}{132}{ch11-10a}
+\scorebox{47}{386}{477}{129}{ch11-10b}
+\rowtext{63}{444}{9}{10}{r}{B.}
+\scorebox{47}{590}{477}{129}{ch11-10b}
+\ink{
+\foreach \x/\l in {63/C:,81/V$^6$,113/I,238/V$^6$,264/I,289/IV,321/V$^6_4$,360/$^5_3$,423/I,448/V$^6$,473/I,499/I$^6$}{\node at(\x,235){\l};}
+\draw(332,233)--(353,233) (332,237)--(353,237);
+\foreach \y in {253,457}{\node at(50,\y){\scriptsize 5};}
+\foreach \x/\l in {72/{iv/ii},121/{V/ii},195/ii,228/{V$^6$/ii},258/ii,288/ii$^6$,429/I}{\node at(\x,410){\l};}
+\foreach \x/\l in {72/iv,121/V,195/i,228/V$^6$,258/i,288/i$^6$,429/I}{\node at(\x,614){\l};}
+\foreach \y in {410,614}{
+\node at(323,\y){V};
+\foreach \h/\a/\b in {-5/8/7,0/6/5,5/4/3}{\node at(330,\y+\h){\tiny \a};\node at(375,\y+\h){\tiny \b};\draw(338,\y+\h)--(367,\y+\h);}}
+\draw(67,624)--++(0,3)--++(228,0)--++(0,-3);\node at(182,636){ii};}
 \endleaf
