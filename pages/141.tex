@@ -1,5 +1,4 @@
 \leaf{141}{525.0}{698.4}
-\art{141}
 \rowtext{112.8}{28.0}{39.1}{8}{r}{Chapter 9}
 \rowtext{158.4}{29.2}{180.8}{8}{r}{The Period, the Double Period, and the Sentence}
 \rowtext{449.2}{30.0}{13.3}{8}{r}{121}
@@ -7,19 +6,48 @@
 \rowtext{66.4}{101.8}{98.7}{10.5}{r}{smaller-level melody:}
 \rowtext{382.8}{135.2}{61.1}{10.5}{r}{“consequent”}
 \rowtext{42.6}{147.8}{122.4}{10.5}{r}{large-level period structure:}
-\rowtext{112.0}{202.2}{87.5}{10.5}{r}{The Sentence}
-\rowtext{171.0}{220.4}{55.5}{10.5}{r}{comprises a}
+\rowtext{112.0}{202.2}{87.5}{13.4}{b}{The Sentence}
 \rowtext{220.6}{221.0}{242.6}{10.5}{r}{a single phrase that closes with a half cadence. How-}
 \rowtext{112.2}{233.4}{187.8}{10.5}{r}{ever, the phrase can be divided into units.}
 \rowtext{14.8}{262.8}{72.6}{10.5}{b}{EXAMPLE 9.6}
-\rowtext{97.2}{263.8}{270.3}{10.5}{r}{Beethoven, Piano Sonata in F minor, op. 2, no. 1, Allegro}
+\rowtext{97.2}{263.8}{270.3}{10.5}{r}{\textbf{Beethoven, Piano Sonata in F minor, op. 2, no. 1, \emph{Allegro}}}
 \rowtext{110.6}{515.4}{350.2}{10.5}{r}{The first half of the phrase contains two distinct yet closely related ideas}
 \rowtext{111.0}{527.6}{349.9}{10.5}{r}{(labeled A and A’); the second half of the phrase is one single unit. This}
 \rowtext{110.4}{539.0}{350.5}{10.5}{r}{pattern—a short statement followed by a similar repetition and then an elab-}
 \rowtext{110.4}{551.4}{351.3}{10.5}{r}{oration of the statement that occupies twice as much time—is described as a}
-\rowtext{110.4}{563.4}{350.5}{10.5}{r}{sentence structure. Sentences exist concurrently with phrases and periods;}
+\rowtext{110.4}{563.4}{350.5}{10.5}{r}{\textbf{sentence structure}. Sentences exist concurrently with phrases and periods;}
 \rowtext{110.2}{576.0}{350.4}{10.5}{r}{that is, a sentence can exist within a phrase or a period. In Example 9.6, we}
 \rowtext{110.2}{587.8}{351.3}{10.5}{r}{saw a sentence that occurred over the course of a phrase. In Example 9.7, the}
 \rowtext{110.2}{600.4}{350.9}{10.5}{r}{sentence unfolds over the course of a period: The first phrase forms the A and}
 \rowtext{110.0}{612.6}{268.6}{10.5}{r}{A’ of the sentence, and the second phrase comprises the B.}
+\ink{
+\draw[gray!60](15,51)rectangle(460,158);
+\draw[thin](169,51)--(169,158) (308,51)--(308,158);
+\foreach \y in {76,90,122}{\draw[thin](169,\y)--(449,\y);}
+\foreach \x/\l/\m in {176/1–4/a,239/5–8/b,314/9–12/a’,383/13–16/b’}{
+\node[anchor=west,inner sep=0pt]at(\x,69){\l};
+\node[anchor=west,inner sep=0pt]at(\x,101){\m};}
+\foreach \x/\l in {178/I,222/HC,246/IV$^6$,291/HC,304/$\Vert$,316/I,359/HC,390/IV$^6$,438/PAC}{\node at(\x,83){\l};}
+\draw(181,84)--(213,84) (254,84)--(282,84) (319,84)--(350,84) (398,84)--(427,84);
+\draw[dashed](187,116)--(298,116) (329,116)--(441,116) (238,149)--(300,149) (382,149)--(441,149);}
+\rowtext{119}{71}{46}{10.5}{r}{measures:}
+\rowtext{77}{116}{88}{10.5}{r}{large-level melody:}
+\rowtext{28}{135}{137}{10.5}{r}{smaller-level period structure:}
+\rowtext{176}{116}{8}{10.5}{r}{A}
+\rowtext{314}{116}{11}{10.5}{r}{A’}
+\rowtext{176}{135}{124}{10.5}{r}{“antecedent” “consequent”}
+\rowtext{314}{135}{57}{10.5}{r}{“antecedent”}
+\rowtext{176}{149}{52}{10.5}{r}{Antecedent}
+\rowtext{314}{149}{52}{10.5}{r}{Consequent}
+\ruleat{112}{210}{350}
+\rowtext{112}{221}{105.5}{10.5}{r}{Example 9.6 comprises}
+\ruleat{15}{271}{429}\discmark{462}{270}
+\scorebox{13}{386}{393}{70}{ch09-06a}
+\scorebox{13}{488}{393}{66}{ch09-06b}
+\ink{
+\draw(60,290)--(60,287)--(377,287)
+(60,311)--(60,308)--(214,308)--(214,311) (242,311)--(242,308)--(377,308)--(377,311);
+\draw(48,403)--(368,403)--(368,406)
+(48,420)--(48,417)--(368,417)--(368,420);
+\foreach \x/\y/\l in {36/280/Phrase:,41/302/Sentence:,136/302/A,310/302/A’,360/397/HC,208/411/B}{\node at(\x,\y){\sffamily\l};}}
 \endleaf

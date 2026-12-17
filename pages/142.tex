@@ -1,13 +1,12 @@
 \leaf{142}{533.4}{698.4}
-\art{142}
 \rowtext{64.8}{32.0}{13.9}{8}{r}{122}
 \rowtext{160.2}{31.8}{168.5}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
-\rowtext{64.2}{62.2}{71.6}{10.5}{b}{EXAMPLE 9.7.}
-\rowtext{145.6}{62.8}{243.5}{10.5}{r}{Mozart, Horn Concerto in D major, K. 412, Allegro}
+\rowtext{64.2}{62.2}{71.6}{10.5}{b}{EXAMPLE 9.7}
+\rowtext{145.6}{62.8}{243.5}{10.5}{r}{\textbf{Mozart, Horn Concerto in D major, K. 412, \emph{Allegro}}}
 \rowtext{175.4}{254.0}{335.2}{10.5}{r}{Let us return briefly to Beethoven’s sentence in Example 9.6. Look at}
-\rowtext{160.4}{266.8}{351.9}{10.5}{r}{mm. 5-8. Measure 5 repeats a step higher in m. 6, and they are followed by}
-\rowtext{160.6}{278.4}{349.0}{10.5}{r}{the climactic gesture in mm. 7-8. We see a miniature sentence develop}
-\rowtext{160.4}{290.8}{348.5}{10.5}{r}{within the four-measure B of the larger sentence. Thus, sentences can occur}
+\rowtext{160.4}{266.8}{351.9}{10.5}{r}{mm. 5–8. Measure 5 repeats a step higher in m. 6, and they are followed by}
+\rowtext{160.6}{278.4}{349.0}{10.5}{r}{the climactic gesture in mm. 7–8. We see a miniature sentence develop}
+\rowtext{160.4}{290.8}{348.5}{10.5}{r}{\emph{within} the four-measure B of the larger sentence. Thus, sentences can occur}
 \rowtext{160.6}{302.4}{349.0}{10.5}{r}{in phrases and periods, and they can be nested inside the B part of other}
 \rowtext{160.6}{314.8}{46.3}{10.5}{r}{sentences:}
 \rowtext{160.4}{333.8}{41.2}{10.5}{r}{measure:}
@@ -18,12 +17,31 @@
 \rowtext{160.6}{443.4}{350.2}{10.5}{r}{tecedent/consequent relationship. There are many ways composers alter the}
 \rowtext{160.6}{455.0}{291.6}{10.5}{r}{standard two-phrase model, three of which we will now discuss.}
 \rowtext{177.8}{475.8}{332.0}{10.5}{r}{1. Composers may immediately repeat either the antecedent or the con-}
-\rowtext{194.6}{488.8}{317.8}{10.5}{r}{sequent (for example, aab or abb). Example 9.8 presents the opening of}
-\rowtext{194.6}{500.6}{315.0}{10.5}{r}{a rondo by Beethoven that has the structure antecedent-conse-}
-\rowtext{194.6}{512.4}{315.6}{10.5}{r}{quent—consequent. This type of period maintains a deeper-level two-}
+\rowtext{194.6}{488.8}{317.8}{10.5}{r}{sequent (for example, \emph{aab} or \emph{abb}). Example 9.8 presents the opening of}
+\rowtext{194.6}{500.6}{315.0}{10.5}{r}{a rondo by Beethoven that has the structure antecedent–conse-}
+\rowtext{194.6}{512.4}{315.6}{10.5}{r}{quent–consequent. This type of period maintains a deeper-level two-}
 \rowtext{194.6}{525.0}{317.1}{10.5}{r}{phrase symmetry; the repetition of the consequent (which can also be}
 \rowtext{194.6}{536.8}{318.0}{10.5}{r}{considered an “extension” or “suffix” after the cadence in m. 8) is}
 \rowtext{194.6}{547.8}{201.6}{10.5}{r}{more of an echo than an independent entity.}
 \rowtext{64.2}{588.2}{72.0}{10.5}{b}{EXAMPLE 9.8}
-\rowtext{145.8}{589.0}{323.3}{10.5}{r}{Beethoven, Piano Sonata in C minor (“Pathetique”), Op. 13, Rondo}
+\rowtext{145.8}{589.0}{323.3}{10.5}{r}{\textbf{Beethoven, Piano Sonata in C minor (“Pathétique”), Op. 13, Rondo}}
+\ruleat{64}{69}{444}
+\scorebox{73}{139}{428}{31}{ch09-07a}
+\scorebox{73}{213}{428}{28}{ch09-07b}
+\ink{
+\foreach \y in {86,103}{
+\draw(108,\y+3)--(108,\y)--(440,\y)--(440,\y+3) (467,\y+3)--(467,\y)--(501,\y);}
+\draw(277,106)--(277,103) (288,106)--(288,103);
+\fill[white](278,102) rectangle(287,104);
+\foreach \y in {163,180}{\draw(90,\y)--(480,\y)--(480,\y+3);}
+\foreach \x/\y/\l in {77/80/Period:,84/97/Sentence:,272/80/Antecedent,435/80/IAC,193/97/A,367/97/A’,279/157/Consequent,470/157/PAC,280/174/B}{\node at(\x,\y){\sffamily\l};}
+\foreach \x/\l in {247/1,274/2,310/3,344/4,385/5,424/6,464/7,500/8}{\node at(\x,331){\l};}
+\foreach \x/\z in {243/289,302/353,380/502}{\draw(\x,343)--(\x,338)--(\z,338)--(\z,343);}
+\node at(266,345){A (2 mm.)};\node at(295,345){+};\node at(327,345){A’ (2 mm.)};\node at(405,345){B (4 mm.)};
+\node at(392,357){a (1)};\node at(432,357){a’ (1)};\node at(472,357){b (2)};}
+\ruleat{160}{420}{348}
+\ruleat{64}{597}{425}\discmark{508}{594}
+\scorebox{77}{681}{422}{63}{ch09-08a}
+\ink{\draw(117,616)--(117,612)--(367,612)--(367,616) (408,616)--(408,612)--(499,612);
+\node at(241,605){\sffamily A};\node at(452,605){\sffamily B};}
 \endleaf

@@ -1,10 +1,9 @@
 \leaf{137}{525.0}{698.4}
-\art{137}
 \rowtext{114.0}{30.4}{38.8}{8}{r}{Chapter 9}
 \rowtext{159.4}{30.6}{180.4}{8}{r}{The Period, the Double Period, and the Sentence}
 \rowtext{449.4}{30.6}{13.9}{8}{r}{117}
 \rowtext{113.6}{59.6}{349.5}{10.5}{r}{monic structure—ending the first phrase and continuing the second phrase}
-\rowtext{113.8}{71.6}{213.7}{10.5}{r}{away from tonic—creates a continuous period:}
+\rowtext{113.8}{71.6}{213.7}{10.5}{r}{away from tonic—creates a \textbf{continuous period}:}
 \rowtext{176.8}{107.6}{41.3}{10.5}{r}{phrase 1}
 \rowtext{283.8}{107.6}{41.4}{10.5}{r}{phrase 2}
 \rowtext{128.6}{185.2}{333.9}{10.5}{r}{In addition to interrupted and continuous periods, there are two other har-}
@@ -13,12 +12,36 @@
 \rowtext{127.4}{471.4}{333.6}{10.5}{r}{Both phrases in Example 9.3 close on the tonic, so we might wonder}
 \rowtext{112.0}{484.2}{349.7}{10.5}{r}{whether or not they form a period. It is indeed a period, because the melody}
 \rowtext{112.0}{495.8}{348.8}{10.5}{r}{is left incomplete at the end of the first phrase. The second phrase subtly com-}
-\rowtext{111.8}{508.4}{349.4}{10.5}{r}{pletes the melodic motion by ending on 1. When two phrases have the ca-}
+\rowtext{111.8}{508.4}{349.4}{10.5}{r}{pletes the melodic motion by ending on $\hat1$. When two phrases have the ca-}
 \rowtext{111.8}{520.6}{348.9}{10.5}{r}{dences IAC and PAC—and each phrase is, in a sense, a closed harmonic}
-\rowtext{111.6}{532.0}{172.0}{10.5}{r}{section—they form a sectional period:}
+\rowtext{111.6}{532.0}{172.0}{10.5}{r}{\emph{section—}they form a \textbf{sectional period}:}
 \rowtext{124.0}{568.8}{41.8}{10.5}{r}{phrase 1}
 \rowtext{322.0}{568.6}{41.4}{10.5}{r}{phrase 2}
 \rowtext{198.4}{617.4}{61.7}{10.5}{r}{melody does}
 \rowtext{383.8}{617.4}{65.0}{10.5}{r}{melody closes}
-\rowtext{196.8}{630.4}{65.2}{10.5}{r}{not close on 1}
+\rowtext{196.8}{630.4}{65.2}{10.5}{r}{not close on $\hat1$}
+\ink{
+\draw[gray!60](164,90)rectangle(410,160);
+\draw(219,110)--(280,110) (327,110)--(372,110) (258,129)--(309,129) (327,129)--(385,129);
+\foreach \x/\l in {180/T,221/PD,251/D,318/(D),391/T}{\node at(\x,126){\l};}
+\node at(307,143){phrase model continues $\rightarrow$};}
+\rowtext{98}{222}{233}{10.5}{r}{\textbf{Mozart, Piano Sonata in B$\flat$ major, K. 281, \emph{Allegro}}}
+\ruleat{16}{230}{427}\discmark{463}{230}
+\scorebox{15}{319}{380}{66}{ch09-03a}
+\scorebox{15}{426}{380}{66}{ch09-03b}
+\ink{
+\draw(54,249)--(54,246)--(366,246)--(366,249);
+\node at(207,240){\sffamily First Phrase (Antecedent)};\node at(362,240){\sffamily IAC};
+\foreach \x/\l in {38/B$\flat$:,57/I,347/V$^7$,362/I}{\node at(\x,333){\l};}
+\draw(63,335)--(339,335);
+\draw(47,357)--(47,354)--(361,354)--(361,357);
+\node at(205,348){\sffamily Second Phrase (Consequent)};\node at(358,348){\sffamily PAC};
+\foreach \x/\l in {50/I,234/ii$^6$,296/V$^7$,358/I}{\node at(\x,442){\l};}
+\draw(56,444)--(221,444);
+\draw[gray!60](111,552)rectangle(460,649);
+\draw(168,572)--(239,572) (366,572)--(432,572);
+\foreach \x in {126,323}{
+\foreach \u/\l in {0/T,40/PD,73/D,96/T}{\node at(\x+\u,586){\l};}}
+\node at(221,605){IAC:};\node at(417,605){PAC:};\node at(417,629){on $\hat1$};
+\draw[->](312,629)--(373,629);}
 \endleaf
