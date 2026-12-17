@@ -1,13 +1,11 @@
 \leaf{128}{533.4}{698.4}
-\art{128}
 \rowtext{157.8}{27.6}{168.3}{8}{r}{GRADUATE REVIEW OF TONAL THEORY}
 \rowtext{62.4}{27.6}{14.0}{8}{r}{108}
 \rowtext{62.0}{57.8}{71.5}{10.5}{b}{EXAMPLE 8.9}
-\rowtext{158.4}{272.0}{349.6}{10.5}{r}{fifths. Gtnpesers often haenonize the first 5 with a passing \$ or § chord to}
 \rowtext{158.4}{285.2}{252.8}{10.5}{r}{avoid any feeling of arrival on dominant (Example 8.10)}
 \rowtext{62.6}{319.6}{77.3}{10.5}{b}{EXAMPLE 8.10}
-\rowtext{158.8}{517.2}{219.5}{13.4}{b}{Mediant (ii in Major; II in Minor)}
-\rowtext{158.2}{534.4}{352.7}{10.5}{r}{The mediant harmony occurs less frequently than. any ‘other diatonic har-}
+\rowtext{158.8}{517.2}{219.5}{13.4}{b}{Mediant (iii in Major; III in Minor)}
+\rowtext{158.2}{534.4}{352.7}{10.5}{r}{The mediant harmony occurs less frequently than any other diatonic har-}
 \rowtext{158.4}{547.4}{351.1}{10.5}{r}{mony; this is not to say that the chord is unimportant, however. When we be-}
 \rowtext{158.6}{559.2}{350.1}{10.5}{r}{gin exploring the tonal plans of entire works, we will see that in minor-key}
 \rowtext{158.4}{571.2}{350.4}{10.5}{r}{pieces the structural significance of III is great—second only to that of tonic}
@@ -15,7 +13,34 @@
 \rowtext{158.6}{595.6}{351.9}{10.5}{r}{submediant: It is a minor triad in a major key and a major triad in a minor key.}
 \rowtext{158.4}{608.0}{350.2}{10.5}{r}{Within the phrase, the mediant usually appears in one of the following con-}
 \rowtext{158.6}{620.4}{350.2}{10.5}{r}{texts: (1) ascending-bass arpeggiations and (2) descending-fifths progressions.}
-\rowtext{173.6}{632.6}{336.9}{10.5}{r}{We have encountered the ascending-bass arpeggiation 1-3-5 under a}
-\rowtext{158.6}{644.4}{351.3}{10.5}{r}{I-I°-V progression, and we have seen how the contrapuntal motion of the bass}
+\rowtext{173.6}{632.6}{336.9}{10.5}{r}{We have encountered the \textbf{ascending-bass arpeggiation $\hat1$–$\hat3$–$\hat5$} under a}
+\rowtext{158.6}{644.4}{351.3}{10.5}{r}{I–I$^6$–V progression, and we have seen how the contrapuntal motion of the bass}
 \rowtext{158.6}{656.4}{289.9}{10.5}{r}{can be filled with passing harmonies to create a stepwise ascent:}
+\ruleat{62}{66}{446}
+\scorebox{157}{167}{273}{64}{ch08-09}
+\ink{
+\foreach \x/\l in {167/A,255/B,338/C}{\node at(\x,79){\l.};}
+\foreach \x/\l in {210/common,295/avoid,384/common}{\node at(\x,92){\sffamily \l};}
+\node at(311,130){\sffamily P5};
+\draw(308,142)--(315,143) (308,158)--(315,159);
+\draw[line width=.75bp](379,128) rectangle(407,148);
+\node at(392,171){$5\,–\,6$};
+\foreach \x/\l in {173/c:,196/i,210/v$^6$,225/iv$^6$,239/V,257/C:,276/I,290/V$^6$,304/vi,319/V$^7$,340/c:,357/i,371/v$^6$,385/VI,400/iv,414/V}{\node at(\x,181){\l};}
+\foreach \x/\l in {196/T,225/PD,239/D,357/T,385/PD,414/D}{\node at(\x,196){\l};}
+\foreach \x in {210,371}{\node at(\x,190){(P)};\draw(\x-9,198)--(\x+6,198);}
+\draw(394,198)--(408,198);}
+\rowtext{173}{236}{334}{10.5}{r}{Step-descent basses may be extended by passing through the dominant to}
+\rowtext{158}{248}{350}{10.5}{r}{reach a pre-dominant on the bass note $\hat4$, which is harmonized by iv or ii$^6$. Such}
+\rowtext{158}{260}{350}{10.5}{r}{\textbf{indirect step-descent basses} ($\hat1$–$\hat7$–$\hat6$–$\hat5$–$\hat4$ and then back to $\hat5$) create a descent by}
+\rowtext{158}{272}{350}{10.5}{r}{fifths. Composers often harmonize the first $\hat5$ with a passing $^6_3$ or $^6_4$ chord to}
+\ruleat{62}{327}{425}\discmark{506}{325}
+\scorebox{158}{424}{272}{75}{ch08-10}
+\ink{
+\node at(169,339){A.};\node at(308,339){B.};
+\draw(358,368)--(387,402) (387,368)--(358,398);
+\foreach \x/\l in {169/c:,197/i,215/v$^6$,234/VI,252/III$^6$,271/iv,289/V,317/i,335/v$^6$,354/iv$^6$,373/i$^6_4$,391/iv,410/V}{\node at(\x,431){\l};}
+\foreach \x in {215,252,335,373}{\node at(\x,443){(P)};}
+\foreach \x/\l in {197/T,234/PD,289/D,317/T,354/PD,410/D}{\node at(\x,455){\l};}
+\foreach \x in {197,317}{\draw(\x+5,457)--(\x+28,457) (\x+46,457)--(\x+86,457);}}
+\ruleat{158}{524}{350}
 \endleaf

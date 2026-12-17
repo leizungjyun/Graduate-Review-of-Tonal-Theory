@@ -1,25 +1,43 @@
 \leaf{125}{525.0}{698.4}
-\art{125}
 \rowtext{117.6}{26.2}{38.8}{8}{r}{Chapter 8}
 \rowtext{163.0}{26.4}{152.5}{8}{r}{The Submediant and Mediant Harmonies}
 \rowtext{453.2}{26.4}{13.4}{8}{r}{105}
-\rowtext{117.4}{56.4}{352.0}{10.5}{r}{in the cadential progression V-I; the resulting progression is a root motion by}
-\rowtext{117.6}{69.0}{350.2}{10.5}{r}{ascending second (V-vi). This is shown in Example 8.4, where V moves to vi}
-\rowtext{117.6}{80.0}{126.8}{10.5}{r}{and the bass moves from 5}
-\rowtext{231.0}{79.8}{234.7}{10.5}{r}{to 6. Haydn thwarts the arrival of the tonic by mov-}
+\rowtext{117.4}{56.4}{352.0}{10.5}{r}{in the cadential progression V–I; the resulting progression is a root motion by}
+\rowtext{117.6}{69.0}{350.2}{10.5}{r}{ascending second (V–vi). This is shown in Example 8.4, where V moves to vi}
+\rowtext{117.6}{80.0}{111}{10.5}{r}{and the bass moves from $\hat5$}
+\rowtext{231.0}{79.8}{234.7}{10.5}{r}{to $\hat6$. Haydn thwarts the arrival of the tonic by mov-}
 \rowtext{117.6}{92.4}{349.6}{10.5}{r}{ing to vi; this is intensified by the fermata as well as by the florid ascent in the}
-\rowtext{117.6}{105.0}{349.7}{10.5}{r}{first violin to a very high register. In general, the progression V-vi is called a}
-\rowtext{117.6}{116.8}{348.4}{10.5}{r}{deceptive motion (also called evaded cadence), since the listener expects one}
-\rowtext{117.6}{129.0}{180.1}{10.5}{r}{outcome (V-I) but hears another (V-vi).}
+\rowtext{117.6}{105.0}{349.7}{10.5}{r}{first violin to a very high register. In general, the progression V–vi is called a}
+\rowtext{117.6}{116.8}{348.4}{10.5}{r}{\textbf{deceptive motion} (also called \emph{evaded cadence}), since the listener expects one}
+\rowtext{117.6}{129.0}{180.1}{10.5}{r}{outcome (V–I) but hears another (V–vi).}
 \rowtext{20.6}{171.8}{72.6}{10.5}{b}{EXAMPLE 8.4}
-\rowtext{102.8}{172.0}{294.0}{10.5}{r}{Haydn, String Quartet in D minor (“Quinten”), op. 76, no. 2,}
-\rowtext{102.8}{187.2}{192.2}{10.5}{r}{Hob. III/76, Andante o piu tosto allegretto}
+\rowtext{102.8}{172.0}{294.0}{10.5}{r}{\textbf{Haydn, String Quartet in D minor (“Quinten”), op. 76, no. 2,}}
+\rowtext{102.8}{187.2}{192.2}{10.5}{r}{\textbf{Hob. III/76, \emph{Andante o più tosto allegretto}}}
 \rowtext{132.6}{407.0}{333.3}{10.5}{r}{At the end of Example 8.4, we are suspended on vi and craving the tonic.}
 \rowtext{117.4}{419.6}{349.8}{10.5}{r}{In general, after a deceptive motion, the phrase model rewinds back to the}
 \rowtext{117.2}{431.6}{348.8}{10.5}{r}{pre-dominant and sometimes even the tonic, which is followed by an authen-}
 \rowtext{117.4}{443.4}{348.8}{10.5}{r}{tic cadence. In Example 8.5, the deceptive motion in m. 4 is followed by a re-}
 \rowtext{117.2}{455.6}{348.7}{10.5}{r}{turn to pre-dominant harmonies, which leads to an imperfect authentic}
 \rowtext{117.2}{468.4}{102.6}{10.5}{r}{cadence (IAC) in m. 7.}
-\rowtext{102.4}{512.2}{224.3}{10.5}{r}{Mozart, Clarinet Quintet in A major, K. 581, I}
+\rowtext{102.4}{512.2}{224.3}{10.5}{r}{\textbf{Mozart, Clarinet Quintet in A major, K. 581, I}}
 \rowtext{19.6}{512.4}{72.4}{10.5}{b}{EXAMPLE 8.5}
+\ruleat{20}{195}{426}\discmark{466}{190}
+\scorebox{19}{331}{434}{131}{ch08-04}
+\ruleat{20}{521}{426}\discmark{466}{515}
+\scorebox{19}{604}{434}{77}{ch08-05}
+\ink{
+\foreach \x/\l in {38/D:,54/I,134/IV$^6$,175/I$^6$,260/IV,306/V$^6_4$,387/$^5_3$,426/vi}{\node at(\x,342){\l};}
+\draw(314,339)--(382,339) (314,345)--(382,345);
+\node at(134,359){(EC)};
+\foreach \x/\l in {54/T,260/PD,306/D,426/“T”}{\node at(\x,369){\l};}
+\draw(60,371)--(248,371) (269,371)--(296,371) (312,371)--(417,371);
+\foreach \x/\l in {50/A:,66/I,89/I$^6$,117/V$^7$,140/vi,169/ii$^6$,184/I$^6$,199/ii,214/ii$^6$,234/V$^7$,258/vi,286/IV,315/I$^6$,368/ii$^7$,404/V$^7$,434/I}{\node at(\x,614){\l};}
+\foreach \x in {184,315}{\node at(\x,624){(P)};}
+\foreach \x/\l in {169/PD,234/D,258/“T”}{\node at(\x,632){\l};}
+\draw[->](72,634)--(159,634);
+\draw(178,634)--(226,634) (72,647)--(276,647);
+\node at(195,641){(EPM)};
+\foreach \y in {632,645}{
+\foreach \x/\l in {66/T,286/PD,404/D,434/T}{\node at(\x,\y){\l};}
+\draw(295,\y+2)--(397,\y+2) (411,\y+2)--(428,\y+2);}}
 \endleaf
