@@ -1,24 +1,42 @@
 \leaf{187}{525.0}{698.4}
-\art{187}
-\rowtext{114.2}{25.6}{42.0}{8}{r}{Chapter 13.}
+\rowtext{114.2}{25.6}{42.0}{8}{r}{Chapter 13}
 \rowtext{164.4}{25.8}{260.0}{8}{r}{Expressive Chromaticism: Modal Mixture and Chromatic Tonicization}
 \rowtext{450.4}{25.8}{14.0}{8}{r}{167}
 \rowtext{17.2}{55.0}{77.7}{10.5}{b}{EXAMPLE 13.5}
-\rowtext{114.4}{224.6}{349.4}{10.5}{r}{We use the generic “VI” to refer to all major triads built on the lowered form}
-\rowtext{114.6}{237.8}{349.8}{10.5}{r}{of 6 and when generally describing the chord, even if a natural rather than a}
+\rowtext{114.4}{224.6}{349.4}{10.5}{r}{We use the generic “$\flat$VI” to refer to all major triads built on the lowered form}
+\rowtext{114.6}{237.8}{349.8}{10.5}{r}{of $\hat6$ and when generally describing the chord, even if a natural rather than a}
 \rowtext{114.6}{273.2}{202.8}{10.5}{r}{continues to function as a submediant chord.}
 \rowtext{143.8}{289.4}{298.0}{10.5}{r}{It participates in descending-thirds progressions (Example 13.5A).}
 \rowtext{143.6}{301.8}{293.3}{10.5}{r}{It participates in descending-fifths progressions (Example 13.5B).}
 \rowtext{143.8}{313.4}{319.8}{10.5}{r}{It follows the dominant (and substitutes for the tonic chord) in deceptive}
 \rowtext{143.6}{325.0}{116.6}{10.5}{r}{motions (Example 13.5C).}
-\rowtext{114.2}{343.6}{122.8}{10.5}{r}{Altered Tonic Harmony: 1}
-\rowtext{114.4}{358.6}{349.0}{10.5}{r}{Scale degree '3 creates melodic mixture in altered tonic harmonies. Eighteenth-}
+\rowtext{114.2}{343.6}{122.8}{10.5}{b}{\emph{Altered Tonic Harmony: i}}
+\rowtext{114.4}{358.6}{349.0}{10.5}{r}{Scale degree $\flat\hat3$ creates melodic mixture in altered tonic harmonies. Eighteenth-}
 \rowtext{114.4}{371.0}{349.5}{10.5}{r}{century composers were keenly aware of the ambiguity that can result from}
 \rowtext{114.4}{383.2}{349.3}{10.5}{r}{making a major tonic minor. Because this modal juxtaposition calls the mode}
 \rowtext{114.4}{395.2}{349.5}{10.5}{r}{of an entire piece into question, a minor tonic is more often only implied}
 \rowtext{114.4}{407.6}{348.6}{10.5}{r}{rather than literally stated. For example, in Example 13.6, the long chromatic}
 \rowtext{114.2}{419.4}{349.0}{10.5}{r}{line—which extends the dominant (before it returns to the tonic) and includes}
-\rowtext{114.2}{431.0}{176.3}{10.5}{r}{F—implies the parallel mode, D minor.}
+\rowtext{114.2}{431.0}{176.3}{10.5}{r}{F$\natural$—implies the parallel mode, D minor.}
 \rowtext{16.8}{460.4}{78.4}{10.5}{b}{EXAMPLE 13.6}
-\rowtext{105.6}{461.0}{168.6}{10.5}{r}{Mozart, Menuett in D major, K. 94}
+\rowtext{105.6}{461.0}{168.6}{10.5}{b}{Mozart, Menuett in D major, K. 94}
+\ruleat{17}{32}{447}\ruleat{17}{63}{428}\discmark{461}{60}
+\scorebox{16}{147}{435}{62}{ch13-05}
+\ink{\node at(26,77){A.};\node at(160,77){B.};\node at(281,77){C.};
+\foreach \x/\t in {26/C:,49/I,67/$\flat$VI,93/iv,114/V$^7$,138/I,170/I,188/$\flat$VI,215/ii$^\circ{}^6$,235/V$^7$,259/I,291/I,309/V$^7$,336/$\flat$VI,356/ii$^{\textnormal{ø}6}_5$,388/V$^{6\,–\,5}_{4\,–\,3}$,424/I}{\node at(\x,155){\t};}
+\foreach \x/\u/\y/\t in {41/102/164/Arpeggiation,181/265/164/Descending fifths,301/346/164/Deceptive,330/447/182/Descending fifths}{\draw(\x,\y)--(\x,\y+2)--(\u,\y+2)--(\u,\y);\node at({(\x+\u)/2},\y+9){\sffamily \t};}
+\foreach \y in {287,299,311}{\fill(132,\y) circle(1bp);}}
+\rowtext{114.5}{249.7}{349.5}{10.5}{r}{flat is used to notate the chord (e.g., in A major, the $\flat$VI chord is built on F nat-}
+\rowtext{114.5}{261.6}{349.5}{10.5}{r}{ural, not F flat). Despite its new roman numeral and chromatic inflection, $\flat$VI}
+\ruleat{17}{467}{426}\discmark{460}{464}
+\scorebox{44}{547}{406}{63}{ch13-06a}
+\scorebox{16}{628}{435}{56}{ch13-06b}
+\ink{
+\node at(53,479){9};\node at(26,576){17};
+\node at(54,554){D:};\node at(109,554){V};
+\node at(224,478){$\hat3$};\node at(339,478){$\hat3$};\node at(351,478){$\natural\hat3$};
+\foreach \x in {339,351,369}{\draw(\x,496) circle(4.5bp);}
+\foreach \x/\a/\b/\t in {224/207/249/major,410/353/447/minor}{\node at(\x,552){HC};\draw(\a,554)--(\a,556)--(\b,556)--(\b,554);\node at({(\a+\b)/2},563){\sffamily implies D \t};}
+\node at(52,571){$\sharp\hat3$};\node at(78,639){\sffamily back to D major};
+\foreach \x/\y in {76/578,123/610,171/578,218/610}{\node at(\x,\y){($\vee$)};}}
 \endleaf
