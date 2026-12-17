@@ -221,13 +221,13 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 220	200	9	ch15-02-28,ch15-02-32,ch15-02-36,ch15-02-39,ch15-02-42,ch15-02-45	no	form diagrams and Grieg proof, musical audit pending
 221	201	9	ch15-02-48,ch15-02-51,ch15-02-55,ch15-02-58,ch15-02-61,ch15-02-64	no	form diagrams and Grieg proof, musical audit pending
 222	202	9	ch15-02-67,ch15-02-70,ch15-02-75,ch15-02-80,ch15-02-85,ch15-02-90	no	form diagrams and Grieg proof, musical audit pending
-223	203	25		yes	pending
-224	204	12		yes	pending
-225	205	13		yes	pending
-226	206	25		yes	pending
-227	207	12		yes	pending
-228	208	34		yes	pending
-229	209	42		yes	pending
+223	203	27	ch15-03a,ch15-03b,ch15-03c	no	Brahms through sonata form diagrams, musical audit pending
+224	204	19	ch15-03d,ch15-03e,ch15-03f,ch15-04a,ch15-04b	no	Brahms through sonata form diagrams, musical audit pending
+225	205	18	ch15-04c,ch15-04d,ch15-05a,ch15-05b,ch15-05c,ch15-05d	no	Brahms through sonata form diagrams, musical audit pending
+226	206	31	ch15-05e,ch15-05f	no	Brahms through sonata form diagrams, musical audit pending
+227	207	20	ch15-07a,ch15-07b,ch15-07c,ch15-07d,ch15-07e,ch15-07f	no	Brahms through sonata form diagrams, musical audit pending
+228	208	38	ch15-07g,ch15-07h	no	Brahms through sonata form diagrams, musical audit pending
+229	209	43		no	Brahms through sonata form diagrams, musical audit pending
 230	210	4		yes	pending
 231	211	3		yes	pending
 232	212	16		yes	pending
