@@ -250,9 +250,9 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 249	229	30	appA-06a	no	Monteverdi through Bach ostinati proof, musical audit pending
 250	230	18	appA-06b,appA-07a,appA-07b	no	Monteverdi through Bach ostinati proof, musical audit pending
 251	231	16	appA-07c,appA-07d,appA-08a,appA-08b,appA-08c	no	Monteverdi through Bach ostinati proof, musical audit pending
-252	232	12		yes	pending
-253	233	10		yes	pending
-254	234	47		yes	pending
+252	232	14	appA-09a,appA-09b,appA-09c,appA-09d,appA-09e	no	Beethoven, Handel and Pachelbel proof, musical audit pending
+253	233	10	appA-10a,appA-10b,appA-10c,appA-11	no	Beethoven, Handel and Pachelbel proof, musical audit pending
+254	234	47		no	Beethoven, Handel and Pachelbel proof, musical audit pending
 255	235	17		yes	pending
 256	236	12		yes	pending
 257	237	23		yes	pending

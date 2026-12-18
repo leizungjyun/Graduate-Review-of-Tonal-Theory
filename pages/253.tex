@@ -1,13 +1,30 @@
 \leaf{253}{525.0}{698.4}
-\art{253}
 \rowtext{114.4}{29.0}{46.3}{8}{r}{Appendix A}
 \rowtext{167.6}{29.0}{110.1}{8}{r}{Additional Formal Procedures}
 \rowtext{449.4}{29.2}{14.2}{8}{r}{233}
 \rowtext{17.6}{59.4}{79.7}{10.5}{b}{EXAMPLE A.10}
-\rowtext{107.8}{60.2}{203.4}{10.5}{r}{Handel, Suite no. 7 in G minor, Passacaglia}
+\rowtext{107.8}{60.2}{203.4}{10.5}{b}{Handel, Suite no. 7 in G minor, \emph{Passacaglia}}
 \rowtext{130.6}{310.0}{333.5}{10.5}{r}{Indeed, Pachelbel’s Canon is a good example of a continuous variation set:}
-\rowtext{115.6}{322.6}{349.3}{10.5}{r}{Its nonstop (—4/ +2) sequence leads to the subdominant IV and rises to the}
+\rowtext{115.6}{322.6}{349.3}{10.5}{r}{Its nonstop $(-4/+2)$ sequence leads to the subdominant IV and rises to the}
 \rowtext{115.6}{334.8}{332.9}{10.5}{r}{dominant, preparing for the next statement of the pattern (Example A.11).}
 \rowtext{18.4}{367.6}{78.7}{10.5}{b}{EXAMPLE A.11}
-\rowtext{108.6}{368.0}{140.9}{10.5}{r}{Pachelbel, Canon in D major}
+\rowtext{108.6}{368.0}{140.9}{10.5}{b}{Pachelbel, Canon in D major}
+\ruleat{18}{36}{446}\ruleat{18}{67}{425}\discmark{463}{65}
+\scorebox{18}{152}{352}{73}{appA-10a}
+\scorebox{18}{213}{352}{52}{appA-10b}
+\scorebox{18}{281}{352}{52}{appA-10c}
+\ink{\node at(25,77){5};\node at(124,158){10};\node at(206,225){15};}
+\ruleat{18}{375}{425}\discmark{463}{373}
+\scorebox{18}{543}{432}{144}{appA-11}
+\ink{
+\foreach \y in {390,481}{\node at(55,\y){(\dur{4} = ca. 63)};}
+\foreach \x/\y in {58/530,79/533,103/536}{\draw(\x,\y)circle(4);}
+\foreach \x/\w in {56/35,94/15}{\draw(\x,490)--++(0,-3)--++(\w,0)--++(0,3);}
+\foreach \x/\l in {39/D:,58/I,114/I,125/ii,137/V,152/I}{\node at(\x,551){\l};}
+\node at(130,551){${}^6_5$};
+\draw(62,551)--(109,551);\node at(85,559){$(-4/+2)$};
+\foreach \x/\l in {58/T,125/PD,137/D,152/T}{\node at(\x,569){\l};}
+\draw(63,569)--(116,569);
+\foreach \x/\y/\w in {52/576/105,148/582/103,239/589/103,330/596/120}{\draw(\x,\y-6)--++(0,6)--++(\w,0)--++(0,-6);}
+}
 \endleaf
