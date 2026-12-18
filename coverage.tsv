@@ -256,9 +256,9 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 255	235	18	appA-12a,appA-12b,appA-12c,appA-13a	no	WoO 70 theme and first two variations proof, musical audit pending
 256	236	13	appA-13b,appA-13c,appA-13d,appA-13e	no	WoO 70 theme and first two variations proof, musical audit pending
 257	237	24	appA-14a,appA-14b,appA-14c	no	WoO 70 theme and first two variations proof, musical audit pending
-258	238	19		yes	pending
-259	239	6		yes	pending
-260	240	34		yes	pending
+258	238	19	appA-15a,appA-15b,appA-15c,appA-15d	no	WoO 70 Variations IV and VI proof, musical audit pending
+259	239	6	appA-16a,appA-16b,appA-16c,appA-16d,appA-16e	no	WoO 70 Variations IV and VI proof, musical audit pending
+260	240	35	appA-16f,appA-16g	no	WoO 70 Variations IV and VI proof, musical audit pending
 261	241	17		yes	pending
 262	242	2		yes	pending
 263	243	17		yes	pending
