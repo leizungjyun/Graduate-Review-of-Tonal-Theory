@@ -233,16 +233,16 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 232	212	22	ch15-08-083,ch15-08-089,ch15-08-095,ch15-08-102	no	Beethoven Andante and sonata form proof, musical audit pending
 233	213	49		no	Beethoven Andante and sonata form proof, musical audit pending
 234	214	41		no	Beethoven Andante and sonata form proof, musical audit pending
-235	215	4		yes	pending
-236	216	2		yes	pending
-237	217	3		yes	pending
-238	218	2		yes	pending
-239	219	3		yes	pending
-240	220	2		yes	pending
-241	221	3		yes	pending
-242	222	33		yes	pending
-243	223	51		yes	pending
-244	224	9		yes	pending
+235	215	10	ch15-09-001,ch15-09-004,ch15-09-007,ch15-09-011,ch15-09-014,ch15-09-017	no	Mozart K. 333 and analytical reductions proof, musical audit pending
+236	216	10	ch15-09-020,ch15-09-023,ch15-09-028,ch15-09-032,ch15-09-036,ch15-09-039,ch15-09-042	no	Mozart K. 333 and analytical reductions proof, musical audit pending
+237	217	11	ch15-09-046,ch15-09-050,ch15-09-053,ch15-09-056,ch15-09-059,ch15-09-064,ch15-09-068,ch15-09-071	no	Mozart K. 333 and analytical reductions proof, musical audit pending
+238	218	11	ch15-09-074,ch15-09-077,ch15-09-080,ch15-09-083,ch15-09-087,ch15-09-090,ch15-09-093,ch15-09-097	no	Mozart K. 333 and analytical reductions proof, musical audit pending
+239	219	10	ch15-09-100,ch15-09-104,ch15-09-107,ch15-09-111,ch15-09-114,ch15-09-117,ch15-09-120	no	Mozart K. 333 and analytical reductions proof, musical audit pending
+240	220	10	ch15-09-124,ch15-09-127,ch15-09-131,ch15-09-134,ch15-09-137,ch15-09-139,ch15-09-143	no	Mozart K. 333 and analytical reductions proof, musical audit pending
+241	221	9	ch15-09-147,ch15-09-151,ch15-09-154,ch15-09-157,ch15-09-159,ch15-09-162	no	Mozart K. 333 and analytical reductions proof, musical audit pending
+242	222	36	ch15-10	no	Mozart K. 333 and analytical reductions proof, musical audit pending
+243	223	52		no	Mozart K. 333 and analytical reductions proof, musical audit pending
+244	224	9	ch15-11	no	Mozart K. 333 and analytical reductions proof, musical audit pending
 245	225	15		yes	pending
 246	226	14		yes	pending
 247	227	32		yes	pending
