@@ -228,11 +228,11 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 227	207	20	ch15-07a,ch15-07b,ch15-07c,ch15-07d,ch15-07e,ch15-07f	no	Brahms through sonata form diagrams, musical audit pending
 228	208	38	ch15-07g,ch15-07h	no	Brahms through sonata form diagrams, musical audit pending
 229	209	43		no	Brahms through sonata form diagrams, musical audit pending
-230	210	4		yes	pending
-231	211	3		yes	pending
-232	212	16		yes	pending
-233	213	47		yes	pending
-234	214	41		yes	pending
+230	210	10	ch15-08-001,ch15-08-008,ch15-08-015,ch15-08-021,ch15-08-027,ch15-08-032,ch15-08-039	no	Beethoven Andante and sonata form proof, musical audit pending
+231	211	10	ch15-08-044,ch15-08-049,ch15-08-054,ch15-08-059,ch15-08-065,ch15-08-073,ch15-08-078	no	Beethoven Andante and sonata form proof, musical audit pending
+232	212	22	ch15-08-083,ch15-08-089,ch15-08-095,ch15-08-102	no	Beethoven Andante and sonata form proof, musical audit pending
+233	213	49		no	Beethoven Andante and sonata form proof, musical audit pending
+234	214	41		no	Beethoven Andante and sonata form proof, musical audit pending
 235	215	4		yes	pending
 236	216	2		yes	pending
 237	217	3		yes	pending
