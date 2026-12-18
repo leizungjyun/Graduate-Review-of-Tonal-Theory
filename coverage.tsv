@@ -277,10 +277,10 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 276	256	3		no	Glossaries and tables compared with the scan
 277	257	0		no	Glossaries and tables compared with the scan
 278	258	1		no	Glossaries and tables compared with the scan
-279	259	101		yes	pending
-280	260	141		yes	pending
-281	261	152		yes	pending
-282	262	42		yes	pending
+279	259	1		no	DVD lists transcribed and compared by column
+280	260	1		no	DVD lists transcribed and compared by column
+281	261	2		no	DVD lists transcribed and compared by column
+282	262	1		no	DVD lists transcribed and compared by column
 283	263	95		yes	pending
 284	264	133		yes	pending
 285	265	134		yes	pending
