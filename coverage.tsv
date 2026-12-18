@@ -247,9 +247,9 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 246	226	15	appA-02,appA-03	no	Appendix A phrase examples proof, musical audit pending
 247	227	35	appA-04a	no	Appendix A phrase examples proof, musical audit pending
 248	228	12	appA-04b,appA-05a,appA-05b	no	Appendix A phrase examples proof, musical audit pending
-249	229	30		yes	pending
-250	230	17		yes	pending
-251	231	16		yes	pending
+249	229	30	appA-06a	no	Monteverdi through Bach ostinati proof, musical audit pending
+250	230	18	appA-06b,appA-07a,appA-07b	no	Monteverdi through Bach ostinati proof, musical audit pending
+251	231	16	appA-07c,appA-07d,appA-08a,appA-08b,appA-08c	no	Monteverdi through Bach ostinati proof, musical audit pending
 252	232	12		yes	pending
 253	233	10		yes	pending
 254	234	47		yes	pending
