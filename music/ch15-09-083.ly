@@ -3,7 +3,7 @@
 \paper { indent = 0 paper-width = 564\pt }
 global = { \key bes \major \time 4/4 \omit Staff.TimeSignature }
 upper = \absolute { fis''16[ cis'' d'' cis''] d''[ cis'' d'' cis''] d''[ es'' c''! d''] bes'[ c'' a' bes'] | g'16[ a' f' g'] es'[ f' d' es'] cis'8([ g' bes' cis']) | d'8-![ d''] r d'' r d'' r d'' | r8 d''([ cis'' d'']) cis''([ d'' cis'' d'']) }
-lower = \absolute { <d d'>4 r r <d c'!> | <es bes>4 r r <es g> | <d fis>8 r <d g bes> r <d fis a> r <d g bes> r | <d fis a>4 r r2 \clef treble  }
+lower = \absolute { <d d'>4 r r << { c'!4^( } \\ { d4 } >> | << { bes4) } \\ { es4 } >> r r << { g4^( } \\ { es4_( } >> | << { fis8) } \\ { d8) } >> r <d g bes> r <d fis a> r <d g bes> r | <d fis a>4 r r2 \clef treble  }
 \score { \new PianoStaff \with { \override StaffGrouper.staff-staff-spacing.basic-distance = #13 } <<
  \new Staff = "up" { \global \upper }
  \new Staff = "down" { \clef bass \global \lower }

@@ -1,8 +1,8 @@
 pdf_page	label	text_lines	engraved_music	scan_layer	proof
-1	Scan 1	0		yes	pending
+1	Scan 1	0		yes	Original cover artwork
 2	Scan 2	0		no	blank checked
 3	Scan 3	0		no	blank checked
-4	Scan 4	0		yes	pending
+4	Scan 4	41		yes	Workbook advertisement with cover illustration
 5	i	2		no	title or credit page recreated
 6	ii	4		no	title or credit page recreated
 7	iii	11		no	title or credit page recreated
@@ -291,7 +291,7 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 290	270	119		no	Index transcribed and compared by column
 291	End 1	0		no	blank checked
 292	End 2	0		no	blank checked
-293	End 3	0		yes	pending
+293	End 3	0		yes	Original disc sleeve
 294	End 4	0		no	blank checked
-295	End 5	0		yes	pending
-296	End 6	0		yes	pending
+295	End 5	0		yes	Original barcode and back cover artwork
+296	End 6	0		yes	Original barcode and back cover artwork

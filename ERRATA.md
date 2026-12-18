@@ -37,3 +37,13 @@ The printed folio precedes the PDF page. The scan is unchanged.
 - **266 (286), Interval.** Changed the reference for resolution of a diminished seventh from 260–61 (DVD listings) to 68–69. Example 5.17 and the instructions that follow give the motions of both tendency tones.
 - **270 (290), Transposition.** The printed 371–72 is outside the book. Substituted two explicit examples on pp. 113 and 192. These are editorial pointers, since the intended reference is uncertain.
 - **270 (290), Tritone.** Replaced 235–37 (Beethoven variations) and 261 (DVD list) with 63 for the diminished triad in first inversion and 67–69 for the fully diminished seventh. The former gives the tritone resolution rule and the latter identifies both tritones and shows their resolutions.
+
+## Corrections to the transcription
+
+These changes bring the engraving into agreement with the scan. They are separate from the editorial changes above.
+
+- **43 (63), Examples 3.6 and 3.7.** Restored secondary stems in the Donizetti reduction and adjusted the analytical lines in the Beethoven and Mozart excerpts. In 3.7A, m. 2, the first G♯–F♯ pair is a dotted sixteenth and thirty-second. In m. 7 the A♯ near the end of m. 6 no longer applies. The second eighth, last grace note and following sixteenth are A natural. Restored the inner slur over the four grace notes in m. 8.
+- **54 (74), Example 4.10.** Restored the shared stems on the bass A in the repeated figures and both flags on the final D.
+- **96 (116), Example 7.12C1.** Restored ties between the opening arpeggiation and the sustained chord, adjusted slur placement and restored the parenthesized mark in m. 4.
+- **99 (119), Example 7.16.** In both versions, placed the sharp below the turns and shortened the slur in m. 2 to end on A. Restored D in the bass of m. 4 in the recomposition. In the original, restored the ornament at m. 4 and both voices of the grace chord at m. 6.
+- **216–18, 221 (236–38, 241), Example 15.9.** Restored the closing slur of m. 27, the ties over the breaks at mm. 73–74 and 79–80, left-hand phrasing in mm. 81–85 and slurs in the final system.

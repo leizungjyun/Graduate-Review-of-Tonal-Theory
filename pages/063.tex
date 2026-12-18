@@ -26,18 +26,18 @@
 \rowtext{121.4}{409.2}{349.0}{10.5}{r}{the descending stepwise contour of the second phrase (mm. 4–9). This arch-}
 \rowtext{121.2}{421.0}{285.3}{10.5}{r}{like contour is also found in single phrases, as in Example 3.7B.}
 \rowtext{23.8}{453.6}{72.6}{10.5}{b}{EXAMPLE 3.7}
-\ruleat{24}{37}{445}\ruleat{24}{195}{445}\ruleat{24}{461}{445}
+\ruleat{24}{37}{445}\ruleat{24}{195}{445}\ruleat{24}{461}{435}\discmark{470}{460}
 \scorebox{119}{248}{265}{27}{ch03-06}
 \rowtext{24}{476}{315}{10.5}{r}{A.\quad Beethoven, Piano Trio, op. 1, no. 2, ii, in E major, \emph{Largo, con espressione}}
 \scorebox{24}{579}{432}{90}{ch03-07a}
 \rowtext{24}{602}{347}{10.5}{r}{B.\quad Mozart, Symphony No. 41 in C major (“Jupiter”), K. 551, \emph{Andante cantabile}}
 \scorebox{24}{644}{432}{25}{ch03-07b}
 \ink{
-\draw(280,207)circle(4.8);\node at(280,207){5};
+\foreach \x/\y in {205/235,288/238,348/240}{\draw(\x,\y)--++(0,-11);}\draw(280,207)circle(4.8);\node at(280,207){5};
 \foreach \x/\z/\y in {158/371/216,68/394/485,62/439/535,54/411/612}{\draw[line width=1.5bp](\x,\y)--(\z,\y);}
 \foreach \x/\y in {158/235,217/237,271/239,331/240,371/242}{\draw(\x,216)--(\x,\y);}
-\foreach \x/\y in {68/501,206/500,250/500,394/499}{\draw(\x,485)--(\x,\y);}
+\foreach \x/\y in {68/501,204/500,250/500,394/499}{\draw(\x,485)--(\x,\y);}
 \foreach \x/\y in {62/558,165/560,292/562,424/564,439/565}{\draw(\x,535)--(\x,\y);}
-\foreach \x/\y in {54/631,120/629,186/627,300/627,351/629,411/631}{\draw(\x,612)--(\x,\y);}
+\foreach \x/\y in {54/631,122/629,187/627,300/627,352/629,412/631}{\draw(\x,612)--(\x,\y);}
 \draw[densely dotted,line width=1bp](54,617)--(110,617);\draw(79,617)--(79,629);\draw(110,617)--(110,627);}
 \endleaf

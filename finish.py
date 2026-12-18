@@ -52,6 +52,7 @@ proof={}
 for line in Path('review.tsv').read_text().splitlines():
     a,b,note=line.split('\t')
     for i in range(int(a),int(b)+1):proof[i]=note
+music=set()
 report=['pdf_page\tlabel\ttext_lines\tengraved_music\tscan_layer\tproof']
 for n,p in enumerate(doc,1):
     if (n-1)%20==0:
@@ -68,7 +69,19 @@ for n,p in enumerate(doc,1):
     x=(n-1)%5*226;y=((n-1)%20)//5*300
     grid.paste(im,(x,y));draw.text((x,y+281),str(n),fill='black')
     if n%20==0 or n==296:grid.save(f'build/contact-{n:03}.jpg',quality=90)
-    scores=re.findall(r'\\scorebox(?:\{[^}]+\}){4}\{([^}]+)\}',src)
-    report.append('\t'.join([str(n),p.get_label(),str(src.count('\\rowtext')+src.count('\\entry{')+src.count('\\ix{')),','.join(scores),'yes' if '\\art{' in src else 'no',proof.get(n,'pending')]))
+    scores=[]
+    for left,base,width,height,name in re.findall(
+            r'\\scorebox\{([\d.]+)\}\{([\d.]+)\}\{([\d.]+)\}\{([\d.]+)\}\{([^}]+)\}',src):
+        x,y,dx,dy=map(float,(left,base,width,height))
+        assert 0<=x<x+dx<=w and 0<=y-dy<y<=h,(n,name)
+        scores.append(name)
+        music.add(name)
+    assert len(scores)==src.count(r'\scorebox'),n
+    assert bool(p.get_images())==(n in (1,4,293,295,296)),n
+    if n==63:
+        assert 'in E major' in p.get_text() and 'ch03-07a' in scores
+    report.append('\t'.join([str(n),p.get_label(),str(src.count('\\rowtext')+src.count('\\entry{')+src.count('\\ix{')),','.join(scores),'yes' if p.get_images() else 'no',proof.get(n,'pending')]))
+assert music=={p.stem for p in Path('music').glob('*.ly') if p.stem!='clef'}
+print('Verified page placement of',len(music),'distinct engraved scores.')
 Path('coverage.tsv').write_text('\n'.join(report)+'\n')
 print('Rendered',len(doc),'pages and verified',len(toc),'bookmarks.')

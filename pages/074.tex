@@ -32,5 +32,8 @@
 \rowtext{150}{563}{46}{10.5}{i}{Allegretto}
 \ruleat{62}{571}{425}\discmark{504}{569}
 \scorebox{61}{660}{437}{80}{ch04-10}
-\ink{\node at(324,576){5};}
+\ink{\node at(324,576){5};
+% Shared A in the two bass voices
+\foreach \x in {140.5,188.3,236.2,283.6,336.7,389.8,442.9}
+ {\draw[line width=.48bp](\x,635.4)--(\x,623.5);}}
 \endleaf

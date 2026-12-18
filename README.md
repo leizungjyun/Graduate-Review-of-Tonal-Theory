@@ -1,53 +1,65 @@
 # Graduate Review of Tonal Theory
 
 Steven G. Laitz and Christopher Bartlette, Oxford University Press, 2010.
-The scan identified by `scan.sha256` supplies the text and notation. Bibliographic checks are cited in ERRATA.md.
-The PDF retains all 296 leaves in scan order. Printed page 1 is PDF page 21.
 
-## Working edition
+Open [the typeset book](graduate-review-of-tonal-theory.pdf). It preserves
+the 296 leaves in the order of the scan identified in [scan.sha256](scan.sha256).
+Printed page 1 is PDF page 21. Bookmarks, contents and index entries link
+into the book. Index ranges open at the first page.
 
-This is an incomplete transcription. The pages in `pages/` use absolute
-coordinates in PDF points from the top left. A page with an `art` command
-still uses an image for material awaiting transcription or for original
-photographic artwork. OCR lines require comparison, especially accidentals,
-roman numerals, small headings, and tables. The scan layer can retain
-fragments or lose marks near text boundaries. Consult the supplied PDF
-when a reading is doubtful.
+## Editorial scope
 
-The introduction has editable music in `music/01.ly` through `music/12.ly`.
-Some slurs, analytical lines, brackets, icons and expression marks still need
-review. The source prints 26 at the pickup in Example 11 and 27 at the
-corresponding opening in Example 12. The two labels are retained.
-Example 5B starts with a pickup before the first complete bar numbered 42.
-The edition and the scan differ in spacing, typeface and note layout.
+The introduction, Chapters 1–15, Appendices A–D and index are typeset.
+[ERRATA.md](ERRATA.md) records changes to the printed readings, including
+the E-major correction in Example 3.7A on printed page 43. The text and
+notation were reconstructed from this scan. External references used for
+bibliographic checks are cited alongside the relevant corrections.
 
-The notation in Chapters 1–15 is in the files prefixed with ch01 through ch15. Appendix A is typeset through Example A.22. Appendices B–D use LaTeX for the glossaries, tables and DVD listings. Source corrections are recorded in ERRATA.md. The grace notes and chromatic pitches
-in measures 4–8 of Example 3.7A warrant another check at high magnification.
+LaTeX positions text and diagrams. The music uses LilyPond with some
+analytical stems, slurs, ties and labels drawn in TikZ. The two covers,
+the workbook illustration in the advertisement on PDF page 4, the
+disc sleeve and the barcode are reproduced from the scan. The PDF
+reproduces the DVD listings. It contains no recordings.
 
-## Build
+This is a complete page set with a provisional musical transcription.
+A second note-by-note comparison of every system has not been completed.
+In particular, review inner voices, accidentals, ornaments, lyrics,
+expression marks, slurs across breaks and alignment of analytical
+annotations before relying on a passage for performance. Spacing,
+typefaces and note layout differ from print. The following readings
+have been retained for review.
+
+- In the introduction, Example 5B has a pickup before the bar marked 42.
+  The corresponding openings of Examples 11 and 12 carry different labels
+  in print, 26 and 27 respectively.
+- Example 4.2 retains the printed catalogue reference K. 144. The attribution
+  has not been established independently.
+- On printed page 87 the discussion of Example 6.24 reads “does fit” in
+  the scan. The generic label EC suggests that “does not fit” may have
+  been intended, but the reading is uncertain.
+
+## Build and review
 
 Use Python 3.12 with the packages in requirements.txt, XeLaTeX with TeX Gyre
 Pagella, LilyPond 2.24.4 and qpdf. With the virtual environment activated
-and the executables on PATH, run `./build.sh`. The committed page sources
-and music suffice for the build. The original scan is needed only for review.
-The output is `graduate-review-of-tonal-theory.pdf`. Build products include
-contact sheets in `build/`. The build checks score compilation, navigation,
-page count, page sizes, rendering and PDF integrity. These tests do not
-certify musical or textual accuracy.
+and the executables on PATH, run `./build.sh`. The source scan is needed
+only for comparison. The build compiles notation with warnings treated as
+errors, checks for missing text glyphs, renders each page and tests page
+dimensions, navigation and PDF integrity. It writes contact sheets to
+`build/`. These tests cannot certify pitch or textual accuracy.
 
-`coverage.tsv` maps PDF leaves to labels, positioned text, score files
-and remaining image layers. Its proof column is conservative. An
-unreviewed page stays pending even when it passes the rendering checks.
-`sections.tsv` supplies bookmarks. For visual comparison, run
-`python proof.py scan 23,2` or `python proof.py graduate-review-of-tonal-theory.pdf 23,2`.
-The outputs go to /tmp/page23.png. A clip can be appended as four
-comma-separated coordinates. `extract.py` documents the initial OCR
-import. Do not regenerate manually edited pages from it.
-
-Chapter 1 uses LilyPond sources prefixed with ch01, including 15 key
-signatures for the circle of fifths. Example 1.13 is a LaTeX table. The
-keyboard and arrows use TikZ. Original workbook and recording pictograms
-have not yet been recreated. Use the individual page text and score
-variables to make corrections. The preview command
-`sh preview.sh 36 37 38` builds selected pages from prepared scores.
-The proof notes in review.tsv are inclusive ranges of PDF page numbers.
+- [coverage.tsv](coverage.tsv) maps each PDF page to its folio, text
+  entries, embedded scores, image use and review status.
+  [review.tsv](review.tsv) lists inclusive PDF page ranges.
+  [sections.tsv](sections.tsv) sets the bookmarks.
+- Each file in `pages/` uses coordinates in PDF points from the top left.
+  The fourth argument of a score box gives its height and the second
+  gives its lower edge. The last argument identifies its LilyPond file
+  in `music/`. The introduction uses names starting with 01 through 12,
+  chapters use ch01 through ch15 and Appendix A uses appA.
+- After the full build, `sh preview.sh 63 74` renders selected leaves.
+  Compare `python proof.py scan 63,3,15,457,481,593` with
+  `python proof.py graduate-review-of-tonal-theory.pdf 63,3,15,457,481,593`.
+  Each writes /tmp/page63.png. The last four coordinates are optional.
+- `extract.py` documents the initial OCR import. Running it again would
+  overwrite manually edited pages.

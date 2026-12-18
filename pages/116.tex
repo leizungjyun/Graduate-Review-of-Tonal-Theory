@@ -12,7 +12,7 @@
 \rowtext{158.6}{338.4}{324.0}{10.5}{r}{more like a \emph{resolution} that discharges the tension of the ii$^7$ than a \emph{dissonance}.}
 \rowtext{63.0}{361.4}{75.4}{10.5}{b}{EXAMPLE 7.12}
 \rowtext{63}{32}{10.5}{8}{r}{96}
-\ruleat{63}{38}{445}\ruleat{159}{244}{349}\ruleat{63}{369}{445}
+\ruleat{63}{38}{445}\ruleat{159}{244}{349}\ruleat{63}{369}{426}
 \workmark{96}{226}\rowtext{106}{267}{11}{8}{r}{7.1}
 \scorebox{62}{95}{358}{26}{ch07-11d}
 \scorebox{100}{183}{54}{20}{ch07-11a1}
@@ -30,8 +30,17 @@
 \foreach \x/\y/\l in {68/380/A.,286/380/B.,73/444/C1.,73/572/C2.}{\node at(\x,\y){\l};}
 \foreach \x/\l in {80/G:,94/ii,136/ii (mm)$^7$,189/IV,234/IV (MM)$^7$,289/g:,303/ii$^\circ$,348/ii\textsuperscript{ø}(dm)$^7$,402/iv,447/iv (mm)$^7$}{\node at(\x,426){\l};}
 \foreach \x/\y/\l in {109/452/1,223/452/3,293/452/4,108/581/1,161/581/2,288/581/4}{\node at(\x,\y){\l};}
-\draw(110,472)..controls(128,461)and(172,461)..(189,472)
-(247,467)..controls(266,458)and(296,458)..(325,467);
+\draw(111,466)..controls(134,460)and(168,460)..(189,469)
+(249,460)..controls(266,456)and(303,456)..(327,460);
+% Ties from the two-staff arpeggiation to the held chord
+\draw(112,526)to[bend right=12](149,526)
+(118,520)to[bend right=12](149,520)
+(123,513)to[bend right=12](149,513)
+(130,508)to[bend right=12](149,508)
+(135,503)to[bend left=19](149,503)
+(139,478)to[bend right=25](149,478)
+(145,474)to[bend right=28](149,474);
+\node at(293,520){\tiny (·)};
 \foreach \x/\l in {150/ii$^7$,189/V$^7$,293/I}{\node at(\x,541){\l};}
 \foreach \x/\l in {88/B:,116/PD,189/D,293/T}{\node at(\x,554){\l};}
 \draw(126,556)--(181,556) (197,556)--(286,556);
@@ -39,4 +48,5 @@
 \draw[->](113,629)--(157,632);\draw[->](166,609)--(284,612);
 \foreach \x/\l in {84/B:,108/ii$^7$,161/V$^7$,288/I}{\node at(\x,666){\l};}
 \foreach \x/\l in {108/PD,161/D,288/T}{\node at(\x,680){\l};}}
+\discmark{505}{371}
 \endleaf
