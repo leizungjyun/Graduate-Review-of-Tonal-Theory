@@ -272,11 +272,11 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 271	251	32	appA-21a	no	Haydn and Beethoven proof, musical audit pending
 272	252	28	appA-21b,appA-22a	no	Haydn and Beethoven proof, musical audit pending
 273	253	29	appA-22b,appA-22c	no	Haydn and Beethoven proof, musical audit pending
-274	254	31		yes	pending
-275	255	17		yes	pending
-276	256	3		no	tables transcribed
-277	257	38		yes	pending
-278	258	60		yes	pending
+274	254	1		no	Glossaries and tables compared with the scan
+275	255	0		no	Glossaries and tables compared with the scan
+276	256	3		no	Glossaries and tables compared with the scan
+277	257	0		no	Glossaries and tables compared with the scan
+278	258	1		no	Glossaries and tables compared with the scan
 279	259	101		yes	pending
 280	260	141		yes	pending
 281	261	152		yes	pending
