@@ -269,9 +269,9 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 268	248	4	appA-20p,appA-20q,appA-20r,appA-20s,appA-20t,appA-20u,appA-20v	no	Clementi rondo and form charts proof, musical audit pending
 269	249	3	appA-20w,appA-20x,appA-20y,appA-20z,appA-20za,appA-20zb	no	Clementi rondo and form charts proof, musical audit pending
 270	250	41		no	Clementi rondo and form charts proof, musical audit pending
-271	251	32		yes	pending
-272	252	25		yes	pending
-273	253	29		yes	pending
+271	251	32	appA-21a	no	Haydn and Beethoven proof, musical audit pending
+272	252	28	appA-21b,appA-22a	no	Haydn and Beethoven proof, musical audit pending
+273	253	29	appA-22b,appA-22c	no	Haydn and Beethoven proof, musical audit pending
 274	254	31		yes	pending
 275	255	17		yes	pending
 276	256	3		no	tables transcribed
