@@ -259,10 +259,10 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 258	238	19	appA-15a,appA-15b,appA-15c,appA-15d	no	WoO 70 Variations IV and VI proof, musical audit pending
 259	239	6	appA-16a,appA-16b,appA-16c,appA-16d,appA-16e	no	WoO 70 Variations IV and VI proof, musical audit pending
 260	240	35	appA-16f,appA-16g	no	WoO 70 Variations IV and VI proof, musical audit pending
-261	241	17		yes	pending
-262	242	2		yes	pending
-263	243	17		yes	pending
-264	244	30		yes	pending
+261	241	16	appA-17a,appA-17b,appA-18a,appA-18b	no	Haydn quartet and Chopin Mazurka proof, musical audit pending
+262	242	3	appA-18c,appA-18d,appA-18e,appA-18f,appA-18g,appA-18h,appA-18i	no	Haydn quartet and Chopin Mazurka proof, musical audit pending
+263	243	19	appA-18j,appA-18k,appA-18l,appA-18a,appA-18b	no	Haydn quartet and Chopin Mazurka proof, musical audit pending
+264	244	31	appA-18c,appA-18h	no	Haydn quartet and Chopin Mazurka proof, musical audit pending
 265	245	6		yes	pending
 266	246	2		yes	pending
 267	247	3		yes	pending
