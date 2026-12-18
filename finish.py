@@ -24,6 +24,21 @@ for n in range(9,15):
                               **{'from':fitz.Rect(x,y-10,x+w,y+2)}))
         links[n].append(dest)
 assert sum(map(len,links.values()))>170
+contents_count=sum(map(len,links.values()))
+for n in range(283,291):
+    page=pdf[n-1]
+    links[n]=[]
+    for x,y,right,bottom,word,*_ in page.get_text("words"):
+        ref=re.fullmatch(r'(\d+)(?:–\d+)?[.,]?',word)
+        if not ref or y<40 or bottom>670:
+            continue
+        if n in (289,290) and word.startswith('5–6'):  # figures in sequence names
+            continue
+        dest=int(ref[1])+19
+        assert 20<=dest<282,(n,word)
+        page.insert_link(dict(kind=fitz.LINK_GOTO,page=dest,to=fitz.Point(0,0),
+                              **{'from':fitz.Rect(x,y,right,bottom)}))
+        links[n].append(dest)
 pdf.set_metadata(dict(title='Graduate Review of Tonal Theory',author='Steven G. Laitz and Christopher Bartlette',
                       subject='A Recasting of Common-Practice Harmony, Form, and Counterpoint',creator='XeLaTeX and LilyPond'))
 pdf.set_page_labels([dict(startpage=0,prefix='Scan ',style='D'),dict(startpage=4,style='r'),dict(startpage=20,style='D'),dict(startpage=290,prefix='End ',style='D')])
@@ -32,7 +47,7 @@ doc=fitz.open('graduate-review-of-tonal-theory.pdf')
 assert doc.get_toc()==toc
 for n,targets in links.items():
     assert [link['page'] for link in doc[n-1].get_links()]==targets
-print('Verified',sum(map(len,links.values())),'contents links.')
+print('Verified',contents_count,'contents links and',sum(map(len,links.values()))-contents_count,'index links.')
 proof={}
 for line in Path('review.tsv').read_text().splitlines():
     a,b,note=line.split('\t')
@@ -54,6 +69,6 @@ for n,p in enumerate(doc,1):
     grid.paste(im,(x,y));draw.text((x,y+281),str(n),fill='black')
     if n%20==0 or n==296:grid.save(f'build/contact-{n:03}.jpg',quality=90)
     scores=re.findall(r'\\scorebox(?:\{[^}]+\}){4}\{([^}]+)\}',src)
-    report.append('\t'.join([str(n),p.get_label(),str(src.count('\\rowtext')+src.count('\\entry{')),','.join(scores),'yes' if '\\art{' in src else 'no',proof.get(n,'pending')]))
+    report.append('\t'.join([str(n),p.get_label(),str(src.count('\\rowtext')+src.count('\\entry{')+src.count('\\ix{')),','.join(scores),'yes' if '\\art{' in src else 'no',proof.get(n,'pending')]))
 Path('coverage.tsv').write_text('\n'.join(report)+'\n')
 print('Rendered',len(doc),'pages and verified',len(toc),'bookmarks.')

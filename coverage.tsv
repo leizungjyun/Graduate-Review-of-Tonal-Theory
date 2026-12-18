@@ -281,14 +281,14 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 280	260	1		no	DVD lists transcribed and compared by column
 281	261	2		no	DVD lists transcribed and compared by column
 282	262	1		no	DVD lists transcribed and compared by column
-283	263	95		yes	pending
-284	264	133		yes	pending
-285	265	134		yes	pending
-286	266	144		yes	pending
-287	267	132		yes	pending
-288	268	134		yes	pending
-289	269	136		yes	pending
-290	270	120		yes	pending
+283	263	91		no	Index transcribed and compared by column
+284	264	118		no	Index transcribed and compared by column
+285	265	114		no	Index transcribed and compared by column
+286	266	124		no	Index transcribed and compared by column
+287	267	123		no	Index transcribed and compared by column
+288	268	130		no	Index transcribed and compared by column
+289	269	128		no	Index transcribed and compared by column
+290	270	119		no	Index transcribed and compared by column
 291	End 1	0		no	blank checked
 292	End 2	0		no	blank checked
 293	End 3	0		yes	pending

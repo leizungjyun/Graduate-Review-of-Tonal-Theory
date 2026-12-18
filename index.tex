@@ -1,0 +1,7 @@
+% Three columns with indented subentries and hanging continuation lines.
+\newcommand\indexcolumn[4]{\put(#1,-#2){\makebox(0,0)[lt]{%
+  \resizebox*{140bp}{#3bp}{\vbox{\hsize=140bp\fontsize{8.7bp}{11bp}\selectfont
+  \baselineskip=11bp\lineskiplimit=0pt\lineskip=0pt\parindent=0pt\parskip=0pt\raggedright\hyphenpenalty=10000\emergencystretch=2em
+  #4}}}}}
+\newcommand\ix[2]{\begingroup\leftskip=\dimexpr9bp*#1\relax\hangindent=\dimexpr36bp-9bp*#1\relax\hangafter=1\noindent#2\par\endgroup}
+\newcommand\indexgap{\vskip 11bp}

@@ -33,3 +33,7 @@ The printed folio precedes the PDF page. The scan is unchanged.
 - **235 (255), Example A.13.** Changed mm. 9–11 to mm. 29–31. These are the ninth through eleventh bars of Variation I, numbered from 21 in the score. The following reference to mm. 25–26 also uses continuous numbering.
 - **237 (257), Variation IV.** Corrected “diaologue-like” to “dialogue-like.”
 - **256 (276), Appendix C, Notational Equivalents.** Corrected the German term for minor from “mol” to “moll,” preserving the lowercase style of “dur” in the row above.
+- **265 (285), Dissonance, “in invertible counterpoint.”** Replaced the out-of-range reference 350 with 70. The paragraph at the top of p. 70 explains the treatment of dissonant sevenths and fourths in invertible counterpoint.
+- **266 (286), Interval.** Changed the reference for resolution of a diminished seventh from 260–61 (DVD listings) to 68–69. Example 5.17 and the instructions that follow give the motions of both tendency tones.
+- **270 (290), Transposition.** The printed 371–72 is outside the book. Substituted two explicit examples on pp. 113 and 192. These are editorial pointers, since the intended reference is uncertain.
+- **270 (290), Tritone.** Replaced 235–37 (Beethoven variations) and 261 (DVD list) with 63 for the diminished triad in first inversion and 67–69 for the fully diminished seventh. The former gives the tritone resolution rule and the latter identifies both tritones and shows their resolutions.
