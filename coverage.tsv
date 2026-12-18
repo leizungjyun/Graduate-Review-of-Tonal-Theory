@@ -243,10 +243,10 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 242	222	36	ch15-10	no	Mozart K. 333 and analytical reductions proof, musical audit pending
 243	223	52		no	Mozart K. 333 and analytical reductions proof, musical audit pending
 244	224	9	ch15-11	no	Mozart K. 333 and analytical reductions proof, musical audit pending
-245	225	15		yes	pending
-246	226	14		yes	pending
-247	227	32		yes	pending
-248	228	8		yes	pending
+245	225	17	appA-01	no	Appendix A phrase examples proof, musical audit pending
+246	226	15	appA-02,appA-03	no	Appendix A phrase examples proof, musical audit pending
+247	227	35	appA-04a	no	Appendix A phrase examples proof, musical audit pending
+248	228	12	appA-04b,appA-05a,appA-05b	no	Appendix A phrase examples proof, musical audit pending
 249	229	30		yes	pending
 250	230	17		yes	pending
 251	231	16		yes	pending
