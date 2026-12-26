@@ -165,3 +165,10 @@ Compared 14.1–14.20. Checked the enharmonic pivots and their respellings separ
 - 14.12. Cleared the clef of the number 154, restored the cautionary C natural in 170 and lowered the top of each left-hand chord in 172 from A flat to G. The upper head lies on the third ledger line above the bass staff.
 - 14.16. Restored the second violin I slurs in 4 and 7, separated the short and long arcs at 13–14 and restored the paired cello swells under the held B.
 - 14.17. Extended the crescendo through the accented E-flat octave in m. 21.
+
+## Chapter 15, pp. 197–224
+
+Checked the 15.1 diagrams and all 22 systems of 15.2, including the outer sections and the parallel right- and left-hand patterns in 28–67. Kept the previously documented numbering at 67 and explicit sextuplet numerals.
+
+- 15.2, pp. 199 and 202. Restored the top F-sharp ties at 16 and 83, phrase continuations at 12, 16–17, 22, 75 and 83–84, two-measure bass phrasing at 9–10 and 76–79 and grace slur placement in 7, 25, 74 and 92. Matched tenutos, beam grouping and swells to the distinct returns. Removed the arpeggiation in 92 and extra lower accent in 93.
+- 15.2, pp. 200–202. Extended the ties across 38–39 and 54–55 and restored arcs into 42, 51, 58 and 67. Restored the lower phrasing in 44–45, 50–51, 60–61 and 66, the repeated A sharps at 45 and 61, the downward slurs in 40–41 and 56–57 and the accent and tenuto differences in the varied returns.
