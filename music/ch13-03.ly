@@ -8,7 +8,7 @@ global = { \time 4/4 }
  \addlyrics { Ich grol -- le nicht, und wenn das Herz __ auch bricht, }
  \addlyrics { \override LyricText.font-shape = #'italic I bear no grudge and when the heart \skip 1 breaks, }
  \new PianoStaff <<
- \new Staff { \global <g c' e'>8->\mf <g c' e'> <g c' e'> <g c' e'> <g c' e'>8-> <g c' e'> <g c' e'> <g c' e'> | <f c' f'>8-> <f c' f'> <f c' f'> <f c' f'> <a c' f'>8 <a c' f'> <a c' f'> <a c' f'> | <as c' f'>8 <as c' f'> <as c' f'> <as c' f'> <g b d' f'>8-> <g b d' f'> <g b d' f'> <g b d' f'> | <g c' e'>8 <g c' e'> <g c' e'> <g c' e'>  }
+ \new Staff { \global <g c' e'>8->\mf <g c' e'> <g c' e'> <g c' e'> <g c' e'>8-> <g c' e'> <g c' e'> <g c' e'> | <f c' f'>8-> <f c' f'> <f c' f'> <f c' f'> <a c' f'>8-> <a c' f'> <a c' f'> <a c' f'> | <as c' f'>8-> <as c' f'> <as c' f'> <as c' f'> <g b d' f'>8-> <g b d' f'> <g b d' f'> <g b d' f'> | <g c' e'>8-> <g c' e'> <g c' e'> <g c' e'>  }
  \new Staff { \clef bass \global r2 <c, c>2 | <a,, a,> <f,, f,> | <d,, d,> <g,, g,> | <c, c> }
  >>
 >> }

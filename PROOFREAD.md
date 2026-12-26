@@ -132,3 +132,26 @@ Compared 12.1–12.14, including the varied returns and the paired sarabande voi
 - 12.8. Restored the treble slur into m. 5, the first staccato of m. 7, separate flags at the end of m. 12 and the lower slur from m. 13 into m. 14. The faint irregular line over m. 2 is inconclusive and was left out.
 - 12.10. Restored the treble slur into m. 13 and down stems at the beginning of m. 14.
 - 12.12B, mm. 11–12. Moved the C tie above the treble, repeated the explicit E flats in both staves, restored two quarter rests after A4 and the outgoing arc under A2. Retained eighth values on beat two of m. 11 despite an extra beam-like line in the scan.
+
+## Chapter 13, pp. 163–182
+
+Compared 13.1–13.20, including the quartet parts, mixture diagrams and the complete vocal and piano systems on pp. 176–181.
+
+- 13.1, mm. 5–6, 7 and 19–21. Restored the outgoing and incoming vocal arcs, lyric extensions and upper placement of both piano accents at m. 20. Spaced the English underlay at the bracket.
+- 13.3. Restored the three accents at the circled A, A flat and G.
+- 13.7. In m. 3 the lower pitch of the first left-hand eighth is B flat, governed by the key signature. The natural belongs to F. Combined the final left-hand stem and lengthened the diminuendo in m. 5. Restored the grace slur within the vocal phrase in m. 8.
+- 13.11. Matched the m. 1 inner slur, aligned the shared C in m. 4 and removed the extra natural at the start of the octave passage.
+- 13.15B. Restored the incoming arc at 97, separate flags at 102, and the down stem at 103. Removed a duplicate slur over 104 and carried the double tie across 111–112.
+- 13.17, m. 17. Grouped violin I eighths in fours.
+- 13.19. Restored the upper piano slur at 4–5 and split the bass beam at the clef. Removed extra vocal arcs over beamed syllables in 9–11 and 13–15. Restored the diminuendo at 15, piano accents at 18–19, C-flat tie and bass slur at 27–29. Matched the accent differences at 34 and 36 and four-note beaming at 36 and 38.
+
+### 13.20, pp. 178–181
+
+- 4–10. Dotted the last pair in m. 4, kept the even rhythm at 8, continued the B2 tie across 5–6, lengthened the crescendo into 7 and put the vocal crescendo above 10.
+- 11–14. Restored vocal beams and grace natural, the piano grace A natural and the trill line in 13.
+- 22–26. Restored accents, repeated accidentals and the crescendo between the staves. The augmented sixth in 25 has G natural beside A sharp in the first three right-hand attacks.
+- 27–33. Restored vocal B sharp at 27. In 31 the right hand has C–E–F sharp and the bass drops to A1. In 32 the dotted half is B1. Restored the last three-note bass slur and the incoming arcs in 33.
+- 34–45. Restored hairpins and phrase endpoints, the dotted pair in 36, even eighths in 38 and the vocal triplet beam at 43. In 42 the right-hand G remains natural. Restored A above F sharp in 43 and the two piano arcs into 44. Removed a redundant sharp at 45.
+- 53–58. Restored grace slurring, crescendo and repeated sharps. The right-hand chord over D sharp in 56 contains F double sharp. Over D natural in 57 the piano has G sharp, B sharp and F sharp. Corrected the lower vocal grace notes to E–D and retained D natural on the final eighth.
+- 60–63. Restored explicit accidentals and removed the extra C in the first right-hand chord of 61. Its crowded accidental signs are difficult to separate. The reading uses B–D sharp–E. The last two right-hand chords in 63 are B–D sharp–G sharp and A–D sharp–F sharp.
+- 67–72. Restored dotted rhythm in 67, the long outer arcs and the two inner bass arcs at the cadence.

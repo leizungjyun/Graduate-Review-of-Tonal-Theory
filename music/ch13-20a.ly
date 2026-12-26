@@ -8,7 +8,7 @@ global = { \key e \major \time 3/4  }
  \addlyrics { Es ist schon }
  \addlyrics { \override LyricText.font-shape = #'italic It is late, }
  \new PianoStaff <<
- \new Staff { \global r4\mf <gis e'>8([ <b fis'> <e' gis'>) <fis' a'>] | <e' gis'>4( <dis' fis'>8[ <a cis'>\< <dis' fis'>8.) <a' cis''>16] | <a' cis''>4\> <gis' b'>8([ <e' gis'> <gis e'>) <e' gis'>] | <e' gis'>4(\! <dis' fis'>8[ <a cis'> <dis' fis'>) <a cis'>] | <a cis'>4 <gis b>8([ <gis e'> <b fis'>) <e' gis'>] }
+ \new Staff { \global r4\mf <gis e'>8([ <b fis'> <e' gis'>) <fis' a'>] | <e' gis'>4( <dis' fis'>8[ <a cis'>\< <dis' fis'>8.) <a' cis''>16] | <a' cis''>4\> <gis' b'>8([ <e' gis'> <gis e'>) <e' gis'>] | <e' gis'>4(\! <dis' fis'>8[ <a cis'> <dis' fis'>8.) <a cis'>16] | <a cis'>4 <gis b>8([ <gis e'> <b fis'>) <e' gis'>] }
  \new Staff { \clef bass \global << { r4 b,2~ | b,4 b,2~ | b,4 b,2~ | b,4 b,2~ | b,4 b,2 } \\ { e,2. b,, e, b,, e, } >> }
  >>
 >> }
