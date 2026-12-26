@@ -4,7 +4,7 @@
 global = { \key g \minor \time 3/8  }
 \layout { \context { \Lyrics \override LyricText.font-size = #0 \override LyricSpace.minimum-distance = #0.4 } }
 \score { <<
- \new Staff { \global \autoBeamOff \tempo "Mässig" R4.*2 | d''8.^\markup \bold "(Der Müller)" d''16 c'' bes' | a'16([ d'']) a'8. d''16 | fis''8.([ d''16]) c'' a' | bes'4 r16 bes' }
+ \new Staff { \global \autoBeamOff \tempo "Mässig" R4.*2 | d''8.^\markup \bold "(Der Müller)" d''16 c'' bes' | a'16[ d''] a'8. d''16 | fis''8.[ d''16] c'' a' | bes'4 r16 bes' }
  \addlyrics { Wo ein treu -- es Her -- ze in Lie -- be ver -- geht, da }
  \addlyrics { \override LyricText.font-shape = #'italic Where a true \skip 1 heart \skip 1 wastes \skip 1 away \skip 1 "in love," }
  \new PianoStaff <<

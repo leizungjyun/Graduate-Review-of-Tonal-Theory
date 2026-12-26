@@ -155,3 +155,13 @@ Compared 13.1–13.20, including the quartet parts, mixture diagrams and the com
 - 53–58. Restored grace slurring, crescendo and repeated sharps. The right-hand chord over D sharp in 56 contains F double sharp. Over D natural in 57 the piano has G sharp, B sharp and F sharp. Corrected the lower vocal grace notes to E–D and retained D natural on the final eighth.
 - 60–63. Restored explicit accidentals and removed the extra C in the first right-hand chord of 61. Its crowded accidental signs are difficult to separate. The reading uses B–D sharp–E. The last two right-hand chords in 63 are B–D sharp–G sharp and A–D sharp–F sharp.
 - 67–72. Restored dotted rhythm in 67, the long outer arcs and the two inner bass arcs at the cadence.
+
+## Chapter 14, pp. 183–196
+
+Compared 14.1–14.20. Checked the enharmonic pivots and their respellings separately, including the Ger 4/3 label in 14.7E.
+
+- 14.1. Removed extra slurs on the beamed vocal groups, kept the actual tie on “seh’n” and added its lyric line. The last vocal rest is a quarter.
+- 14.5. Restored the explicit B natural on “came” in tenor. In the last alto measure the sharp on G remains in force after F sharp. Corrected the final whole note to G sharp, giving E major at the half cadence.
+- 14.12. Cleared the clef of the number 154, restored the cautionary C natural in 170 and lowered the top of each left-hand chord in 172 from A flat to G. The upper head lies on the third ledger line above the bass staff.
+- 14.16. Restored the second violin I slurs in 4 and 7, separated the short and long arcs at 13–14 and restored the paired cello swells under the held B.
+- 14.17. Extended the crescendo through the accented E-flat octave in m. 21.
