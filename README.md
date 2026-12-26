@@ -21,13 +21,10 @@ the workbook illustration in the advertisement on PDF page 4, the
 disc sleeve and the barcode are reproduced from the scan. The PDF
 reproduces the DVD listings. It contains no recordings.
 
-This is a complete page set with a provisional musical transcription.
-A second note-by-note comparison of every system has not been completed.
-In particular, review inner voices, accidentals, ornaments, lyrics,
-expression marks, slurs across breaks and alignment of analytical
-annotations before relying on a passage for performance. Spacing,
-typefaces and note layout differ from print. The following readings
-have been retained for review.
+The second note-by-note comparison against the scan covers the introduction,
+Chapters 1–15 and Appendix A. [PROOFREAD.md](PROOFREAD.md) records the
+corrections and uncertain readings. Spacing, typefaces and note layout
+differ from print. The following readings have been retained for review.
 
 - In the introduction, Example 5B has a pickup before the bar marked 42.
   The corresponding openings of Examples 11 and 12 carry different labels
