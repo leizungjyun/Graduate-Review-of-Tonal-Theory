@@ -113,3 +113,12 @@ Compared 10.1–10.18. Checked the shared opening and return of both Vivaldi rea
 - 10.13C. In the second system, ended the second violin’s octave slur on the upper A before the tie. Put the viola tie above the note and extended the first violin trill line to the closing ornament.
 - 10.16B, p. 135, m. 2. The high note sits on the top line of the bass staff, A3. Corrected G3 to A3, restored visible parentheses around E♭3 and adjusted the curves.
 - 10.18, p. 136. Restored printed sharps on F in the reductions of mm. 31, 32 and 34, including the repeated sharp at the end of m. 32. The prior engraving carried these accidentals through the unmetered line.
+
+## Chapter 11, pp. 137–147
+
+Compared 11.1–11.18, including the major and minor tables, the two analyses of the same passage in 11.10 and the applied-chord alternatives in 11.13–18.
+
+- 11.3. Restored filled heads on the parenthesized goals of the applied dominants in both keys.
+- 11.10. Restored the last right-hand forte in m. 4 and the accent in m. 8. Adjusted spacing and the English underlay of “God’s” and “southern” in the parallel settings.
+- 11.11. Separated the final two upper eighths of m. 1.
+- 11.12. Adjusted lyric spacing. In m. 6 restored the piano right-hand accent, both slurs into m. 7 and the lower placement of the bass slur. Moved the staccato above the last bass chord in m. 11. In m. 12 separated the triplet numerals and put the A tie above the staff.

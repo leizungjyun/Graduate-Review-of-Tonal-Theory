@@ -2,7 +2,7 @@
 \include "common.ily"
 \paper { indent = 0 paper-width = 492\pt }
 global = { \omit Staff.TimeSignature \key es \major }
-upper = \absolute { \slurUp <bes d' g'>8([ <bes d' f'> <bes d' as'> <bes d'>] << \new Voice { \voiceTwo g8[ g g] r } { \voiceOne f'4 es'8) g' } >> \oneVoice |
+upper = \absolute { \slurUp <bes d' g'>8([ <bes d' f'> <bes d' as'> <bes d'>] << \new Voice { \voiceTwo g8[ g g] r } { \voiceOne \autoBeamOff f'4 es'8)  g' } >> \oneVoice |
 <e' g' c'' e''>4(-.\pp <e' g' c'' e''>-.) <e' g' c'' e''>4. <e' c''>8( |
 <f' d''>8-.[ <g' c'' e''>-. <as' c'' f''>-. <bes' c'' g''>-.)] <as' c'' as''>2~\sf |
 as''8[ as''16( g''] f''16[ es''! d'' c''])

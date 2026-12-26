@@ -2,7 +2,7 @@
 \include "common.ily"
 \paper { indent = 0 paper-width = 472\pt }
 global = { \key d \major  }
-\layout { \context { \Lyrics \override LyricText.font-size = #0 \override LyricSpace.minimum-distance = #0.4 } }
+\layout { \context { \Lyrics \override LyricText.font-size = #0 \override LyricSpace.minimum-distance = #0.85 } }
 \score { <<
  \new Staff { \global R1*3 | r2 r4 r8 a' }
  \addlyrics { Mit }
