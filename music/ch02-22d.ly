@@ -8,7 +8,7 @@ celloLine = { \clef bass \global es4(^\markup\null _\soft | as, bes, | es, es) |
  \new Staff { \global g'4(_\soft | as' f' | g' es') | }
  \new Staff { \celloLine }
  \new PianoStaff <<
-  \new Staff { \global es'8( bes | c' f' d' as | bes es' g bes) | }
+  \new Staff { \global es'8( bes | c'[ f' d' as] | bes[ es' g bes]) | }
   \new Staff { \clef bass \global es4( | as, bes, | es, es) | }
  >>
 >> }

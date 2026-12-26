@@ -41,9 +41,9 @@
 \ink{\foreach \x/\z/\label/\desc in {73/255/“bad” direct fifths/upper voice leaps,265/360/“good” direct octaves/upper voice steps,375/466/“good” direct fifths/upper voice steps}{
 \draw(\x,163)--(\x,166)--(\z,166)--(\z,163);
 \node at({(\x+\z)/2},174){\label};\node at({(\x+\z)/2},184){(\desc)};}
-\foreach \x in {80,134,188,270,323,378,431}{
- \draw(\x,96)--(\x+13,89)--(\x+26,96);
- \draw(\x,148)--(\x+13,155)--(\x+26,148);}}
+\foreach \x/\y/\z/\a/\b/\c in {79/98/92/149/147/154,157/98/90/149/144/153,210/92/98/149/153/156,269/90/92/129/138/140,321/94/92/144/138/146,380/96/98/131/138/141,433/98/96/140/136/144}{
+ \draw(\x,\y)--(\x+13,{min(\y,\z)-5})--(\x+26,\z);
+ \draw(\x,\a)--(\x+13,\c)--(\x+26,\b);}}
 \rowtext{165}{371}{26}{10.5}{r}{point.}
 \ruleat{97}{549}{41}
 \rowtext{125}{559}{12}{8}{r}{2.1}

@@ -23,3 +23,27 @@ Compared Examples 1.1–1.19, including the signature table, all 15 signature pa
 - 1.8. Realigned the six arrows linking enharmonic spellings, including F♯ to G♭ and B to C♭.
 - 1.9, m. 7. The first left-hand dyad is D3–C4. The upper note lies on the ledger line above the bass staff, unlike B3 at the end of this bar. Corrected the first dyad and kept the last D3–B3.
 - 1.17B. Restored the parenthesized natural on A in the last augmented fifth and removed the accidental carried into the independent perfect fifth.
+
+## Chapter 2, pp. 25–38
+
+Compared 2.1–2.22, including the double dots and sixteenths in 2.22B and the bass of 2.22C against 1.9, mm. 1–4.
+
+- 2.3A. Moved direct-fifth indicators to attacks 4–5 and 6–7. Adjusted the corresponding motion lines in B, C and 2.7.
+- 2.6D and 2.8. Restored the connecting dashes and distinguished the bracket for the third from the full fifth.
+- 2.22A. Separated the alto beams at “vex” and “or”. In D, grouped the four right-hand eighths under one beam per full measure.
+
+## Chapter 3, pp. 39–44
+
+Compared 3.1–3.8, including the parallel passages in 3.5 and 3.6. Retained E major in 3.7A and checked the dotted rhythm in m. 2 and A natural in m. 7.
+
+- 3.1D, p. 40. Corrected the bottom note of the final treble chord from C♭ to B♭. It sits below the middle-C ledger line and completes E♭–G–B♭ over the sustained E♭.
+
+## Chapter 4, pp. 45–57
+
+Compared 4.1–4.14 and the overlapping ranges illustration. Confirmed the identical pitches under the different analyses in 4.12 and 4.13.
+
+- 4.2. Moved the second phrase’s scale degrees clear of the slur. Left the printed catalogue number K. 144 unchanged.
+- 4.4. Replaced breve rests with whole rests on the unused staves.
+- 4.7B. Restored the arrow identifying scale degree 4.
+- 4.9F, m. 7. Joined the fourth sixteenth, G on the lower staff, to the first three notes on the upper staff with a cross-staff beam.
+- 4.14. Restored the lower slurs in the first two groups.

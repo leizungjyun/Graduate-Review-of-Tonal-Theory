@@ -7,7 +7,7 @@ second = \lyricmode { Who friend -- less will not leave "thee," }
 \score { \new ChoirStaff <<
  \new Staff \with { instrumentName = "Soprano" } { \global fis'4^\p | b' a' g' fis' | e'2 fis'4\fermata }
  \addlyrics { \first } \addlyrics { \second }
- \new Staff \with { instrumentName = "Alto" } { \global d'4^\p | d' d' d'8( e') e'( d') | d'4( cis') d'\fermata }
+ \new Staff \with { instrumentName = "Alto" } { \global d'4^\p | d' d' d'8([ e']) e'([ d']) | d'4( cis') d'\fermata }
  \addlyrics { \first } \addlyrics { \second }
  \new Staff \with { instrumentName = "Tenor" } { \clef "treble_8" \global a4^\p | g a b8( a) a4 | b( a) a\fermata }
  \addlyrics { \first } \addlyrics { \second }
