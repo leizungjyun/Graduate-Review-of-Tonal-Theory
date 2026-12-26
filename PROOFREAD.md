@@ -104,3 +104,12 @@ Compared 9.1–9.10, including the antecedent and consequent versions, both lyri
 - 9.5. Placed the treble slurs above the melody in mm. 3–4 and below the rapid turn at the end of mm. 4 and 12. Retained the printed F♭ in m. 7.
 - 9.6. Restored the second explicit E natural at the end of the right-hand line.
 - 9.10, pp. 124–125. Joined the slur fragments in both violins at mm. 6–7 and first violin at mm. 13–14. Put the first violin slur beginning in m. 8 below the phrase. Extended the viola slur from m. 10 through the first note of m. 11.
+
+## Chapter 10, pp. 126–136
+
+Compared 10.1–10.18. Checked the shared opening and return of both Vivaldi readings, the interval pairs in all four models in 10.12 and the reductions against 10.14 and 10.17.
+
+- 10.13B. Restored the eighth rest at the cut in the piano right hand and moved mezzo forte between the staves.
+- 10.13C. In the second system, ended the second violin’s octave slur on the upper A before the tie. Put the viola tie above the note and extended the first violin trill line to the closing ornament.
+- 10.16B, p. 135, m. 2. The high note sits on the top line of the bass staff, A3. Corrected G3 to A3, restored visible parentheses around E♭3 and adjusted the curves.
+- 10.18, p. 136. Restored printed sharps on F in the reductions of mm. 31, 32 and 34, including the repeated sharp at the end of m. 32. The prior engraving carried these accidentals through the unmetered line.
