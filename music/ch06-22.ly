@@ -7,7 +7,7 @@ global = { \key d \minor \time 3/2 \partial 2 }
  \new Staff { \global cis''2 | d''1.~ | d''2 d''2. cis''4 | d''1 a'2~ | a' d'2. cis'4 | cis'!1. }
  \new PianoStaff <<
  \new Staff { \global <a' cis''>2 | <g' d''> <a' d'' f''> <bes' d'' e''> |
- << { <a' d'' f''>2 e''1 } \\ { s2 d''2. cis''4 } >> |
+ << { <a' d'' f''>2 <a' e''>1 } \\ { s2 d''2. cis''4 } >> |
  <a' d'' f''>1 <f' a' d''>2~ | <f' a' d''> <d' g' d''>1 | <e' a' cis''>1. }
  \new Staff { \clef bass \global a2 | bes a g | a a,1 | d1 d2~ | d bes,1 | a,1. }
  >>

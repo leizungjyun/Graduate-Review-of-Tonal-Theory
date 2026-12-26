@@ -56,3 +56,15 @@ Compared 5.1–5.22, including both versions of the Brahms song, the arrows in 5
 - 5.18, p. 69, mm. 31–34. Moved the initial piano and third forte to their printed attacks. The first pair in m. 34 has one beam on both staves. Corrected two sixteenths to two eighths in each hand, then grouped the four sixteenths in pairs under one primary beam. Restored explicit naturals on C, E and G and adjusted the exchange boxes.
 - 5.19. Separated the first two attacks in B and replaced the breve in H with two whole-note heads at the same pitch. Adjusted ties and arrows.
 - 5.21–5.22A. Placed the first three melodic slurs above the Schubert phrase. Restored G–B♭ and E♭–D♭ slurs in the reduction.
+
+## Chapter 6, pp. 73–87
+
+Compared 6.1–6.25, including the phrase models in 6.13, the chromatic and diatonic neighbors in 6.16–17 and the pedal octaves in 6.23.
+
+- 6.1A. Removed a spurious slur over the two pickup sixteenths while preserving the lyric extension.
+- 6.2B and 6.8B. Separated the doubled C heads at the close of 6.2B and the opening of 6.8B.
+- 6.7, mm. 57, 59, 61 and 63. Put the paired slurs above the treble notes. Raised both quintuplet piano markings in the first system. Moved the m. 59 beam between the staves, cleared the crescendo and centered the fourth bass circle. Retained the D♭ correction.
+- 6.12B, m. 3. Moved the piano right-hand slur above the eighths. In 6.15, m. 2, removed the grace-note slash and restored the explicit E♭ after E natural in m. 1.
+- 6.18, p. 83, final measure. Corrected the two bass quarters to half notes. G2 now lasts through beat two and C2 enters on beat three, aligned with the tenor and tonic label.
+- 6.22, p. 86, piano reduction, m. 2. Restored the whole-note A4 below E5 on the second half-note beat. The dotted half and quarter move independently between them.
+- 6.23, m. 29. Made the final E natural explicit in the inner voice.
