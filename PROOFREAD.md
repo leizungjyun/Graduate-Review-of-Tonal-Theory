@@ -93,3 +93,14 @@ Compared 8.1–8.16. Checked the rising violin sequence in 8.4, both deceptive r
 - 8.12. Split the final four beamed eighths into two pairs.
 - 8.14–8.15. Removed added slurs from the slashed grace notes and turned the final bass stem down. Put the first reduction slur above the melody.
 - 8.16, mm. 4 and 8. Restored the upper slur in each left-hand dyad pair, retaining the lower slurs.
+
+## Chapter 9, pp. 114–125
+
+Compared 9.1–9.10, including the antecedent and consequent versions, both lyric stanzas in 9.9 and the repeated passages in all four parts of 9.10.
+
+- 9.2B. Restored the upper slur over the final right-hand resolution.
+- 9.2D, p. 116. Restored the opening bass octave slur and the explicit B♭ on the third bar’s grace note. In the fourth bar of D, the second grace note is on the top line, F5. Lowered that group by one staff step to grace F5, E♭5–D5–E♭5–F5, then G♮5. The G sits immediately above the staff with a printed natural, answering the G♭ below. Extended its beam across the rest to A4.
+- 9.4A and B. Moved both opening slurs above the chords. Restored the third curve at the cadence of A.
+- 9.5. Placed the treble slurs above the melody in mm. 3–4 and below the rapid turn at the end of mm. 4 and 12. Retained the printed F♭ in m. 7.
+- 9.6. Restored the second explicit E natural at the end of the right-hand line.
+- 9.10, pp. 124–125. Joined the slur fragments in both violins at mm. 6–7 and first violin at mm. 13–14. Put the first violin slur beginning in m. 8 below the phrase. Extended the viola slur from m. 10 through the first note of m. 11.
