@@ -47,3 +47,12 @@ Compared 4.1–4.14 and the overlapping ranges illustration. Confirmed the ident
 - 4.7B. Restored the arrow identifying scale degree 4.
 - 4.9F, m. 7. Joined the fourth sixteenth, G on the lower staff, to the first three notes on the upper staff with a cross-staff beam.
 - 4.14. Restored the lower slurs in the first two groups.
+
+## Chapter 5, pp. 58–71
+
+Compared 5.1–5.22, including both versions of the Brahms song, the arrows in 5.17 and the Schubert excerpt against both reductions.
+
+- 5.15, p. 67. The opening treble dyad is G3–G4, an octave. Corrected B♭4 to G4. Separated the sustained A♭ from the beamed upper notes on “left” and “sak”, restored opposing stems at “quite”, both treble slurs across the first barline of the second system and the upper D tie on “come”. Spaced the text at “then, come”.
+- 5.18, p. 69, mm. 31–34. Moved the initial piano and third forte to their printed attacks. The first pair in m. 34 has one beam on both staves. Corrected two sixteenths to two eighths in each hand, then grouped the four sixteenths in pairs under one primary beam. Restored explicit naturals on C, E and G and adjusted the exchange boxes.
+- 5.19. Separated the first two attacks in B and replaced the breve in H with two whole-note heads at the same pitch. Adjusted ties and arrows.
+- 5.21–5.22A. Placed the first three melodic slurs above the Schubert phrase. Restored G–B♭ and E♭–D♭ slurs in the reduction.
