@@ -11,6 +11,6 @@ smallNote = { \once \omit Stem \once \omit Flag }
     c''( \smallNote bes' \smallNote a' \smallNote g')^\markup\circle "4"
     \smallNote g'( \smallNote a' bes')
     \smallNote a'( \smallNote g') a'(^\markup\circle "6" \smallNote f')
-    g' ( \smallNote c' \smallNote e') g' f'] \bar "||"
+    g'\( ( \smallNote c' \smallNote e'\) g') f'] \bar "||"
   }
 }

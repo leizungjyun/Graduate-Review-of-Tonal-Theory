@@ -23,13 +23,15 @@
 \ruleat{125}{256}{349}
 \ruleat{28}{324}{422}
 \scorebox{122}{419}{343}{84}{07}
-\rowtext{139}{436}{298}{8}{r}{A$\flat$: \quad I\qquad I$^6$\qquad V$^4_3$\quad V$^4_2$\quad I$^6$\qquad ii$^4_3$\;I$^6_4$\;IV\quad V$^{8\,-\,7}$\qquad\qquad I}
 \rowtext{125}{573}{242}{10.5}{r}{E$\flat$. Example 8 summarizes the bass motion for this passage.}
 \ruleat{28}{607}{446}
 \scorebox{123}{646}{154}{33}{08}
-\rowtext{133}{658}{127}{8}{r}{A$\flat$: \quad I \qquad V$^4_3$ \qquad I$^6$}
-\ruleat{156}{662}{105}
 \rowtext{200}{672}{13}{8}{r}{3rd}
 \discmark{475}{71}
 \discmark{474}{324}
+\ink{
+\foreach \x/\l in {144/A$\flat$:,160/I,178/I$^6$,214/V$^4_3$,233/V$^4_2$,253/I$^6$,288/ii$^4_3$,301/I$^6_4$,314/IV,327/V$^8$,350/$^7$,420/I}{\node at(\x,434){\l};}
+\draw(333,432)--(346,432);
+\foreach \x/\l in {140/A$\flat$:,156/I,198/V$^4_3$,240/I$^6$}{\node at(\x,656){\l};}
+\draw(161,656)--(192,656) (205,656)--(234,656) (155,660)--(155,662)--(244,662)--(244,660);}
 \endleaf

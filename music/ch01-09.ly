@@ -16,6 +16,6 @@ lower = \absolute {
  \clef treble
  \mozartBass
  f'4 r r \clef bass <f c'> | <e c'> r r <e c'> |
- <d b> r r <d b> | <c c'> r r <c e> |
+ <d c'> r r <d b> | <c c'> r r <c e> |
 }
 \include "piano.ily"

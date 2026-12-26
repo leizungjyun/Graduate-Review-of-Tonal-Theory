@@ -5,7 +5,7 @@ settings = { \time 3/4 \key a \major }
 firstViolin = \absolute {
  cis''2._\markup\italic "mezza voce" | \acciaccatura e''8 d''4( cis'' d'') |
  e''2.( | e''4) gis''-.( a''-.) | e''2. | \acciaccatura e''8 d''4( cis'' d'') |
- cis''2.( | cis''4) dis''-. e''-. | e''2.( | e''4)^"70" fis''-. gis''-. |
+ cis''2.( | cis''4) dis''-.( e''-.) | e''2.( | e''4)^"70" fis''-. gis''-. |
 }
 secondViolin = \absolute {
  cis'2.\p | \acciaccatura e'8 d'4( cis' d') | e'-. e'-. e'-. | e'-. r r |

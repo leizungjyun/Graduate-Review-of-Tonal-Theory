@@ -26,8 +26,12 @@
 \rowtext{33}{78}{9}{7}{i}{26}
 \scorebox{29}{230}{431}{149}{11}
 \ruleat{29}{365}{445}
-\rowtext{32}{378}{9}{7}{i}{27}
 \scorebox{29}{446}{376}{65}{12}
 \rowtext{125}{496}{349}{10.5}{r}{ment’s theme on A$\flat$, which allows the unarticulated fourths of the first}
 \discmark{475}{66}
+\ink{
+\foreach \x/\z in {78/105,122/144,158/183}{\draw[semithick](\x,129)--++(0,3)--(\z,132)--++(0,-3);}
+\foreach \x/\y/\z/\b in {182/99/229/106,251/91/288/82,308/91/346/82,373/91/404/82,220/162/260/157,286/165/321/160,352/163/386/159,399/151/449/161}{
+\draw[semithick](\x,\y+3)--(\x,\y)--(\z,\b)--(\z,\b+3);}
+\draw(243,422)to[bend left=24](260,422);}
 \endleaf

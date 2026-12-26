@@ -33,7 +33,6 @@
 \rowtext{149}{59}{349}{10.5}{r}{Thirds appear in the opening measure: A$\flat$–C in the bass and C–A$\flat$ in the so-}
 \ruleat{54}{161}{445}
 \scorebox{149}{225}{271}{55}{09}
-\rowtext{165}{237}{228}{8}{r}{A$\flat$: \quad I\qquad V$^4_3$\qquad I$^6$\qquad V$^{8\,-\,7}$\qquad I}
 \rowtext{149}{272}{349}{10.5}{r}{of m. 4 and the D$\flat$ on the fermata lead to the C on the downbeat of m. 5. Thus,}
 \ruleat{54}{499}{445}
 \rowtext{149}{513}{15}{8}{r}{mm.}
@@ -42,4 +41,9 @@
 \qbezier(195,-184)(200,-198)(206,-212)\qbezier(195,-212)(200,-199)(206,-186)
 \qbezier(241,-181)(249,-195)(256,-209)\qbezier(242,-210)(249,-198)(256,-185)
 \qbezier(297,-182)(305,-194)(315,-210)\qbezier(298,-204)(307,-192)(315,-179)
+\ink{
+\foreach \x/\l in {173/A$\flat$:,190/I,236/V$^4_3$,281/I$^6$,334/V$^8$,353/$^7$,380/I}{\node at(\x,236){\l};}
+\draw(340,234)--(349,234);
+\draw(185,183)to[bend right=18](185,217) (231,182)to[bend right=18](231,215)
+(275,181)to[bend right=18](275,214) (320,178)to[bend left=18](320,212);}
 \endleaf

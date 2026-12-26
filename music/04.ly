@@ -8,7 +8,7 @@ sN = { \once \omit Stem }
   \override Beam.positions = #'(3.6 . 3.6)
   \slurDown
   f'8[( \sN g') \sN e'( \sN f' g')
-  a'(^\markup\circle "3" \sN bes') a'( \sN g' \sN f')
+  a'\(^\markup\circle "3" ( \sN bes') a'\)( \sN g' \sN f')
   g'(^\markup\circle "5" \sN f' \sN e') f'
   c''(^\markup\circle "7" \sN bes' \sN a') bes'( \sN a' \sN g')
   a'(^\markup\circle "11" \sN bes') \sN a'( \sN g' \sN f')

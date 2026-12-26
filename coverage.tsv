@@ -19,30 +19,30 @@ pdf_page	label	text_lines	engraved_music	scan_layer	proof
 18	xiv	45		no	preface proof
 19	xv	2		no	half title or blank checked
 20	xvi	0		no	half title or blank checked
-21	1	37		no	introductory proof, musical audit pending
-22	2	51		no	introductory proof, musical audit pending
-23	3	35	01	no	introductory proof, musical audit pending
-24	4	24	02,03	no	introductory proof, musical audit pending
-25	5	31	04,05a	no	introductory proof, musical audit pending
-26	6	15	05b,06a	no	introductory proof, musical audit pending
-27	7	23	06b,07,08	no	introductory proof, musical audit pending
-28	8	34	09,10	no	introductory proof, musical audit pending
-29	9	25	11,12	no	introductory proof, musical audit pending
-30	10	29		no	chapter proof, musical audit pending
-31	11	47		no	chapter proof, musical audit pending
-32	12	30	ch01-01,ch01-02a	no	chapter proof, musical audit pending
-33	13	16	ch01-02b,ch01-03	no	chapter proof, musical audit pending
-34	14	27	ch01-04a,ch01-04b	no	chapter proof, musical audit pending
-35	15	32	ch01-05a,ch01-05b	no	chapter proof, musical audit pending
-36	16	16	ch01-06,ch01-07,ch01-08	no	chapter proof, musical audit pending
-37	17	39	ch01-09	no	chapter proof, musical audit pending
-38	18	25	ch01-10,ch01-11,ch01-12	no	chapter proof, musical audit pending
-39	19	30		no	chapter proof, musical audit pending
-40	20	21	ch01-14-c,ch01-14-g,ch01-14-d,ch01-14-a,ch01-14-e,ch01-14-b,ch01-14-ces,ch01-14-fis,ch01-14-ges,ch01-14-des,ch01-14-cis,ch01-14-as,ch01-14-es,ch01-14-bes,ch01-14-f,ch01-15	no	chapter proof, musical audit pending
-41	21	27	ch01-16,ch01-17a,ch01-17b	no	chapter proof, musical audit pending
-42	22	34	ch01-18	no	chapter proof, musical audit pending
-43	23	48		no	chapter proof, musical audit pending
-44	24	6	ch01-19	no	chapter proof, musical audit pending
+21	1	37		no	Introduction musical comparison, see PROOFREAD.md
+22	2	51		no	Introduction musical comparison, see PROOFREAD.md
+23	3	35	01	no	Introduction musical comparison, see PROOFREAD.md
+24	4	24	02,03	no	Introduction musical comparison, see PROOFREAD.md
+25	5	31	04,05a	no	Introduction musical comparison, see PROOFREAD.md
+26	6	15	05b,06a	no	Introduction musical comparison, see PROOFREAD.md
+27	7	21	06b,07,08	no	Introduction musical comparison, see PROOFREAD.md
+28	8	33	09,10	no	Introduction musical comparison, see PROOFREAD.md
+29	9	24	11,12	no	Introduction musical comparison, see PROOFREAD.md
+30	10	29		no	Chapter 1 musical comparison, see PROOFREAD.md
+31	11	47		no	Chapter 1 musical comparison, see PROOFREAD.md
+32	12	29	ch01-01,ch01-02a	no	Chapter 1 musical comparison, see PROOFREAD.md
+33	13	16	ch01-02b,ch01-03	no	Chapter 1 musical comparison, see PROOFREAD.md
+34	14	27	ch01-04a,ch01-04b	no	Chapter 1 musical comparison, see PROOFREAD.md
+35	15	32	ch01-05a,ch01-05b	no	Chapter 1 musical comparison, see PROOFREAD.md
+36	16	16	ch01-06,ch01-07,ch01-08	no	Chapter 1 musical comparison, see PROOFREAD.md
+37	17	39	ch01-09	no	Chapter 1 musical comparison, see PROOFREAD.md
+38	18	25	ch01-10,ch01-11,ch01-12	no	Chapter 1 musical comparison, see PROOFREAD.md
+39	19	30		no	Chapter 1 musical comparison, see PROOFREAD.md
+40	20	21	ch01-14-c,ch01-14-g,ch01-14-d,ch01-14-a,ch01-14-e,ch01-14-b,ch01-14-ces,ch01-14-fis,ch01-14-ges,ch01-14-des,ch01-14-cis,ch01-14-as,ch01-14-es,ch01-14-bes,ch01-14-f,ch01-15	no	Chapter 1 musical comparison, see PROOFREAD.md
+41	21	27	ch01-16,ch01-17a,ch01-17b	no	Chapter 1 musical comparison, see PROOFREAD.md
+42	22	34	ch01-18	no	Chapter 1 musical comparison, see PROOFREAD.md
+43	23	48		no	Chapter 1 musical comparison, see PROOFREAD.md
+44	24	6	ch01-19	no	Chapter 1 musical comparison, see PROOFREAD.md
 45	25	34		no	chapter proof, musical audit pending
 46	26	36	ch02-01	no	chapter proof, musical audit pending
 47	27	28	ch02-02a,ch02-02b	no	chapter proof, musical audit pending
