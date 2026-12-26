@@ -9,6 +9,6 @@ global = { \key f \major \time 6/8 \omit Staff.TimeSignature \partial 8 \bar ".|
  \new PianoStaff <<
  \new Staff { \clef bass \global r8 | a8([\pp f c] a,[ c f]) | bes([ e c] bes,[ c e]) |
  << { f8[ a c'] f[ g d'] | g4 bes16([ a]) g4 } \\ { c4. d | e8[ c f] e4 } >> }
- \new Staff { \clef bass \global r8 | <f,, f,>2. | <g,, g,>2. | <a,, a,>4. <bes,, bes,>4 \parenthesize <b,,! b,!>8 | <c, c>4 f,8 <c, c>4 }
+ \new Staff { \clef bass \global r8 | <f,, f,>2. | <g,, g,>2. | <a,, a,>4. <bes,, bes,>4 \once \override Parentheses.font-size = #6 \parenthesize <b,,! b,!>8 | <c, c>4 f,8 <c, c>4 }
  >>
 >> }

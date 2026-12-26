@@ -179,3 +179,9 @@ Checked the 15.1 diagrams and all 22 systems of 15.2, including the outer sectio
 - 15.8, mm. 99 and 101. The first eighth has G3 and B flat3 on the same stem as G4, unlike 97. Restored both notes at each occurrence above the bass G2.
 - 15.9. Compared all 165 bars, including pickup and recapitulation, against the scan. Checked the chart and the bass and upper-voice reductions in 15.10–11. The bass B flat in 10 and 103 is a quarter, restoring the full duration of both systems. In 41 the left hand has E natural, then G natural. Restored the lower piano marking in 43.
 - 15.9. Restored the slur endpoints and separate voices at 61–62, 85, 104, 107, 109 and 143–146, the isolated eighths at 104–105 and 107, the wedge at 115 and the downward flag in 155. In the left hand at 159 the upper notes of all four groups are D4 (one ledger line, head above it), then E flat4 in 160 (head on the second line). Lowered all 16 affected notes by one staff step. Restored the upper arc in the accompaniment of 161.
+
+## Appendix A, pp. 225–253
+
+- A.1–5. Compared the string parts, vocal setting, reduction, phrase brackets and cadence labels. Enlarged the parentheses around the natural octave in A.2. In A.5, m. 5, the ornament on G has no vertical stroke. Used the unstruck sign.
+- A.6–8. Checked each vocal line against the ostinato. Restored the editorial natural above the second tenor’s first “il” in A.6. The first tenor’s “fer” stays with its B breve despite the horizontal offset in print. Restored the D continuations at 6–7 and 18–19 in A.7 and the unstruck ornament in 16. Checked the overlapping phrase brackets and the distinct final chords of the parallel passages in A.8.
+- A.9–11. Checked both variations against the theme, the exchanged parts in A.10 and successive canon entries in A.11. Restored the unstruck ornaments in A.10, mm. 8 and 12, and the three two-chord brackets over the continuo in A.11.

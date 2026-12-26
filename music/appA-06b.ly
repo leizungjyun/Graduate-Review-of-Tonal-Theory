@@ -8,7 +8,7 @@ global = { \time 6/1 \omit Staff.TimeSignature \override NoteHead.style = #'baro
  \addlyrics { mor A -- mor A -- mor do -- ve }
  \new Staff { \clef "treble_8" \global r1 r r b b b | c' c' d' c' b\breve | a\breve r1 r r r | R1*6 }
  \addlyrics { il ciel mi -- ran -- do il piè fer -- mò }
- \new Staff { \clef "treble_8" \global r1 r r g! g g | a a a a\breve gis1 | a\breve r1 r r r | R1*6 }
+ \new Staff { \clef "treble_8" \global r1 r r g^\markup { \tiny \musicglyph "accidentals.natural" } g g | a a a a\breve gis1 | a\breve r1 r r r | R1*6 }
  \addlyrics { il ciel mi -- ran -- do il piè fer -- mò }
  \new Staff { \clef bass \global r1 r r g g g | f e d e\breve e1 | a,\breve r1 r r r | R1*6 }
  \addlyrics { il ciel mi -- ran -- do il piè fer -- mò }
