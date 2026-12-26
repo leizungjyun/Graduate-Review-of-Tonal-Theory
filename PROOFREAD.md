@@ -81,3 +81,15 @@ Compared 7.1–7.20, including the alternatives in 7.11, the rolled chord and it
 - 7.16A and B. Separated the stems of B♭3 and G4 at the end of m. 2 and tied G4 into m. 3 in the voice itself.
 - 7.17A. Restored the second C4 whole-note head at the final unison.
 - 7.19, p. 101. The first slur ends on B♭, under the three-note beam. The final fragment has B♭3 above a dotted-quarter G3, not A3 above an eighth. Restored the continuing eighth-note beams on both staves.
+
+## Chapter 8, pp. 102–113
+
+Compared 8.1–8.16. Checked the rising violin sequence in 8.4, both deceptive resolutions in 8.7 and the relationship between 8.14 and its reduction in 8.15.
+
+- 8.2. Restored the upper slur and downward stems on the violin’s final four eighths in m. 3 and the continuing piano beam in m. 10.
+- 8.3. Removed the automatic beams across sung syllables. Kept the grace slash without an added slur.
+- 8.8. Restored visible carets on the bass degrees 1, ♮7, ♮6 and 5. Restored hyphenation across “fah-ren” in Tenor II.
+- 8.10B. Restored the explicit natural on the last tenor B.
+- 8.12. Split the final four beamed eighths into two pairs.
+- 8.14–8.15. Removed added slurs from the slashed grace notes and turned the final bass stem down. Put the first reduction slur above the melody.
+- 8.16, mm. 4 and 8. Restored the upper slur in each left-hand dyad pair, retaining the lower slurs.
