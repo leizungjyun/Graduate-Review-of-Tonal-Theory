@@ -3,7 +3,7 @@
 \paper { indent = 0 paper-width = 451\pt }
 global = { \time 2/4 \omit Staff.TimeSignature  }
 upper = \absolute { a''8-.[\> <c'' g''>-. <b' f''>-. <c'' e''>-.\!] |
-<b' d''>8-.[\p <b' d''>16( <c'' e''>] <b' d''>8-.) <c'' e''>( |
+<b' d''>8-.[\p <b' d''>16( <c'' e''>] <b' d''>8-.)\noBeam <c'' e''>( |
 <d'' f''>[ <b' d''> <c'' e''> <d'' f''>] |
 <e'' g''>8.[ <f'' a''>16 <e'' g''>8-.)] c'''8-.\f |
 a''-.[ a''-.] c'''16([ b'' a'' b''] | c'''4--) r8 \bar ":|."  }

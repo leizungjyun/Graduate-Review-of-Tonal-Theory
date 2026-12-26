@@ -122,3 +122,13 @@ Compared 11.1–11.18, including the major and minor tables, the two analyses of
 - 11.10. Restored the last right-hand forte in m. 4 and the accent in m. 8. Adjusted spacing and the English underlay of “God’s” and “southern” in the parallel settings.
 - 11.11. Separated the final two upper eighths of m. 1.
 - 11.12. Adjusted lyric spacing. In m. 6 restored the piano right-hand accent, both slurs into m. 7 and the lower placement of the bass slur. Moved the staccato above the last bass chord in m. 11. In m. 12 separated the triplet numerals and put the A tie above the staff.
+
+## Chapter 12, pp. 148–162
+
+Compared 12.1–12.14, including the varied returns and the paired sarabande voices.
+
+- 12.2D, m. 16. Grouped the eight treble eighths in fours under four two-note slurs.
+- 12.6C, m. 10. Restored the two open sixteenth beams at the cut in each of the upper two parts.
+- 12.8. Restored the treble slur into m. 5, the first staccato of m. 7, separate flags at the end of m. 12 and the lower slur from m. 13 into m. 14. The faint irregular line over m. 2 is inconclusive and was left out.
+- 12.10. Restored the treble slur into m. 13 and down stems at the beginning of m. 14.
+- 12.12B, mm. 11–12. Moved the C tie above the treble, repeated the explicit E flats in both staves, restored two quarter rests after A4 and the outgoing arc under A2. Retained eighth values on beat two of m. 11 despite an extra beam-like line in the scan.
