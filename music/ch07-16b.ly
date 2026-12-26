@@ -8,8 +8,7 @@ upper = \absolute { d''16 d''8.^\markup \center-column { \musicglyph "scripts.tu
  d'4~ d'8.[ <a' c''>16] <a' c''>8.[ <g' bes'>16] |
  << { \appoggiatura bes'8 a'4. } \\ { \appoggiatura g'8 fis'4. } >> r16 \bar ":|."  }
 lower = \absolute { r16 <g bes>4 | <d a>2 <g bes>4 |
- << { g4 fis } \\ { d2 } >> \clef treble <bes g'>4 |
- << { g'4 a' } \\ { c'2 } >> r4 \clef bass  r4 << { d'2 } \\ { c'4 bes } >> | r fis g | d4 d'8 r16 }
+ << { g4 fis } \\ { d2 } >> \clef treble << { g'4~ | g'4 a' } \\ { bes4 | c'2 } >> r4 \clef bass  r4 << { d'2 } \\ { c'4 bes } >> | r fis g | d4 d'8 r16 }
 \score { \new PianoStaff \with { \override StaffGrouper.staff-staff-spacing.basic-distance = #11 } <<
  \new Staff { \global \upper }
  \new Staff { \clef bass \global \lower }

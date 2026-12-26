@@ -68,3 +68,16 @@ Compared 6.1–6.25, including the phrase models in 6.13, the chromatic and diat
 - 6.18, p. 83, final measure. Corrected the two bass quarters to half notes. G2 now lasts through beat two and C2 enters on beat three, aligned with the tenor and tonic label.
 - 6.22, p. 86, piano reduction, m. 2. Restored the whole-note A4 below E5 on the second half-note beat. The dotted half and quarter move independently between them.
 - 6.23, m. 29. Made the final E natural explicit in the inner voice.
+
+## Chapter 7, pp. 88–101
+
+Compared 7.1–7.20, including the alternatives in 7.11, the rolled chord and its reduction in 7.12, and the two separate Haydn readings in 7.16. Retained the differing m. 4 ornaments and the two grace notes in 7.16B, m. 6.
+
+- 7.2–7.3. Restored the brackets around the dominant expansion and the two descending lines, partial slurs and continuing beam at the cut in 7.3.
+- 7.5A. Restored the initial staccatos, moved pianissimo between the staves and beamed the eighths in fours while retaining two-note slurs.
+- 7.6. Restored the pickup diminuendo, both pairs of slurs into mm. 3 and 7, and the four-note beam at m. 4.
+- 7.10B. Corrected the last chord to quarter notes in all voices. In E, restored unslashed grace notes, the upper slur in m. 13 and four-note beams in both violins in m. 15.
+- 7.12C1. Restored the arpeggio on the right-hand octave in m. 4 and placed forte between the staves at the opening.
+- 7.16A and B. Separated the stems of B♭3 and G4 at the end of m. 2 and tied G4 into m. 3 in the voice itself.
+- 7.17A. Restored the second C4 whole-note head at the final unison.
+- 7.19, p. 101. The first slur ends on B♭, under the three-note beam. The final fragment has B♭3 above a dotted-quarter G3, not A3 above an eighth. Restored the continuing eighth-note beams on both staves.
