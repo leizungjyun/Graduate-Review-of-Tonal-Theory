@@ -4,26 +4,73 @@ import re, pymupdf as fitz
 from PIL import Image, ImageDraw
 pdf=fitz.open('build/book.pdf')
 assert len(pdf)==296
-toc=[]
-for i,row in enumerate(Path('sections.tsv').read_text().splitlines()):
-    n,title=row.split('\t')
-    prefix=f'{i-2}. ' if 3<=i<18 else ('Appendix '+chr(65+i-18)+' · ' if 18<=i<22 else '')
-    toc.append([1,prefix+title.replace('|',' '),int(n)])
-pdf.set_toc(toc)
+def bookmark_text(title):
+    """Convert the notation used in the printed contents to plain Unicode."""
+    for tex, symbol in {
+        r'$\flat$':'♭', r'$^\circ$':'°', r'$^{\circ6}$':'°⁶', r'$^{\circ7}$':'°⁷',
+        '$^6_5$':'⁶₅', '$^6$':'⁶', '$^7$':'⁷',
+        r'$\stackrel{>}{P}$':'P', r'$\stackrel{>}{N}$':'N', r'\quad ':' · ',
+    }.items():
+        title=title.replace(tex,symbol)
+    assert not re.search(r'[\\{}$]',title),title
+    return title
+
+# Part headings have no folio. Point them at their first chapter.
+groups={
+    1:'Part 1 · Contextualizing Theory and Analysis: Fundamentals',
+    4:'Part 2 · Diatonic Harmony: Functions, Expansions, and the Phrase Model',
+    7:'Part 3 · Elaborating the Phrase Model and Combining Phrases',
+    11:'Part 4 · Chromatism and Larger Forms',
+    16:'Appendices',
+}
+toc=[[1,'Contents',9]]
+major_pages=[9]
 links={}
+entry=re.compile(r'\\entry\{(\d+)\}\{(\d+)\}\{(\d+)\}\{([\d.]+)\}\{(.)\}\{([^}]+)\}\{(.*)\}')
+chapter=0
 for n in range(9,15):
-    src=Path(f'pages/{n:03}.tex').read_text()
-    entries=re.findall(r'\\entry\{(\d+)\}\{(\d+)\}\{(\d+)\}\{[\d.]+\}\{.\}\{(\d+|xi)\}',src)
     links[n]=[]
     page=pdf[n-1]
-    for left,base,width,label in entries:
+    pending=[]
+    for line in Path(f'pages/{n:03}.tex').read_text().splitlines():
+        if not line.startswith(r'\entry'):
+            continue
+        left,base,width,size,style,label,text=entry.fullmatch(line).groups()
+        if size=='11.1':  # printed part header
+            continue
+        if not pending:
+            first_width=int(width)
+        pending.append(text)
+        if label=='-':
+            continue
+        title=bookmark_text(' '.join(pending))
+        pending.clear()
         x,y,w=map(int,(left,base,width))
         dest=14 if label=='xi' else int(label)+19
         assert 14<=dest<290
         page.insert_link(dict(kind=fitz.LINK_GOTO,page=dest,to=fitz.Point(0,0),
                               **{'from':fitz.Rect(x,y-10,x+w,y+2)}))
         links[n].append(dest)
-assert sum(map(len,links.values()))>170
+        if style=='b':
+            chapter+=1
+            if chapter in groups:
+                toc.append([1,groups[chapter],dest+1])
+            if chapter<=15:
+                title=f'{chapter}. {title}'
+            level=2
+        elif size=='12':
+            level=1  # preface, introduction and index
+        else:
+            # Entries are flush right. Width gives the indentation on either page.
+            level={312:3,288:4}[first_width]
+        toc.append([level,title,dest+1])
+        if level<=2:
+            major_pages.append(dest+1)
+    assert not pending
+assert chapter==19
+assert major_pages==[int(line.split('\t')[0]) for line in Path('sections.tsv').read_text().splitlines()]
+assert len(toc)==201
+pdf.set_toc(toc,collapse=2)
 contents_count=sum(map(len,links.values()))
 for n in range(283,291):
     page=pdf[n-1]

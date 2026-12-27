@@ -48,7 +48,9 @@ dimensions, navigation and PDF integrity. It writes contact sheets to
 - [coverage.tsv](coverage.tsv) maps each PDF page to its folio, text
   entries, embedded scores, image use and review status.
   [review.tsv](review.tsv) lists inclusive PDF page ranges.
-  [sections.tsv](sections.tsv) sets the bookmarks.
+  [sections.tsv](sections.tsv) checks the main bookmark destinations.
+  [finish.py](finish.py) uses the printed contents to nest chapters, sections
+  and subsections under the four parts and to group the appendices.
 - Each file in `pages/` uses coordinates in PDF points from the top left.
   The fourth argument of a score box gives its height and the second
   gives its lower edge. The last argument identifies its LilyPond file
